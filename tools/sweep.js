@@ -4,6 +4,15 @@
      node tools/sweep.js --trigger          run it on GitHub now and wait (≈4 min)
      node tools/sweep.js --out sweep        run it here (needs open internet)
      node tools/sweep.js --out sweep --only chevening,fulbright
+     node tools/sweep.js --out sweep --text also keep each page's full text
+
+   --text writes <out>/text/<id>.txt for every page, so a session that cannot
+   reach the sites can still READ them (tools/read.js), not just diff them.
+   tools/reads.txt lists extra pages to read on the same run, one
+   "<id> <url>" per line: the timeline, admissions or funding page behind a
+   hub link, which is where the dates usually are. They are saved as
+   text/<id>~1.txt and so on, and their signal lines go in latest.json under
+   "extra".
 
    You rarely run this by hand. .github/workflows/recheck.yml runs it on the
    1st and 15th of every month and pushes the result to the `recheck` branch,
@@ -31,9 +40,39 @@ async function pool(list, n, fn) {
   await Promise.all(Array.from({ length: Math.min(n, list.length) }, async () => { while (i < list.length) await fn(list[i++]); }));
 }
 
-async function sweep(outDir, only) {
+/* tools/reads.txt: "<id> <url>" per line, # starts a comment. The id is
+   usually an entry's, so tools/read.js and tools/find.js can show the
+   extra page beside the entry; any short label works. */
+const READS = path.join(__dirname, "reads.txt");
+function readsList() {
+  if (!fs.existsSync(READS)) return [];
+  const n = {};
+  return fs.readFileSync(READS, "utf8").split("\n").map((l) => l.replace(/(^|\s)#.*$/, "").trim()).filter(Boolean)
+    .map((l) => l.split(/\s+/))
+    .filter(([label, url]) => label && /^https:\/\//.test(url || ""))
+    .map(([label, url]) => {
+      const id = label.toLowerCase().replace(/[^a-z0-9-]+/g, "-").slice(0, 60);
+      n[id] = (n[id] || 0) + 1;
+      return { id: `${id}~${n[id]}`, label: id, url, extra: true };
+    });
+}
+
+/* One page's text, tidied, with where and when it came from on top. */
+function saveText(dir, key, p, when) {
+  const body = String(p.text || "").split("\n").map((l) => l.replace(/[ \t\u00a0]+/g, " ").trim())
+    .join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  const head = [`url: ${p.url}`, `final: ${p.final}`, `status: ${p.status}${p.error ? " (" + p.error + ")" : ""}`,
+    `source: ${p.src}`, `read: ${when}`, `chars: ${p.chars}`].join("\n");
+  const links = (p.links || []).map(([label, href]) => `${label || "(no text)"} -> ${href}`).join("\n");
+  fs.writeFileSync(path.join(dir, key + ".txt"), head + "\n\n" + body.slice(0, 150000) + "\n" +
+    (links ? "\n---- links on the page ----\n" + links + "\n" : ""));
+}
+
+async function sweep(outDir, only, keepText) {
   const { items } = load();
-  const list = items.filter((i) => i.url && (!only || only.includes(i.id)));
+  const entries = items.filter((i) => i.url && (!only || only.includes(i.id)));
+  const extras = only ? [] : readsList();
+  const list = [...entries, ...extras];
   const pages = {};
   const t0 = Date.now();
 
@@ -62,22 +101,28 @@ async function sweep(outDir, only) {
     }
   });
 
-  const out = { when: new Date().toISOString(), total: list.length, pages: {} };
+  const out = { when: new Date().toISOString(), total: entries.length, pages: {}, extra: {} };
+  fs.mkdirSync(outDir, { recursive: true });
+  if (keepText) fs.mkdirSync(path.join(outDir, "text"), { recursive: true });
   for (const i of list) {
     const p = pages[i.id];
     const lines = signals(p.text);
-    out.pages[i.id] = {
+    const rec = {
       url: i.url, status: p.status, final: p.final, src: p.src, chars: p.chars, title: p.title,
       error: p.error || undefined, readable: p.chars >= 400 && !(p.blocked && p.src === "html"), lines
     };
+    if (i.extra) out.extra[i.id] = { label: i.label, ...rec };
+    else out.pages[i.id] = rec;
+    if (keepText) saveText(path.join(outDir, "text"), i.id, { ...p, url: i.url }, out.when);
   }
-  fs.mkdirSync(outDir, { recursive: true });
   fs.writeFileSync(path.join(outDir, "latest.json"), JSON.stringify(out, null, 1) + "\n");
 
-  const v = Object.values(out.pages);
+  const v = Object.values(out.pages), x = Object.values(out.extra);
   const dead = v.filter((p) => p.status === 404 || p.status === 410).length;
   console.log(`✓ swept ${v.length} official pages in ${Math.round((Date.now() - t0) / 1000)}s: ${v.filter((p) => p.readable).length} readable, ` +
     `${v.filter((p) => !p.readable).length} unreadable, ${dead} dead → ${path.join(outDir, "latest.json")}`);
+  if (x.length) console.log(`✓ and ${x.length} extra pages from tools/reads.txt: ${x.filter((p) => p.readable).length} readable`);
+  if (keepText) console.log(`✓ full text of each page in ${path.join(outDir, "text")}/`);
 }
 
 /* Start the workflow on GitHub and wait for it. Uses the `gh` client this
@@ -117,4 +162,4 @@ async function trigger() {
 }
 
 if (args.includes("--trigger")) trigger();
-else sweep(opt("--out") || path.join(__dirname, ".sweep"), opt("--only") ? opt("--only").split(",") : null);
+else sweep(opt("--out") || path.join(__dirname, ".sweep"), opt("--only") ? opt("--only").split(",") : null, args.includes("--text"));

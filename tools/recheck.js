@@ -115,6 +115,22 @@ function passedThisMonth(i) {
   return null;
 }
 
+/* The earliest dated date in the window that is still ahead, if any. A
+   window can name two rounds ("8 December 2026 or 6 January 2027"): when the
+   first has passed the entry may still be open for the second, and dropping
+   this month from deadlineMonths would then show "opens soon" on a call that
+   is open. */
+function laterDate(i) {
+  const ds = datesIn(i.window).filter((x) => x.d >= today);
+  return ds.length ? ds.reduce((a, b) => (b.d < a.d ? b : a)).s.trim() : null;
+}
+const passedNote = (i) => {
+  const p = passedThisMonth(i), later = laterDate(i);
+  return later
+    ? `"${p}" has already passed this month, but the window also names ${later}: say the first date has passed, and keep this month while the later round is open`
+    : `"${p}" has already passed this month; if it was the close, drop this month from deadlineMonths`;
+};
+
 /* ── the lists ── */
 const byTierThenAge = (a, b) => tier(a) - tier(b) || String(a.checked || "").localeCompare(String(b.checked || "")) || a.id.localeCompare(b.id);
 const listed = new Set();
@@ -167,7 +183,7 @@ const section = (title, why, arr, extra) => {
   if (!arr.length) { say("  nothing here"); return; }
   arr.slice(0, LIMIT || arr.length).forEach((i) => row(i, title.startsWith("STALE") ? staleReason(i)
     : title.startsWith("ACT") && urgency(i) === "open" && passedThisMonth(i)
-      ? `"${passedThisMonth(i)}" has already passed this month; if it was the close, drop this month from deadlineMonths`
+      ? passedNote(i)
       : pageNote(i)));
   if (LIMIT && arr.length > LIMIT) say(`  …and ${arr.length - LIMIT} more (--all shows them)`);
 };

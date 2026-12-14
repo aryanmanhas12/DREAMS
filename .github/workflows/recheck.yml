@@ -8,14 +8,21 @@ name: Recheck official pages
 # on the run's summary page.
 #
 # It also runs after every publish that touches the data or the tools, so a
-# session always finds a sweep of what is live. The schedule and the manual
-# button (`node tools/sweep.js --trigger`) only work once this file is on the
-# repository's DEFAULT branch: GitHub registers scheduled and dispatched
-# workflows from there alone, and in October 2026 the default branch was
-# still an old session branch rather than main.
+# session always finds a sweep of what is live, and after every push of a
+# session branch (claude/**) that does, which is how a session that cannot
+# reach the sites reads them without publishing anything: list the pages in
+# tools/reads.txt, push the branch, wait about five minutes, then
+# `node tools/read.js <id>`. Each page's full text and links are kept under
+# text/ on the `recheck` branch.
+#
+# The schedule and the manual button (`node tools/sweep.js --trigger`) only
+# work once this file is on the repository's DEFAULT branch: GitHub
+# registers scheduled and dispatched workflows from there alone, and in
+# December 2026 the default branch was still an old session branch rather
+# than main.
 on:
   push:
-    branches: [main]
+    branches: [main, "claude/**"]
     paths:
       - "assets/data-*.js"
       - "tools/**"
@@ -36,16 +43,17 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
+      # A push sweeps the commit it pushed; the schedule sweeps main.
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.event_name == 'push' && github.sha || 'main' }}
 
       - uses: actions/setup-node@v4
         with:
           node-version: 20
 
       - name: Read every official page
-        run: node tools/sweep.js --out sweep
+        run: node tools/sweep.js --out sweep --text
 
       - name: Write the worklist
         run: |

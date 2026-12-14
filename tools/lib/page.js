@@ -6,7 +6,7 @@
    later sweep can say "this page is the same as when you verified the entry"
    and only the pages that moved need a human.
 
-   fetchPage(url)  → { status, final, src, blocked, chars, title, text, error }
+   fetchPage(url)  → { status, final, src, blocked, chars, title, text, links, error }
    signals(text)   → the signal lines, in page order
    diff(a, b)      → { added, removed } between two signal lists
 
@@ -32,6 +32,21 @@ function htmlToText(html) {
   return decode(t.replace(/<[^>]+>/g, " "));
 }
 
+/* Every link on the page as [label, absolute url], so that a reader of the
+   saved text can see where a hub page's "Admissions" or "Funding" goes. */
+function linksOf(html, base) {
+  const out = [], seen = new Set();
+  for (const m of html.matchAll(/<a\b[^>]*?\bhref\s*=\s*["']([^"'#][^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi)) {
+    let href;
+    try { href = new URL(decode(m[1]).trim(), base).href; } catch (e) { continue; }
+    if (!/^https?:/i.test(href) || seen.has(href)) continue;
+    seen.add(href);
+    out.push([decode(m[2].replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim().slice(0, 120), href]);
+    if (out.length >= 400) break;
+  }
+  return out;
+}
+
 async function get(url, headers, ms) {
   const res = await fetch(url, { headers, redirect: "follow", signal: AbortSignal.timeout(ms) });
   const type = res.headers.get("content-type") || "";
@@ -48,14 +63,14 @@ async function viaReader(url, ms = 40000) {
 }
 
 async function fetchPage(url, { reader = false } = {}) {
-  const out = { status: 0, final: url, src: "html", blocked: false, chars: 0, title: "", text: "", error: "" };
+  const out = { status: 0, final: url, src: "html", blocked: false, chars: 0, title: "", text: "", links: [], error: "" };
   try {
     const r = await get(url, { "user-agent": UA, "accept-language": "en-GB,en;q=0.9", accept: "text/html,application/xhtml+xml,*/*" }, 20000);
     out.status = r.status; out.final = r.final;
     const m = r.body.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
     if (m) out.title = decode(m[1]).replace(/\s+/g, " ").trim().slice(0, 100);
     out.blocked = BLOCK.test(r.body.slice(0, 8000)) || ((r.status === 403 || r.status === 429 || r.status === 503) && r.body.length < 20000);
-    if (!out.blocked && r.body) out.text = htmlToText(r.body);
+    if (!out.blocked && r.body) { out.text = htmlToText(r.body); out.links = linksOf(r.body, r.final); }
     if (/pdf/i.test(r.type) || /\.pdf($|\?)/i.test(url)) out.src = "pdf";
   } catch (e) { out.error = e.name === "TimeoutError" ? "timeout" : (e.cause && e.cause.code) || e.message; }
   out.chars = out.text.replace(/\s+/g, " ").length;
@@ -83,7 +98,10 @@ const HARD = /deadline|last date|closing date|applications? (?:are |is )?(?:now 
 const MONEY = /(?:stipend|allowance|salary|tuition|fees?\b|waiver|per month|a month|monthly|per year|a year|annual|grant of|loan|scholarship (?:of|worth|amount))/i;
 const AMOUNT = /(?:€|£|\$|₹|¥|EUR|USD|GBP|CHF|AUD|NZD|CAD|SGD|HK\$|NT\$|INR|Rs\.?|lakh|crore)\s?\d|\d[\d,.]*\s?(?:€|EUR|USD|GBP|CHF|AUD|lakh|crore)/i;
 const ELIG = /MBBS|M\.B\.B\.S|MBChB|medical (?:degree|graduates?|students?|doctors?)|bachelor of medicine|eligib|who can apply|nationals? of|citizens? of|age limit|years of age|years old|under (?:the age of )?\d\d|not (?:be )?eligible/i;
-const NOISE = /©|copyright|all rights reserved|cookie|privacy (?:policy|notice)|last (?:updated|modified)|page updated|visitors?\s*:|skip to (?:main )?content|subscribe to|sign up for (?:our )?newsletter/i;
+// Citations ("et al.", a doi link) carry a year and words like "cycle" or
+// "session" from their titles, so a lab homepage's publication list used to
+// read as deadlines and churned every month (NCBS, November 2026).
+const NOISE = /©|copyright|all rights reserved|cookie|privacy (?:policy|notice)|last (?:updated|modified)|page updated|visitors?\s*:|skip to (?:main )?content|subscribe to|sign up for (?:our )?newsletter|\bet al\b|doi\.org\//i;
 
 function signals(text, max = 40) {
   const seen = new Set(), out = [];
@@ -100,15 +118,28 @@ function signals(text, max = 40) {
   return out;
 }
 
-const norm = (l) => l.toLowerCase().replace(/[\s ]+/g, " ").replace(/[.,;:!·•\s]+$/, "").trim();
+/* Two lines are the same line if they differ only in spacing, quote or dash
+   style, or a trailing "More …" teaser. A site that reflows its HTML or swaps
+   straight quotes for curly ones has not moved a deadline, and each such diff
+   used to cost a human a look (NCBS's citations, DAAD's teasers). */
+const norm = (l) => l.toLowerCase()
+  .replace(/[‘’`´]/g, "'").replace(/[“”„]/g, '"').replace(/[–—−]/g, "-")
+  .replace(/\s+/g, " ")
+  .replace(/\s+([,.;:!?)\]"'])/g, "$1").replace(/([(\["])\s+/g, "$1")
+  .replace(/\s*(?:\b(?:read|learn|find out|see|view)\s+more\b\s*(?:…|\.\.\.|»|›|>)?|\bmore\s*(?:…|\.\.\.|»|›|>))\s*$/, "")
+  .replace(/[.,;:!·•…\s]+$/, "").trim();
 const hasDates = (lines) => lines.some((l) => DATE.test(l) && (APP.test(l) || HARD.test(l)));
 
+/* Lines NOISE rejects are dropped from both sides first, so a baseline saved
+   before a NOISE rule existed does not report them as removed. */
 function diff(before, after) {
-  const a = new Set((before || []).map(norm)), b = new Set((after || []).map(norm));
+  const keep = (arr) => (arr || []).filter((l) => !NOISE.test(l));
+  const B = keep(before), A = keep(after);
+  const a = new Set(B.map(norm)), b = new Set(A.map(norm));
   return {
-    added: (after || []).filter((l) => !a.has(norm(l))),
-    removed: (before || []).filter((l) => !b.has(norm(l)))
+    added: A.filter((l) => !a.has(norm(l))),
+    removed: B.filter((l) => !b.has(norm(l)))
   };
 }
 
-module.exports = { fetchPage, viaReader, signals, diff, norm, hasDates, htmlToText };
+module.exports = { fetchPage, viaReader, signals, diff, norm, hasDates, htmlToText, linksOf };

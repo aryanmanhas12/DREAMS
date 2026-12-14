@@ -1,0 +1,13 @@
+# Extra pages for the sweep to read and save in full, one "<id> <url>" per
+# line. Use them for the page behind a hub link: the timeline, admissions or
+# funding page where the dates are. Read the result with
+#   node tools/read.js <id>
+# after pushing a branch (any claude/** branch runs the sweep without
+# publishing) or publishing to main. Keep the list to pages you still need;
+# a page that turns out to be the better official link belongs in the
+# entry's url instead (node tools/set.js <id> url=…).
+
+gsoc https://developers.google.com/open-source/gsoc/timeline
+kcl-ioppn https://www.kcl.ac.uk/study/postgraduate-taught/courses/mental-health-studies-msc
+usmle https://www.nrmp.org/match-calendars/
+gks-korea https://www.studyinkorea.go.kr/en/sub/gks/allnew_invite.do
