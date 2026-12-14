@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* Run every check this project has, and say plainly what passed.
 
-     node tools/verify.js            everything, about eight minutes
+     node tools/verify.js            everything, about five minutes
      node tools/verify.js --quick    data, generated files and SEO, a few seconds
      node tools/verify.js atlas tour only the named suites
 

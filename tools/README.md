@@ -20,6 +20,7 @@ is done by machine; you only look at what moved.
 ```
 node tools/recheck.js                    the worklist (fetches the latest sweep itself)
 node tools/find.js <id>                  the entry beside what its page says today
+node tools/read.js <id> [--grep re]      the official page itself, as the sweep saved it
 node tools/set.js <id> window="…" months=1,2 --stamp      fix and verify in one line
 node tools/stamp.js <ids>                verified as it stands (--accept: change was irrelevant)
 node tools/refresh.js && node tools/verify.js && tools/ship.sh
@@ -27,10 +28,11 @@ node tools/refresh.js && node tools/verify.js && tools/ship.sh
 
 **How it works.** `.github/workflows/recheck.yml` reads every programme's
 official page on GitHub's runners (this sandbox cannot reach most sites) after
-every publish that touches the data or tools, and on the 1st and 15th of the
-month once the workflow is on the repository's default branch. It keeps only
-the lines that state a deadline, an amount or who may apply, and pushes them to
-the `recheck` branch. `tools/snapshots.json` holds the same lines as they were
+every publish that touches the data or tools, after every push of a session
+branch (`claude/**`) that does, and on the 1st and 15th of the month once the
+workflow is on the repository's default branch. It saves each page's full text
+and links under `text/`, and the lines that state a deadline, an amount or who
+may apply in `latest.json`, all on the `recheck` branch. `tools/snapshots.json` holds the same lines as they were
 when each entry was last verified. `recheck.js` compares the two, so:
 
 - **unchanged pages drop out.** An entry verified once and whose page has not
@@ -45,7 +47,17 @@ when each entry was last verified. `recheck.js` compares the two, so:
 - pages the sweep cannot read (bot walls, Indian government portals that refuse
   foreign connections) are listed with `--all` and need a browser.
 
-`node tools/sweep.js --trigger` gets a fresh sweep in about four minutes.
+For a fresh sweep, push your branch: any `claude/**` branch runs it without
+publishing, in about five minutes (`node tools/sweep.js --trigger` does the
+same from main, but only once main is the default branch).
+
+**Reading a page you cannot reach.** `node tools/read.js <id>` prints the
+official page as the sweep saved it, with its links at the end
+(`--links` for only those, `--grep "deadline|stipend"` for matching lines in
+context). When the dates sit one click behind a hub page, put that page in
+`tools/reads.txt` as `<id> <url>`, push, and read it as `<id>~1` five minutes
+later. If the deeper page is the better link for readers too, make it the
+entry's `url` and take it out of `reads.txt`.
 
 **Reading an entry.** Check the date, the money and above all **who may
 apply**. If the eligibility text does not name MBBS, treat MBBS as excluded
@@ -92,7 +104,7 @@ While editing, `node tools/verify.js --quick` checks the data in a few seconds.
 
 ```
 node tools/refresh.js     category pages, sitemap, counts, share cards, bundle
-node tools/verify.js      every check, about eight minutes
+node tools/verify.js      every check, about five minutes
 git add -A && git commit
 tools/ship.sh             push the branch, fast-forward main, which deploys
 ```
@@ -109,8 +121,9 @@ does, the Pages source has been switched back to a branch.
 | Command | Does |
 |---|---|
 | `node tools/recheck.js` | the monthly worklist: only what changed or needs a first read |
-| `node tools/sweep.js --trigger` | a fresh read of every official page, on GitHub (≈4 min) |
+| `node tools/sweep.js --trigger` | a fresh read of every official page, on GitHub (≈5 min; pushing a `claude/**` branch does the same) |
 | `node tools/find.js <q>` | find an entry: file:line, badge, window, link, and what its page says today |
+| `node tools/read.js <id>` | the official page's full text and links as the last sweep saved them (`--grep`, `--links`, `--list`) |
 | `node tools/set.js <id> k=v… [--stamp]` | change window, months, money, duration, url or nocall |
 | `node tools/stamp.js <ids>` | mark entries as verified this month and save their page baselines |
 | `node tools/meta.js [--note "…"]` | the review stamp readers see (`refresh.js` runs it) |
@@ -124,7 +137,8 @@ does, the Pages source has been switched back to a branch.
 The browser checks live in `tools/test/`: `seo`, `font`, `console`, `survey`,
 `tour`, `intro`, `atlas`, `navigate`, `pages`, `sky`, `perf` and `audit`.
 `navigate` covers the Countries view, Deadlines for your year, the search
-box (suggestions, aliases, "did you mean", your searches, the `/` key), the
+box (suggestions, aliases, "did you mean", that no search is ever stored,
+the `/` key), the
 home doors, and view addresses with a working Back button; every number it
 reads on screen it also computes from `window.DB` and compares. `intro` is the
 opening: it plays it through at four sizes and fails if it overruns, if the
@@ -138,7 +152,7 @@ painted galaxy with the page hidden and fails if any text colour would drop
 under 4.5:1 on its brightest patch, which no CSS-based contrast check can
 see. `perf` runs a phone viewport at 4x CPU and fails if anything requests
 animation frames while the page rests, if a load task runs over 450ms, or if
-a tap takes over 450ms to paint. `verify.js` runs them all; each can also
+a tap takes over 600ms to paint. `verify.js` runs them all; each can also
 run alone with `node tools/test/<name>.js`. When you build a new component with
 its own text colour or background, add its selector to the contrast list in
 `tools/test/audit.js` or `tools/test/pages.js` in the same change. Those lists

@@ -112,18 +112,76 @@ for (const c of counted) {
    deadlineMonths were edited separately. This catches the plain cases. */
 {
   const month = new Date().getMonth() + 1;
-  const CLOSED = /\b(has closed|have closed|is closed|currently closed|now closed|not (?:yet )?been published|had not been published|no (?:round|call) (?:is )?(?:open|published))\b/i;
-  for (const i of items) {
-    const dm = i.deadlineMonths || [];
-    if (i.noOpenCall || dm.length >= 12 || !dm.includes(month)) continue;
+  const next = (month % 12) + 1;
+  const CLOSED = /\b(has closed|have closed|is closed|currently closed|now closed|not (?:yet )?been published|had not been published|had not opened|has not opened|no (?:round|call) (?:is )?(?:open|published))\b/i;
+  const closedHit = (i) => {
     const w = String(i.window || "");
     const hit = w.match(CLOSED);
-    if (!hit) continue;
+    if (!hit) return null;
     // "X has closed; the next round runs ..." is fine when the next round is
     // what the open months describe, so only flag when nothing in the text
     // points forward to a round that is open now.
-    if (/\b(open until|opens? \d|runs? (?:to|until)|closes? \d|deadline \d|open now)\b/i.test(w.slice(hit.index + hit[0].length))) continue;
-    E(`"${i.id}" is marked open this month but its window says "${hit[0]}" — set noOpenCall or fix deadlineMonths`);
+    if (/\b(open until|opens? \d|runs? (?:to|until)|closes? \d|deadline \d|open now)\b/i.test(w.slice(hit.index + hit[0].length))) return null;
+    return hit[0];
+  };
+  for (const i of items) {
+    const dm = i.deadlineMonths || [];
+    if (i.noOpenCall || dm.length >= 12) continue;
+    const hit = closedHit(i);
+    if (!hit) continue;
+    if (dm.includes(month)) E(`"${i.id}" is marked open this month but its window says "${hit}" — set noOpenCall or fix deadlineMonths`);
+    // The same contradiction one month early. A window written in November
+    // as "had not opened" with December in its months turned into "open now
+    // over a closed call" on 1 December (Stipendium Hungaricum and PRS's
+    // LAMP, 2026), and nothing warned until the month had turned.
+    else if (dm.includes(next)) W(`"${i.id}" will read "open now" next month while its window says "${hit}": re-read the page and rewrite the window before the month turns`);
+  }
+}
+
+/* ── 4c2. `closes`: the round's one official last day ──
+   The badge reads "Open until 6 January" and turns to "Next cycle" the day
+   after, inside the run of open months the date belongs to. So the date
+   must parse, must sit in one of the entry's open months, and must be in
+   the LAST month of its run: a closing day in November with December also
+   listed would shut the badge in December while December is still claimed
+   as open. A round with several deadlines (by course, by country) has no
+   single last day, so it gets no `closes` at all. */
+{
+  for (const i of items) {
+    if (i.closes == null) continue;
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(i.closes));
+    const d = m && new Date(+m[1], +m[2] - 1, +m[3]);
+    if (!m || !d || d.getMonth() !== +m[2] - 1 || d.getDate() !== +m[3]) { E(`"${i.id}": closes must be a real date as "YYYY-MM-DD", got ${JSON.stringify(i.closes)}`); continue; }
+    const dm = i.deadlineMonths || [];
+    const mo = +m[2];
+    if (i.noOpenCall) E(`"${i.id}": closes is set on a noOpenCall entry; remove one of them`);
+    else if (!dm.includes(mo)) E(`"${i.id}": closes (${i.closes}) falls in a month its deadlineMonths does not list`);
+    else if (dm.length < 12 && dm.includes((mo % 12) + 1)) E(`"${i.id}": closes (${i.closes}) is not in the last month of its run (${(mo % 12) + 1} is listed too), so the badge would shut while a later month still reads open`);
+  }
+}
+
+/* ── 4c3. app.js's urgency() keeps its meaning ──
+   The badge is the most consequential claim on the site, so its rules are
+   pinned here at fixed dates, through app.js's own function. Each row is
+   [today, deadlineMonths, closes, badge]. */
+{
+  const { urgencyFor } = require("./lib/data");
+  const rows = [
+    ["2026-12-14", [9, 10, 11, 12, 1], "2027-01-06", "open"],
+    ["2027-01-07", [9, 10, 11, 12, 1], "2027-01-06", "closed"],   // the day after the last day
+    ["2027-09-10", [9, 10, 11, 12, 1], "2027-01-06", "open"],     // last cycle's date never shuts the next
+    ["2026-12-14", [11, 12], "2026-12-01", "closed"],
+    ["2027-12-14", [11, 12], "2026-12-01", "open"],
+    ["2026-10-20", [10, 12], "2026-10-15", "soon"],               // shut early, and the next run is near
+    ["2026-12-16", [12], null, "open"],                           // no date: the month decides, as before
+    ["2026-12-16", [], null, "always"],
+    ["2026-12-16", [3], null, "closed"],
+    ["2026-12-16", [1], null, "soon"]
+  ];
+  for (const [day, months, closes, want] of rows) {
+    let got;
+    try { got = urgencyFor(new Date(day + "T12:00:00"))({ id: "t", deadlineMonths: months, closes }); } catch (e) { got = e.message; }
+    if (got !== want) E(`urgency() on ${day} with months ${JSON.stringify(months)} and closes ${closes} gave "${got}", expected "${want}"`);
   }
 }
 

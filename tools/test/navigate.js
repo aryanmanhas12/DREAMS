@@ -1,5 +1,5 @@
 /* Finding your way (October 2026): the Countries view, Deadlines for your
-   year, the search box (suggestions, aliases, "did you mean", your searches,
+   year, the search box (suggestions, aliases, "did you mean", no stored searches,
    the / key), the home doors, and view addresses with a working Back button.
 
      node tools/test/navigate.js
@@ -271,6 +271,65 @@ const hscroll = (pg) => pg.evaluate(() => document.documentElement.scrollWidth -
       ok(moving > 0, "changing region did not glide the country tiles");
       ok(left === 0, `${left} tile animations still running 700ms after the change`);
     } else ok(moving === 0, "tiles animated under reduced motion");
+    await c.close();
+  }
+
+  /* ── the calendar file (December 2026). Nothing tested it, and every round
+     open on the day of export got "Window opens" on the 1st of the current
+     month: a date already past, with its alarm a week before that. Now a
+     round open today must get a closing reminder (on its `closes` day when it
+     has one), everything else the start of its next window, no reminder may
+     fall before today, and every line keeps RFC 5545's 75-octet limit. ── */
+  {
+    const { load, urgencyFor } = require("../lib/data");
+    const { items } = load();
+    const u = urgencyFor();
+    const dated = items.filter((i) => !i.noOpenCall && i.deadlineMonths && i.deadlineMonths.length && i.deadlineMonths.length < 12);
+    const open = dated.filter((i) => u(i) === "open");
+    const pick = [...open.filter((i) => i.closes).slice(0, 2), ...open.filter((i) => !i.closes).slice(0, 2),
+      ...dated.filter((i) => u(i) !== "open").slice(0, 2)];
+    const c = await b.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce", acceptDownloads: true });
+    await c.addInitScript((ids) => { try {
+      localStorage.setItem("dc-tour-seen", "1"); sessionStorage.setItem("dc-intro", "1"); localStorage.setItem("dc-sound-told", "1");
+      localStorage.setItem("dc-shortlist", JSON.stringify(ids));
+    } catch (e) {} }, pick.map((i) => i.id));
+    const p = await c.newPage();
+    await p.goto(site.url + "/#shortlist", { waitUntil: "load" });
+    await p.waitForTimeout(500);
+    const [dl] = await Promise.all([p.waitForEvent("download"), p.click("#icsBtn")]);
+    const raw = require("fs").readFileSync(await dl.path(), "utf8");
+    const long = raw.split("\r\n").filter((l) => Buffer.byteLength(l, "utf8") > 75);
+    ok(!long.length, `${long.length} calendar lines run past 75 octets`);
+    const lines = raw.replace(/\r\n /g, "").split("\r\n");
+    const now = new Date();
+    const today = Number(`${now.getFullYear()}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}`);
+    const events = [];
+    let ev = null;
+    for (const l of lines) {
+      if (l === "BEGIN:VEVENT") ev = {};
+      else if (l === "END:VEVENT") { events.push(ev); ev = null; }
+      else if (ev) {
+        const k = l.slice(0, l.indexOf(":")), v = l.slice(l.indexOf(":") + 1);
+        if (k === "UID") ev.uid = v; else if (k === "DTSTART;VALUE=DATE") ev.start = Number(v);
+        else if (k === "SUMMARY") ev.summary = v; else if (k === "TRIGGER") ev.lead = Number((v.match(/(\d+)D/) || [0, 0])[1]);
+      }
+    }
+    ok(events.length === pick.length, `the calendar holds ${events.length} events for ${pick.length} saved dated programmes`);
+    for (const e of events) {
+      ok(e.start >= today, `"${e.summary}" is dated ${e.start}, before today`);
+      if (e.lead) {
+        const s = String(e.start), alarm = new Date(+s.slice(0, 4), +s.slice(4, 6) - 1, +s.slice(6, 8) - e.lead);
+        ok(alarm >= new Date(now.getFullYear(), now.getMonth(), now.getDate()), `"${e.summary}" has a reminder ${e.lead} days ahead, which falls before today`);
+      }
+    }
+    for (const i of pick) {
+      const e = events.find((x) => x.uid && x.uid.startsWith(i.id + "-"));
+      if (!ok(!!e, `no calendar event for ${i.id}`)) continue;
+      if (u(i) === "open") {
+        ok(/^Closes/.test(e.summary), `${i.id} is open today but its reminder says "${e.summary}"`);
+        if (i.closes) ok(e.start === Number(i.closes.replace(/-/g, "")), `${i.id} closes ${i.closes} but its reminder is dated ${e.start}`);
+      } else ok(/^Window opens/.test(e.summary), `${i.id} is not open but its reminder says "${e.summary}"`);
+    }
     await c.close();
   }
 

@@ -367,18 +367,52 @@
 
   /* ───────────────── deadline urgency ───────────────── */
   function urgency(item) {
-    const m = new Date().getMonth() + 1;
+    const now = new Date(), m = now.getMonth() + 1;
     // A programme with no round open and no date announced has no months to
     // list, which would otherwise read as "always open", the opposite of true.
     if (item.noOpenCall) return "none";
     if (!item.deadlineMonths || !item.deadlineMonths.length) return "always";
     if (item.deadlineMonths.length >= 12) return "always";
-    if (item.deadlineMonths.indexOf(m) !== -1) return "open";
+    // `closes` is the official last day of the current round, set only when
+    // its page states one. Months alone kept a round that shut on the 6th
+    // reading "open now" until the month ended (Chevening, October 2026).
+    // The date counts only inside the run of open months it belongs to, so a
+    // date left over from last year can never shut this year's round.
+    function roundOver() {
+      if (!item.closes) return false;
+      const c = new Date(item.closes + "T23:59:59");
+      if (isNaN(c) || now <= c) return false;
+      const dm = item.deadlineMonths, mi = now.getMonth();
+      let back = 0, fwd = 0;
+      while (back < 11 && dm.indexOf(((mi - back - 1 + 24) % 12) + 1) !== -1) back++;
+      while (fwd < 11 && dm.indexOf(((mi + fwd + 1) % 12) + 1) !== -1) fwd++;
+      return c >= new Date(now.getFullYear(), mi - back, 1) && c <= new Date(now.getFullYear(), mi + fwd + 1, 0, 23, 59, 59);
+    }
+    if (item.deadlineMonths.indexOf(m) !== -1 && !roundOver()) return "open";
     const next = (m % 12) + 1, next2 = (next % 12) + 1;
     if (item.deadlineMonths.indexOf(next) !== -1 || item.deadlineMonths.indexOf(next2) !== -1) return "soon";
     return "closed";
   }
   const URG_TEXT = { open: "Window open now", soon: "Opens soon", closed: "Next cycle", always: "Rolling / always open", none: "No call open" };
+
+  /* The closing day of the round that is open now, as a Date, when the entry
+     states one and it is still ahead. Used for "Open until 6 January" and for
+     the calendar's closing reminder; null whenever the badge is not "open". */
+  function closesDate(item) {
+    if (!item.closes || urgency(item) !== "open") return null;
+    const c = new Date(item.closes + "T23:59:59");
+    if (isNaN(c) || c < new Date()) return null;
+    // Only a date within this run of open months: not one from a later cycle.
+    const dm = item.deadlineMonths, now = new Date();
+    let fwd = 0;
+    while (fwd < 11 && dm.indexOf(((now.getMonth() + fwd + 1) % 12) + 1) !== -1) fwd++;
+    return c <= new Date(now.getFullYear(), now.getMonth() + fwd + 1, 0, 23, 59, 59) ? c : null;
+  }
+  const dayMonth = (d) => d.getDate() + " " + MONTHS[d.getMonth()];
+  function urgText(item, urg) {
+    const c = urg === "open" ? closesDate(item) : null;
+    return c ? "Open until " + dayMonth(c) : URG_TEXT[urg];
+  }
 
   /* ───────────────── scoring ───────────────── */
   function score(item, p) {
@@ -729,7 +763,7 @@
     // A dot for scanning and words for meaning: the status used to be a
     // coloured stripe down the card's edge, which said nothing to anyone who
     // cannot tell green from amber.
-    bits.push('<span class="urg urg-' + urg + '">' + esc(URG_TEXT[urg]) + '</span>');
+    bits.push('<span class="urg urg-' + urg + '">' + esc(urgText(item, urg)) + '</span>');
     if (item.zeroCost) bits.push('<span class="r-free">Costs you nothing</span>');
     return '<p class="record">' + bits.join('<span class="sep">/</span>') + '</p>';
   }
@@ -2226,6 +2260,8 @@
     const m = new Date().getMonth() + 1, u = urgency(item);
     const dm = item.deadlineMonths || [];
     if (u === "open") {
+      const c = closesDate(item);
+      if (c) return { cls: "urg urg-open" + (c.getMonth() + 1 === m ? " dl-closing" : ""), t: "Closes " + dayMonth(c) };
       let last = m;
       for (let k = 1; k < 12; k++) { const nx = ((m - 1 + k) % 12) + 1; if (dm.indexOf(nx) === -1) break; last = nx; }
       return last === m ? { cls: "urg urg-open dl-closing", t: "Closes this month" }
@@ -2566,8 +2602,9 @@
     h += '</div>';
     if (datedCount) {
       h += '<p class="ics-note">Downloads a calendar file you can open in Google Calendar, Apple Calendar or Outlook. ' +
-           'These are <strong>month-level reminders</strong> set to the first of each opening month, not exact dates — ' +
-           'windows shift every cycle, so each reminder carries the official page to confirm against.</p>';
+           'A programme that is open now gets a reminder for when it closes: the exact day where its official page gives one, ' +
+           'otherwise the first of its last open month. The rest get one on the first of the month their window opens. ' +
+           'Windows shift every cycle, so <strong>each reminder carries the official page</strong> to confirm against.</p>';
     }
     h += prepListHTML(items);
     h += '<div class="cards">' + items.map((i) => cardHTML({ item: i, urg: urgency(i), reasons: [] }, null)).join("") + '</div>';
@@ -2657,10 +2694,12 @@
   }
 
   /* ───────────────── calendar export ─────────────────
-     The data carries deadline MONTHS, not exact dates — windows move every
-     cycle, so inventing a precise day would be false precision. Each event
-     is therefore an all-day reminder on the 1st of the opening month, with
-     the real window text and the official URL in the body. */
+     The data carries deadline MONTHS, plus an exact closing day (`closes`)
+     only where the official page states one for the round that is open, so
+     a day is never invented. A round open now gets a closing reminder (that
+     day, else the 1st of its last open month); anything else gets "Window
+     opens" on the 1st of its next opening month. Each carries the real
+     window text and the official URL in the body. */
   function hasFixedWindow(item) {
     return !!(item.deadlineMonths && item.deadlineMonths.length && item.deadlineMonths.length < 12);
   }
@@ -2695,27 +2734,47 @@
     return parts.map((s, i) => (i === 0 ? s : " " + s)).join("\r\n");
   }
 
-  function nextDateForMonth(month) {
-    // The next occurrence of that month, so a January window on a December
-    // visit lands next year rather than in the past.
-    const now = new Date();
-    const y = month >= now.getMonth() + 1 ? now.getFullYear() : now.getFullYear() + 1;
-    return { y: y, m: month };
-  }
-
   function downloadICS(items) {
     const pad = (n) => String(n).padStart(2, "0");
     const stamp = new Date().toISOString().replace(/[-:]/g, "").split(".")[0] + "Z";
     const L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Dreams Counsellor//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
 
     items.filter(hasFixedWindow).forEach(function (item) {
-      const earliest = item.deadlineMonths.slice().sort(function (a, b) {
-        const now = new Date().getMonth() + 1;
-        return ((a - now + 12) % 12) - ((b - now + 12) % 12);
-      })[0];
-      const d = nextDateForMonth(earliest);
-      const start = d.y + pad(d.m) + "01";
-      const endDate = new Date(Date.UTC(d.y, d.m - 1, 2));
+      // A round that is open now gets a CLOSING reminder: until December 2026
+      // every open entry got "Window opens" on the 1st of the current month,
+      // a date already behind the reader, with its alarm a week before that.
+      // The exact day when the entry states it, else the 1st of the last open
+      // month ("closes in January"), else today when it closes this month.
+      const today = new Date(), open = urgency(item) === "open";
+      let d, summary, alarm, uid;
+      if (open) {
+        const c = closesDate(item);
+        const dm = item.deadlineMonths, m0 = today.getMonth();
+        let fwd = 0;
+        while (fwd < 11 && dm.indexOf(((m0 + fwd + 1) % 12) + 1) !== -1) fwd++;
+        const last = new Date(today.getFullYear(), m0 + fwd, 1);
+        const day = c || (fwd ? last : today);
+        d = { y: day.getFullYear(), m: day.getMonth() + 1, d: day.getDate() };
+        summary = c ? "Closes " + dayMonth(c) + ": " + item.name
+          : fwd ? "Closes in " + MONTHS[last.getMonth()] + ": " + item.name : "Closes this month: " + item.name;
+        alarm = item.name + (c ? " closes on " + dayMonth(c) : " is in its last month");
+        uid = item.id + "-close-" + d.y + pad(d.m);
+      } else {
+        // The start of the next run of open months, never the middle of one.
+        const m = today.getMonth() + 1, dm = item.deadlineMonths;
+        let k = 1;
+        for (; k <= 12; k++) {
+          const mm = ((m - 1 + k) % 12) + 1, prev = ((mm + 10) % 12) + 1;
+          if (dm.indexOf(mm) !== -1 && dm.indexOf(prev) === -1) break;
+        }
+        if (k > 12) k = 1;
+        d = { y: today.getFullYear() + Math.floor((m - 1 + k) / 12), m: ((m - 1 + k) % 12) + 1, d: 1 };
+        summary = "Window opens: " + item.name;
+        alarm = item.name + " — application window opens soon";
+        uid = item.id + "-" + d.y;
+      }
+      const start = d.y + pad(d.m) + pad(d.d);
+      const endDate = new Date(Date.UTC(d.y, d.m - 1, d.d + 1));
       const end = endDate.getUTCFullYear() + pad(endDate.getUTCMonth() + 1) + pad(endDate.getUTCDate());
       const imp = impactOf(item);
 
@@ -2735,16 +2794,18 @@
       // The UID suffix keeps the product's old name on purpose: it is an identifier,
       // not text anyone reads, and changing it would make a calendar that already
       // holds these deadlines import every one of them a second time.
-      L.push("UID:" + item.id + "-" + d.y + "@dream-counsellor");
+      L.push("UID:" + uid + "@dream-counsellor");
       L.push("DTSTAMP:" + stamp);
       L.push("DTSTART;VALUE=DATE:" + start);
       L.push("DTEND;VALUE=DATE:" + end);
-      L.push(icsFold("SUMMARY:" + icsEscape("Window opens: " + item.name)));
+      L.push(icsFold("SUMMARY:" + icsEscape(summary)));
       L.push(icsFold("DESCRIPTION:" + icsEscape(desc)));
       L.push(icsFold("URL:" + icsEscape(item.url)));
-      // Nudge a week ahead of the month opening, so it is actionable.
-      L.push("BEGIN:VALARM", "TRIGGER:-P7D", "ACTION:DISPLAY",
-             icsFold("DESCRIPTION:" + icsEscape(item.name + " — application window opens soon")), "END:VALARM");
+      // Nudge a week ahead, so it is actionable; a reminder that would fall
+      // before today is left out rather than firing late.
+      const lead = Math.min(7, Math.floor((Date.UTC(d.y, d.m - 1, d.d) - Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / 864e5));
+      if (lead > 0) L.push("BEGIN:VALARM", "TRIGGER:-P" + lead + "D", "ACTION:DISPLAY",
+             icsFold("DESCRIPTION:" + icsEscape(alarm)), "END:VALARM");
       L.push("END:VEVENT");
     });
 
