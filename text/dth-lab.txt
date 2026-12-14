@@ -1,0 +1,473 @@
+url: https://www.dthlab.org/research-fellows
+final: https://www.dthlab.org/research-fellows
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 27308
+
+ABOUT
+
+About DTH-Lab
+Steering committee
+Partners
+Our team
+Current opportunities
+
+OUR WORK
+
+How we work
+Digitally enabled health systems
+Digital determinants of health
+Well-being online
+
+YOUTH
+
+Youth as co-creators
+Regional Youth Champions
+Research Fellows
+#MyHealthFutures Youth Network
+
+Initiatives
+
+The Lancet FT Commission
+Lancet Series on DDOH
+WHO policy brief on DDOH
+Digital and AI governance
+Being Online
+Youth in science + PLOS
+Data solidarity + Uni Vienna
+WHO Youth Council
+Digital citizenship + CoE Events RESOURCES
+
+Research Fellows
+
+Introduction
+
+The DTH-Lab fellowship programme offers students and early career professionals from low and middle-income countries opportunities to support a specific area of the Lab’s research or analysis.
+
+The fellowship programme aims to build the capacity of future health leaders to shape policy and governance issues related to the digital transformations of health.
+Current opportunities
+
+Research Fellows 2026 cohort
+
+Lilian Ngina
+National policies for young people's digital well-being
+
+Adaeze Ozoagu
+AI competencies and the health workforce
+
+Gea Melinda
+National policies for young people's digital well-being
+
+Kumo Walters Nshom
+Digital citizenship for health: What are the building blocks?
+
+Ahmed Atef Salman
+Emerging roles in an AI-enabled health workforce
+
+Alicia Maldonado
+National policies for young people's digital well-being
+
+Jahnoy St. Jacques
+Mapping national digital health services for young people
+
+Victor Femi-Lawal
+National policies for young people's digital well-being
+
+Egypt
+Ahmed Atef Salman
+
+Emerging roles in an AI-enabled health workforce
+
+Ahmed is an Egyptian medical affairs professional and MSc candidate in Clinical Epidemiology whose work sits between creative storytelling, insights generation and digital transformation. His experience spans project management, health care communication, compliance and real-world evidence generation, but the recurring theme across his work has been making complex scientific information more practical, accessible and useful in real-world settings. This has gradually shaped his interest in how digital tools are changing healthcare communication, workflows and the skills health professionals need to work confidently in an AI-enabled future.
+
+No items found.
+
+Cameroon
+Kumo Walters Nshom
+
+Digital citizenship for health: What are the building blocks?
+
+Kumo is an early-career sociologist and researcher from Cameroon with a Master’s degree in Sociology, specializing in Population and Development. His work focuses on digital systems, health equity, youth inclusion and socialinclusion, particularly among marginalized and displaced populations. Kumo hascontributed to research and innovation initiatives with organizations includingthe UNDP Accelerator Lab Cameroon and the Expanded Programme on Immunization (PEV). His interests include digital health, digital citizenship, and equitable access to health information and services. As a DTH-Lab Research Fellow, he explores how inclusive digital technologies can strengthen young people’s engagement with digital health systems.
+‍
+
+No items found.
+
+Jamaica
+Jahnoy St. Jacques
+
+Mapping national digital health services for young people
+
+Dr Jahnoy St. Jacques is a Medical Officer with the Southeast Regional Health Authority (SERHA) in Kingston, Jamaica and is currently pursuing an MA in International Relations at Schiller International University. His work spans digital health, health policy and clinical research, with a particular interestin strengthening health systems through innovation and technology. He serves in leadership roles with both the Jamaica Medical Doctors’ Association and the National Youth Advisory Council of Jamaica, contributing to policy development and youth engagement. As a DTH-Lab Research Fellow, he is mapping national digital health services for young people to identify opportunities for more equitable and responsive digitally enabled health systems. He holds a Bachelor of Medical Sciences (BMSc), Bachelor of Medicine and Bachelor of Surgery (MBBS), MBA and Master of Project Management alongside an American Heart Association Certified Professional in Telehealth (AHA-CPAHA) designation.
+
+No items found.
+
+Nigeria
+Victor Femi-Lawal
+
+National policies for young people's digital well-being
+
+Victor is a medical student and global health researcher from Nigeria with a focus on digital health governance and young people’s well-being. He has authored more than 20 peer-reviewed publications, including in The Lancet , and has presented his work at international conferences across four continents. Victor previously served as Vice President of the Federation of African Medical Students’ Associations (FAMSA) and co-designed the Africa Youth in Digital Health Network with Africa CDC and GIZ. As a DTH-Lab Research Fellow, he is examining how countries with large youth populations govern digital well-being across health, technology, education and data protection sectors, with the aim of developing actionable recommendations for more youth-centred digital governance.
+
+No items found.
+
+Indonesia
+Gea Melinda
+
+National policies for young people's digital well-being
+
+Gea is a Research Associate at the Center for Indonesia’s Strategic Development Initiatives (CISDI), Jakarta, where she supports research and policy advocacy to strengthen health governance. Her work focuses on translating evidence into policy, with experience spanning digital health, health systems and universal health coverage. She has collaborated with WHO Indonesia on digital tools for tobacco cessation and led research on life-course approaches to health monitoring systems. Gea’s current interests include the relationship between digital environments and young people’s health and well-being. She holds an M.Sc. in Health Sciences from Kobe University, Japan, supported by a full scholarship from the Indonesian government. Gea holds an M.Sc. in Health Sciences from Kobe University, Japan, supported by a full scholarship from the Indonesian government.
+
+No items found.
+
+Peru
+Alicia Maldonado
+
+National policies for young people's digital well-being
+
+Alicia is a Peruvian medical doctor, with an MSc in Global Health Policy at London School of Hygiene & Tropical Medicine. She has been the Peruvian Youth Delegate to the UN and former climate negotiator at UNFCCC COP27. She has been an advocate for health, climate and debt justice for several years. She has been a research assistant at Instituto de Medicina Tropical Alexander von Humboldt in Universidad Peruana Cayetano Heredia.
+
+No items found.
+
+Kenya
+Lilian Ngina
+
+National policies for young people's digital well-being
+
+Lilian is a global health researcher and knowledge management consultant working at the intersection of health, gender and data science to explore how evidence can better shape policy, practice and social change. Her work spans research, digital health, policy analysis and science communication, with a growing focus on the social and political dimensions of health inequities in Africa. She has worked with local and international organizations, including the Population Council and John Snow Inc, and is passionate about mentorship, public engagement and building spaces that support emerging African researchers. Lilian is currently pursuing a master's degree in Reproductive Health Rights and Policy at Amref International University.
+
+No items found.
+
+Nigeria
+Adaeze Ozoagu
+
+AI competencies and the health workforce
+
+Adaeze is a Nigerian medical doctor and AI governance researcher with experience governing three AI-enabled health products in Nigeria, including a cervical cancer screening tool. She has contributed to policy development and youth engagement through leadership roles in the International Junior Doctors Association and the Federation of African Medical Students’ Associations, including drafting policy statements for the WHO Regional Committee for Africa. Her interests include responsible AI, digital health governance and health workforce development, development and she recently launched Clinician In The Loop, a YouTube channel exploring AI governance in healthcare. She holds an MBBS from Enugu State University of Science and Technology and is currently pursuing MSc degrees in Public Health and Data Science.
+
+No items found.
+
+Alumni
+
+André Thiombiano
+The impact of digital determinants on nutrition
+
+Clare Kahuma
+Advancing solidarity-based data governance in the health sector
+
+Erza Selmani
+Global digital technology companies and young people’s health
+
+Esther Opone
+African digital technology companies and young people’s health
+
+Ratu Bintang Assyifa Arweys
+Measuring meaningful youth engagement and impact
+
+Helen Adesoba
+Digital first health systems (Nigeria)
+
+Hein Thu
+Digital citizenship education for health
+
+Jyoti Chaudhary
+Analysing Digital Determinants of Health data trends
+
+Anyesha Mitra
+Digital first health systems (India)
+
+Leila Haroon
+Analysis of national digital health strategies
+
+Preetika Banerjee
+Longitudinal data on digital determinants of health
+
+Racheal Ogundipe
+Digital health citizenship
+
+Shajoe Lake
+AI governance for youth health and well-being
+
+Rupal Jain
+Trust and digital health ecosystems
+
+Oluwapelumi Solagbade
+Healthy digital diets: A review of existing guidelines
+
+Faith Murage
+Digital childhood profiles
+
+India
+Rupal Jain
+
+Trust and digital health ecosystems
+
+Rupal is a sustainable development practitioner, particularly working at the intersection of environment and health. She has worked extensively on global health policies, with particular attention to differential vulnerability and behavioural health. She has previously worked as a researcher at the Indian Council of Medical Research. Rupal holds a master's degree in sustainable development practice from TERI School of Advanced Studies, India. She has also been involved with the UN Sustainable Development Solutions Network-youth (UN-SDSNy), where she led initiatives aimed at disseminating knowledge about sustainable development goals.
+
+Trust in Digital Health
+Exploring Barriers and Enablers Among Youth
+Read the report
+
+Nigeria
+Racheal Ogundipe
+
+Digital health citizenship
+
+Racheal is a public health professional dedicated to advancing SDG 3 and promoting universal health coverage. With a master’s degree in public health, she has extensive experience in research, including country-level research for the Lancet commission on cancer and health systems. She also serves as a public health analyst at a leading health tech firm in Nigeria. Racheal is passionate about digital health solutions and their role in improving global health outcomes. She is committed to leveraging her expertise to drive transformative change in public health through innovative technology and leadership.
+
+Digital Health Citizenship
+Mapping Existing Tools for Digital, Health and Civic Literacy
+Read the report
+
+Digital citizenship for health: Platform assessment for cooperation, sustainability and impact
+Rachael Ogundipe’s latest research for DTH-Lab examines what it would take to build a DC4H platform by drawing lessons from two existing models: the Digital Citizenship+ Resource Platform (DCRP) and Better Internet for Kids (BIK). These examples were selected for their youth-centred design and multi-stakeholder approach.
+Read the report
+
+India
+Preetika Banerjee
+
+Longitudinal data on digital determinants of health
+
+Preetika is an incoming PhD student in Health Economics and Outcomes Research at the University of Washington. She holds an MSPH from Johns Hopkins and a BE in Biotechnology from PES Institute of Technology. Her research interests include preventative interventions, disease modeling and health equity. As a Research Fellow at the DTH-Lab, she is working on longitudinal data to assess the impact of digital health interventions on young people's well-being. Preetika is passionate about leveraging digital technologies to improve health outcomes and is dedicated to using evidence-based approaches to strengthen health systems and enhance the well-being of young individuals.
+
+Digital Interventions for Youth Health: Insights from a Comprehensive Scoping Review
+Exploring Longitudinal Impacts of Everyday Digital Technology Use on Youth Well-being
+Read the report
+
+Kenya
+Leila Haroon
+
+Analysis of national digital health strategies
+
+Leila is an experienced research data analyst based in Nairobi, Kenya. She has over 3.5 years specializing in digital transformation across emerging markets. She excels in sourcing, analysing and visualizing data to meet client needs effectively, driving impactful research outcomes and managing complex projects.
+
+National Digital Health Strategies
+
+Read the report
+
+India
+Jyoti Chaudhary
+
+Analysing Digital Determinants of Health data trends
+
+A research analyst specializing in healthcare and demographic research and public healthcare monitoring and evaluation (M&E), Jyoti has an established track record of collaborating with the Indian Ministry of Health and Family Welfare, providing M&E consultancy, assessing major government health initiatives under the National Health Mission, and managing large-scale projects like the Longitudinal Ageing Study in India. She has also served as an external monitor for the monitoring and evaluation of the Mission Indradhanush, commissioned by UNICEF. Her research expertise lies in addressing contemporary healthcare issues, studying the Indian public healthcare system, and performing policy analysis with data-driven insights.
+
+Building a Healthier Future through Digital Inclusion for India’s Youth
+
+Read the report
+
+Nigeria
+Helen Adesoba
+
+Digital first health systems (Nigeria)
+
+Helen is a seasoned public health researcher and health economist with over a decade of experience in conducting impactful studies. Driven by her passion for improving population health through evidence-based research and policy development, she specializes in leveraging health economics to optimize resource allocation in healthcare systems. Recognising the transformative potential of digital technologies in healthcare, Helen is at the forefront of exploring how these innovations can enhance healthcare access and delivery. Her current work aims to provide evidence-based insights on the integration of digital health solutions to improve youth health outcomes. Helen holds dual master's degrees in Public Health and Health Economics.
+
+Toward Digital First Health Systems in Nigeria
+A Focus on Adolescents and Young Adults
+Read the report
+
+Nigeria
+Esther Opone
+
+African digital technology companies and young people’s health
+
+Esther is invested in adding value to lives and spaces through health technology, research and civic engagement. As a digital health product manager, she leverages her biomedical science background and AI-powered technology to optimize healthcare delivery in Africa’s underserved settings. She is a One HealthTech fellow, President of the African Digital Health Professionals Network, Graduate Fellow of the West African Institute of Public Health, and an ambassador for Africa Digital Epidemiology and Innovation Network. Esther’s commitment to digitally-enabled healthcare transformation has earned some recognition, including from Junior Chamber International, 16 Emerging Women Leaders and Digital Health Africa.
+
+Safeguarding the Digital Generation
+Qualitative Analysis of African-based Digital Technology Companies’ Policies impacting African Youth Health and Well-being
+Read the report
+
+Kosovo
+Erza Selmani
+
+Global digital technology companies and young people’s health
+
+Erza is a researcher and consultant in the health and social domain. She studied digital health systems in the UK and is currently doing her PhD studies in Germany with a focus on digital and robotic interventions in health. She is engaged in several international projects in health research and development. Her research interests revolve around the health and social science fields, digital technologies that improve health/social well-being, social prescribing and user-centred design. She has co-authored several publications in peer review journals.
+
+Analysing Major Tech Companies’ Policies and Strategies for the Health and Safety of Young Users
+
+Read the report
+
+Navigating the digital playground: Youth health amid tech promises and practices
+In a new piece of research for DTH-Lab, Erza Selmani examines the gap between public claims, made by social media platforms, on protecting young people online and the internal knowledge and reality of their practices.
+Read the report
+
+India
+Anyesha Mitra
+
+Digital first health systems (India)
+
+Anyesha is a seasoned social impact professional with over seven years of experience in monitoring, learning and evaluation (MLE), policy advocacy, and project management within various public health domains. In her previous roles, she has contributed to MLE initiatives for child immunization programmes in India on behalf of John Snow India Pvt. Ltd. Additionally, she possesses extensive experience in policy advocacy and government relations, supporting international medical device and pharmaceutical companies in formulating their advocacy strategies to enhance market access. Anyesha is a strong advocate for leveraging technology to develop straightforward yet effective solutions for addressing complex developmental challenges, which has sparked her interest in digital health.
+
+Evolution of Youth-friendly Digital Health System in India: An Analysis
+
+Read the report
+
+Jamaica
+Shajoe Lake
+
+AI governance for youth health and well-being
+
+Shajoe is pursuing a PhD in global health law on a UKRI ESRC doctoral scholarship at the University of Warwick. His research sits at the intersection of critical political economy, aesthetics, international law and global health. He is currently a research assistant on a Wellcome Trust funded interdisciplinary research project on health apps in sub-Saharan Africa. He uses co-creation methods to analyze data protection frameworks and engages key stakeholders in sub-Saharan Africa, investigating how these frameworks protect health data, how health apps operate in practice, and whether current frameworks are adequately responding to potential problems. Previously, Shajoe was an international legal adviser at the Global Strategy Lab, providing counsel on addressing antimicrobial resistance through legal interventions. He was a research fellow at the O’Neill Institute for National and Global Health Law, leading and supporting programmes in the Caribbean. Shajoe holds an LLB First Class from the University of the West Indies, an LLM from Georgetown University, where he received the Global Health Law Scholarship, and an MA in Social Science Research from the University of Warwick. Shajoe is a Bloomberg Philanthropies healthy food policy fellow.
+
+Youth health and well-being in national, regional and global AI governance instruments
+This report by research fellow, Shajoe Lake, analyses how national and multinational AI governance instruments address youth health and well-being. It introduces the Y5 (Youth Five) Futures Framework and presents a systematic review of 10 multinational and 29 national AI governance instruments, highlighting the extent to which they include or overlook youth health and well-being.
+Read the report
+
+Indonesia
+Ratu Bintang Assyifa Arweys
+
+Measuring meaningful youth engagement and impact
+
+Bintang is a development professional working across research, programme implementation, and monitoring and evaluation. She has worked with organizations such as Ashoka Indonesia and UN Women on issues related to gender equality, youth engagement and public policy. She is passionate about informing and designing inclusive programmes for women and youth and will be channelling this passion to DTH-Lab as she investigates how to measure meaningful youth engagement and impact. In her community, she founded Leadership Lens, a youth-led initiative promoting peace leadership among young people. Based in Jakarta, she currently works at Baker & York and holds a degree in International Relations from Tokyo International University.
+
+Measuring meaningful youth engagement and impact
+The purpose of this study by research fellow Ratu Bintang Assyifa Arweys is to assess the meaningful engagement of RYCs in DTH-Lab’s work, by evaluating their perspectives and experience in co-designing initiatives and joining governance processes, through activities in co-creation, intergenerational interaction and mentorship and engaging with policy-making processes.
+Read the report
+
+Nigeria
+Oluwapelumi Solagbade
+
+Healthy digital diets: A review of existing guidelines
+
+Oluwapelumi is a medical student at Obafemi Awolowo University, Nigeria, and a rising global health leader passionate about global neurology, healthy use of digital technologies and equitable brain health systems in low-resource settings. He aims to tackle complex neurological problems by becoming a translational multidisciplinary scientist with work spanning computational neuroscience, basic medical sciences, neuroimaging and precision medicine. Driven by the urgent need to address disparities in neurological care, he currently serves as lead investigator for many research projects addressing the gaps in quality neurosurgery delivery care and health systems strengthening in Africa at the Mission BRAIN Neurosurgery Research Fellowship. Oluwapelumi has a deep commitment to equity, cross disciplinary collaboration and open science, he hopes to inspire transformative change in the delivery of brain health across borders.
+
+Healthy digital diets: A review of existing guidelines for young people’s technology use
+This report by DTH-Lab Research Fellow, Oluwapelumi Solagbade presents the findings of a systematic desk review and quantitative analysis of thirty-six global, regional and national guidelines, published 2015-2025, on the topic of healthy use of digital technologies by children and adolescents.
+Read the report
+
+Myanmar/Thailand
+Hein Thu
+
+Digital citizenship education for health
+
+Hein Thu is a junior medical doctor and public health researcher from Myanmar with a Masters of Public Health degree from Harvard T.H. Chan School of Public Health and has contributed to healthcare research at the International Health Policy Program (IHPP) in Thailand, focusing on migrant health. He co-founded FOC Teleclinic, a humanitarian telemedicine initiative and led Burma Academy, a nonprofit Massive Open Online Courses (MOOC) education platform for youth affected by conflict. His research focuses on digital health, AI and health equity – especially for vulnerable groups such as migrants. He is eager to learn how digital citizenship education can support health systems strengthening in vulnerable communities and crisis-prone areas.
+
+Digital citizenship education for the health and well-being of young people in Europe
+As the European Year of Digital Citizenship Education 2025 draws to a close, DTH-Lab Research Fellow, Hein Thu, takes a timely look at opportunities to embed health within DCE – so Europe can foster a generation of empowered, ethical and health-conscious digital citizens who co-create fairer and more resilient digital societies.
+Read the report
+
+Kenya
+Faith Murage
+
+Digital childhood profiles
+
+Faith is a Kenyan medical doctor and health journalist passionate about the intersection of digital innovation and child health. With a strong foundation in medicine and a gift for storytelling, she translates complex health topics into accessible, impactful narratives that inform policy and empower communities. As a health writer at Digital Health Africa Faith crafts data-driven reports and insights that spotlight the evolving digital health landscape across the continent. She is particularly interested in how digital environments influence children's well-being – both as a research focus and a social advocacy issue. With over 70 published articles covering health equity, wellness and frontline healthcare worker experiences, Faith brings a unique perspective rooted in both clinical experience and communication expertise. Her contributions aim to bridge the gap between data, lived realities and action.
+
+Digital childhood profiles 2026
+DTH-Lab Research Fellow, Faith Murage, has reassessed the digital childhood profiles in response to new evidence on digital determinants of health. This report synthesises the literature and proposes revised digital profiles to inform actions to address access inequalities, children's digital experiences and emerging factors such as artificial intelligence.
+Read the report
+
+Uganda
+Clare Kahuma
+
+Advancing solidarity-based data governance in the health sector
+
+Clare is a software engineer passionate about integrating technology into health data and communication. She is currently pursuing a Master’s in Health Informatics, focusing on translating complex research into actionable insights. Clare serves as a Health Communications Officer with the Centers for Antimicrobial Optimization Network (CAMO-Net) Uganda hub at the Infectious Diseases Institute. In this role, she simplifies and disseminates scientific findings to support evidence-based decision-making in public health. She is a trainee under the Health Data Science Capacity Building Grant for the African continent, hosted by the University of KwaZulu-Natal in South Africa. Her current research focuses on predicting multi-drug resistance in people with bacterial infections at the point of care. Her interests lie at the intersection of health informatics, research and science communication. Clare values care and collaboration, and believes in the power of storytelling to harness data for meaningful change in health behaviours and outcomes.
+
+Harnessing data for smarter antimicrobial stewardship: A case study on data solidarity in action
+This paper by DTH-Lab Research Fellow, Clare Kahuma Allelua, presents case studies on operationalizing data solidarity, a data governance approach that promotes collective benefit, mitigates shared risks and ensures that value generated from digital practice is distributed fairly across society.
+Read the report
+
+Burkina Faso
+André Thiombiano
+
+The impact of digital determinants on nutrition
+
+André is a medical doctor and clinical investigator from Burkina Faso, driven by a passion for improving health outcomes and advancing equity through research. He leads clinical activities and research data management at the Clinical Research Unit of Nanoro, where he contributes to evidence generation for public health decision-making. Currently completing a Master’s in Human Nutrition, André brings expertise in epidemiology, digital health and health project management. As a DTH-Lab Fellow, he is exploring how digital determinants influence young people's nutrition.
+
+The impact of digital transformations on young people’s nutrition
+In a new report, DTH-Lab research fellow, André Thiombiano, provides a comprehensive overview of how digital determinants influence nutrition and shares recommendations for targeted policy action and proposed avenues for in-depth research exploration.
+Read the report
+
+Digital transformations for health achieving the future we want
+
+LinkedIn Instagram Bluesky Facebook Contact us
+
+Sign up to our newsletter to stay updated on news, events, and career opportunities.
+NEWSLETTER
+
+© 2026 DTH-Lab. All Rights Reserved.
+Legal Notice Privacy Policy
+
+---- links on the page ----
+(no text) -> https://www.dthlab.org/
+About DTH-Lab -> https://www.dthlab.org/about
+Steering committee -> https://www.dthlab.org/about?section=steering-committee
+Partners -> https://www.dthlab.org/about?section=partners
+Our team -> https://www.dthlab.org/about?section=our-team
+Current opportunities -> https://www.dthlab.org/current-opportunities
+How we work -> https://www.dthlab.org/our-work
+Digitally enabled health systems -> https://www.dthlab.org/digitally-enabled-health-systems
+Digital determinants of health -> https://www.dthlab.org/digital-determinants-of-health
+Well-being online -> https://www.dthlab.org/digital-citizenship-for-health
+Youth as co-creators -> https://www.dthlab.org/youth
+Regional Youth Champions -> https://www.dthlab.org/regional-youth-champions
+Research Fellows -> https://www.dthlab.org/research-fellows
+#MyHealthFutures Youth Network -> https://www.dthlab.org/myhealthfutures-youth-network
+The Lancet FT Commission -> https://www.dthlab.org/the-lancet-ft-commission
+Lancet Series on DDOH -> https://www.dthlab.org/evidence-on-digital-determinants-of-health-the-lancet-series
+WHO policy brief on DDOH -> https://www.dthlab.org/shaping-policy-digital-determinants-of-health-whoeurope
+Digital and AI governance -> https://www.dthlab.org/digital-governance
+Being Online -> https://www.dthlab.org/being-online-gallery
+Youth in science + PLOS -> https://www.dthlab.org/increasing-youth-participation-in-science-with-plos
+Data solidarity + Uni Vienna -> https://www.dthlab.org/data-solidarity
+WHO Youth Council -> https://www.dthlab.org/co-creating-healthy-societies-through-the-who-youth-council
+Digital citizenship + CoE -> https://www.dthlab.org/empowering-young-people-as-digital-citizens-for-health-with-council-of-europe
+Events -> https://www.dthlab.org/events
+RESOURCES -> https://www.dthlab.org/resources
+(no text) -> https://www.dthlab.org/search
+Current opportunities -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/6a3291b516d85a71556d1279_2026_06%20_%20DTH-Lab%20DEHS%20framework%20%E2%80%93%C2%A0summary%20brief.pdf
+(no text) -> https://www.linkedin.com/in/ahmedatef22
+(no text) -> http://www.linkedin.com/in/kumo-walters-n-5035181b9
+(no text) -> https://www.linkedin.com/in/jahnoy-st-jacques
+(no text) -> https://www.linkedin.com/in/victor-femi-lawal
+(no text) -> https://www.linkedin.com/in/gea-melinda
+(no text) -> https://www.linkedin.com/in/alicia-maldonado-felix
+(no text) -> https://www.linkedin.com/in/lilianngina/
+(no text) -> http://linkedin.com/in/adaeze-ozoagu-md-cnp-pmd-pro-b9abaa1ab/
+(no text) -> https://www.linkedin.com/in/rupal-jain-97371118a/
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a39a46204d329f016d6b_Rupal-Jain-Trust-in-Digital-Health.pdf
+(no text) -> https://www.linkedin.com/in/rachealogundipe/
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a644f8069a46c1596c27_Racheal-Ogundipe-Digital-Health-Citizenship.pdf
+Read the report -> https://www.dthlab.org/articles/digital-citizenship-for-health-platform-assessment-for-cooperation-sustainability-and-impact
+(no text) -> https://www.linkedin.com/in/preetika-banerjee/
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a66cc355f09a11a5725a_Preetika-Banerjee-Digital-Interventions-for-Youth-Health.pdf
+(no text) -> https://www.linkedin.com/in/leilaharoon/
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a825ee8ba14ddc79a06a_Leila-Haroon-Report.pdf
+(no text) -> https://www.linkedin.com/in/jyoti-chaudhary-591859a1/
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a8059ff73dabefc24d69_Jyoti-Chaudhary-Research-60325.pdf
+(no text) -> http://www.linkedin.com/in/helen-adesoba-mph-900a8277
+(no text) -> https://x.com/AdesobaHelen?t=OiQlZtjwX2K3cnFlhntS0g&s=09
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a7205e23e97f60f3732c_Helen-Adesoba-Toward-DFHS-in-Nigeria-N.pdf
+(no text) -> https://www.linkedin.com/in/estheropone/
+(no text) -> http://www.x.com/thevalueadder
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a6a9197ca8d8c96020d7_Esther-Opone-Safeguarding-the-Digital-Generation-Jan25.pdf
+(no text) -> https://www.linkedin.com/in/erza-selmani/
+(no text) -> https://x.com/erzasel
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a6fe950c4555b6ace27a_Erza-Selmani-Analysing-Major-Tech-Companies-Policies-and-Strategies-for-the-Health.pdf
+Read the report -> https://www.dthlab.org/articles/navigating-the-digital-playground
+(no text) -> https://www.linkedin.com/in/anyeshamitra/
+Read the report -> https://cdn.prod.website-files.com/687cbb29cf02b40319f0acdf/68e5a778ac9ee6e790706eb9_Anyesha-Mitra-Research.pdf
+(no text) -> https://www.linkedin.com/in/shajoelake/
+Read the report -> https://www.dthlab.org/articles/youth-health-and-well-being-in-national-regional-and-global-ai-governance-instruments
+(no text) -> https://www.linkedin.com/in/ratuarweys
+Read the report -> https://www.dthlab.org/articles/measuring-meaningful-youth-engagement-and-impact
+(no text) -> https://www.linkedin.com/in/oluwapelumi-solagbade-46b29b289/
+Read the report -> https://www.dthlab.org/articles/healthy-digital-diets-a-review-of-existing-guidelines-for-young-peoples-technology-use
+(no text) -> https://www.linkedin.com/in/drheinthu?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+Read the report -> https://www.dthlab.org/articles/digital-citizenship-education-for-the-health-and-well-being-of-young-people-in-europe
+(no text) -> https://www.linkedin.com/in/faith-murage-/
+Read the report -> https://www.dthlab.org/articles/digital-childhood-profiles-2026-research-dth-lab-research-fellow
+(no text) -> https://www.linkedin.com/in/clare-k-442917122/
+Read the report -> https://www.dthlab.org/articles/harnessing-data-for-smarter-antimicrobial-stewardship-a-case-study-on-data-solidarity-in-action
+(no text) -> http://www.linkedin.com/in/andr%C3%A9-thiombiano-253828119
+Read the report -> https://www.dthlab.org/articles/the-impact-of-digital-transformations-on-young-peoples-nutrition
+(no text) -> https://www.linkedin.com/company/dth-lab/
+(no text) -> https://www.instagram.com/dthlab/
+(no text) -> https://www.facebook.com/DTHLab
+(no text) -> https://bsky.app/profile/dthlab.bsky.social
+NEWSLETTER -> https://dthlab.us5.list-manage.com/subscribe?u=c1006ec2bc091e6e55427fd7b&id=fcee5781bb
+Legal Notice -> https://www.dthlab.org/legal-notice
+Privacy Policy -> https://www.dthlab.org/privacy-policy

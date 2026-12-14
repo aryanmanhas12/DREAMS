@@ -1,0 +1,8 @@
+url: https://www.tm.mahidol.ac.th/eng/
+final: https://www.tm.mahidol.ac.th/eng/
+status: 0 (timeout)
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 0
+
+

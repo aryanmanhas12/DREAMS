@@ -1,0 +1,589 @@
+url: https://www.postgraduate.study.cam.ac.uk/apply/application-deadlines
+final: https://www.postgraduate.study.cam.ac.uk/apply/application-deadlines
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 5467
+
+Skip to main content
+
+Study at Cambridge
+
+About the University
+
+Research at Cambridge
+
+Quick links
+
+For staff
+
+For Cambridge students
+
+For alumni
+
+For our
+researchers
+
+Business and
+enterprise
+
+Colleges &
+departments
+
+Email & phone
+search
+
+Give to Cambridge
+
+Libraries
+
+Museums & collections
+
+Search site
+
+Home
+
+Study at Cambridge
+
+Undergraduate
+
+Undergraduate courses
+
+Applying
+
+Events and open days
+
+Fees and finance
+
+Postgraduate
+
+Postgraduate courses
+
+How to apply
+
+Postgraduate events
+
+Fees and funding
+
+International
+students
+
+Continuing education
+
+Executive and professional education
+
+Courses in education
+
+About the University
+
+How the
+University and Colleges work
+
+Term dates and calendars
+
+History
+
+Map
+
+Visiting the University
+
+Annual reports
+
+Equality and diversity
+
+News
+
+A global university
+
+Events
+
+Public engagement
+
+Jobs
+
+Give to Cambridge
+
+Research at Cambridge
+
+For staff
+
+For Cambridge students
+
+For alumni
+
+For our researchers
+
+Business and enterprise
+
+Colleges & departments
+
+Email & phone search
+
+Give to Cambridge
+
+Libraries
+
+Museums & collections
+
+Breadcrumb
+
+Home
+
+Applying for postgraduate courses at Cambridge
+
+Application deadlines
+
+Postgraduate Study
+
+Horizontal menu
+
+Home
+
+Student life
+
+Student life overview
+
+Why choose Cambridge
+
+Accommodation
+
+Living in Cambridge
+
+Sport, societies and music
+
+Student support and wellbeing
+
+Support for refugees
+
+Careers and prospects
+
+Chat with our students
+
+Courses
+
+Courses overview
+
+Course Directory
+
+Department directory
+
+Qualification types
+
+Part-time study
+
+Finance
+
+Finance overview
+
+Tuition fees
+
+What is my fee status?
+
+Living costs
+
+Funding
+
+Funding overview
+
+Doctoral training programmes
+
+External funding and loans
+
+Colleges
+
+Colleges overview
+
+College listing
+
+College Visit Days
+
+Applying
+
+Applying overview
+
+Application deadlines
+
+Before you apply
+
+Entry requirements
+
+International qualifications
+
+English language requirements
+
+Find a supervisor
+
+Widening access and participation
+
+How to apply
+
+Supporting documents
+
+References
+
+Application fee
+
+International applications
+
+Disabled applicants
+
+Visiting students
+
+Transferring from another university
+
+AI and postgraduate applications
+
+Admissions fraud
+
+After you apply
+
+How we assess your application
+
+Interviews
+
+Outcome of your application
+
+Your offer
+
+Changing your start date to a later term
+
+Prepare to arrive
+
+Track your application
+
+International
+
+International overview
+
+How to apply
+
+International qualifications
+
+English language requirements
+
+Visas and immigration
+
+International visits and events
+
+Student views
+
+Akhila’s story
+
+Alex’s story
+
+Huijie’s story
+
+Kelsey’s story
+
+Lu’s story
+
+Nilesh’s story
+
+Get in touch!
+
+Events
+
+Events overview
+
+Postgraduate Open Days
+
+Discover Cambridge webinars
+
+International visits and events
+
+Getting here
+
+Contact us
+
+Application deadlines
+
+Main menu
+
+Applying
+
+Application deadlines
+
+Before you apply
+
+How to apply
+
+After you apply
+
+Track your application
+
+Student life
+
+Courses
+
+Finance
+
+Funding
+
+Colleges
+
+International
+
+Events
+
+Contact us
+
+You must submit your complete application, including supporting documents, by the relevant application deadline or your application will be withdrawn.
+Your referees will also need to submit their references by the same deadline.
+Applications open in early September, and we strongly recommend applying as early as possible. Courses can reach capacity and close before the deadline. If a course closes early, this will be indicated on the course page.
+When is my application deadline?
+Your application deadline depends on your course and whether you're applying for funding.
+If you're applying for funding
+You need to check both :
+
+your course application deadline and
+the deadline for the University funding you're applying for
+You must submit your application by whichever deadline is earlier.
+Check your course and funding deadlines in the Course Directory
+If you're not applying for funding
+You must submit your application by your course deadline.
+Check your course deadline in the Course Directory
+If you’re applying for a visa or an application fee waiver
+If you're applying for a visa or an application fee waiver , you should apply much earlier than the application deadline to allow enough time for additional processing.
+All application deadlines are 11:59pm (before midnight) UK time on the stated date.
+Other important dates and deadlines
+
+Key dates for funding applications and decisions.
+Find out when you’ll hear back about your application .
+If you’re made an offer, you’ll need to meet your offer conditions by a set deadline.
+
+Applicant Portal
+
+Create, manage and track your postgraduate application.
+
+Log in
+
+Related Links
+
+Course Directory
+
+Funding opportunities
+
+Postgraduate Admissions Office
+
+About us
+
+Admissions statistics
+
+Start an application
+
+Applicant Self-Service
+
+Contact us
+
+About this site
+
+About our website
+Cookie notice
+Privacy policy
+Event booking policy
+
+University Policy and Guidelines
+
+University privacy policy
+Information compliance
+Equality and Diversity
+Terms of Study
+Student Protection Plan
+Freedom of Speech
+
+© 2026 University of Cambridge
+
+Contact the University
+
+Accessibility
+
+Freedom of information
+
+Privacy policy and cookies
+
+Statement on Modern Slavery
+
+Terms and conditions
+
+University A-Z
+
+Study at Cambridge
+
+Undergraduate
+
+Postgraduate
+
+Professional and continuing education
+
+Executive and professional education
+
+Courses in education
+
+About the University
+
+How the University
+and Colleges work
+
+Give to Cambridge
+
+Jobs
+
+Map
+
+Visiting the University
+
+Cambridge University Press & Assessment
+
+Research at Cambridge
+
+Research news
+
+About research at Cambridge
+
+Public engagement
+
+---- links on the page ----
+(no text) -> https://www.cam.ac.uk/
+Research at Cambridge -> https://www.cam.ac.uk/research?ucam-ref=global-header
+For staff -> https://www.cam.ac.uk/for-staff?ucam-ref=global-quick-links
+For Cambridge students -> https://www.cambridgestudents.cam.ac.uk/?ucam-ref=global-quick-links
+For alumni -> https://www.alumni.cam.ac.uk/?ucam-ref=global-quick-links
+For our researchers -> https://www.research-operations.admin.cam.ac.uk/?ucam-ref=global-quick-links
+Business and enterprise -> https://www.cam.ac.uk/business-and-enterprise?ucam-ref=global-quick-links
+Colleges & departments -> https://www.cam.ac.uk/colleges-and-departments?ucam-ref=global-quick-links
+Email & phone search -> https://www.cam.ac.uk/email-and-phone-search?ucam-ref=global-quick-links
+Give to Cambridge -> https://www.philanthropy.cam.ac.uk/?ucam-ref=global-quick-links
+Libraries -> https://www.libraries.cam.ac.uk/?ucam-ref=global-quick-links
+Museums & collections -> https://www.museums.cam.ac.uk/?ucam-ref=global-quick-links
+Study at Cambridge -> https://www.cam.ac.uk/study-at-cambridge?ucam-ref=global-header
+Undergraduate -> https://www.undergraduate.study.cam.ac.uk/?ucam-ref=global-header
+Undergraduate courses -> https://www.undergraduate.study.cam.ac.uk/courses?ucam-ref=global-header
+Applying -> https://www.undergraduate.study.cam.ac.uk/applying?ucam-ref=global-header
+Events and open days -> https://www.undergraduate.study.cam.ac.uk/events?ucam-ref=global-header
+Fees and finance -> https://www.undergraduate.study.cam.ac.uk/finance?ucam-ref=global-header
+Postgraduate -> https://www.postgraduate.study.cam.ac.uk/?ucam-ref=global-header
+Postgraduate courses -> https://www.postgraduate.study.cam.ac.uk/courses?ucam-ref=global-header
+How to apply -> https://www.postgraduate.study.cam.ac.uk/application-process/how-do-i-apply?ucam-ref=global-header
+Postgraduate events -> https://www.postgraduate.study.cam.ac.uk/events?ucam-ref=global-header
+Fees and funding -> https://www.postgraduate.study.cam.ac.uk/funding?ucam-ref=global-header
+International students -> https://www.internationalstudents.cam.ac.uk/?ucam-ref=global-header
+Continuing education -> https://www.ice.cam.ac.uk/?ucam-ref=global-header
+Executive and professional education -> https://www.epe.admin.cam.ac.uk/?ucam-ref=global-header
+Courses in education -> https://www.educ.cam.ac.uk/?ucam-ref=global-header
+About the University -> https://www.cam.ac.uk/about-the-university?ucam-ref=global-header
+How the University and Colleges work -> https://www.cam.ac.uk/about-the-university/how-the-university-and-colleges-work?ucam-ref=global-header
+Term dates and calendars -> https://www.cam.ac.uk/about-the-university/term-dates-and-calendars?ucam-ref=global-header
+History -> https://www.cam.ac.uk/about-the-university/history?ucam-ref=global-header
+Map -> https://map.cam.ac.uk/?ucam-ref=global-header
+Visiting the University -> https://www.cam.ac.uk/about-the-university/visiting-the-university?ucam-ref=global-header
+Annual reports -> https://www.cam.ac.uk/about-the-university/annual-reports?ucam-ref=global-header
+Equality and diversity -> https://www.equality.admin.cam.ac.uk/?ucam-ref=global-header
+News -> https://www.cam.ac.uk/news?ucam-ref=global-header
+A global university -> https://www.cam.ac.uk/a-global-university?ucam-ref=global-header
+Events -> https://www.admin.cam.ac.uk/whatson/?ucam-ref=global-header
+Public engagement -> https://www.cam.ac.uk/public-engagement?ucam-ref=global-header
+Jobs -> https://www.jobs.cam.ac.uk/
+Give to Cambridge -> https://www.philanthropy.cam.ac.uk/?ucam-ref=global-header
+Home -> https://www.postgraduate.study.cam.ac.uk/
+Applying for postgraduate courses at Cambridge -> https://www.postgraduate.study.cam.ac.uk/apply
+Student life -> https://www.postgraduate.study.cam.ac.uk/student-life
+Why choose Cambridge -> https://www.postgraduate.study.cam.ac.uk/student-life/why-cambridge
+Accommodation -> https://www.postgraduate.study.cam.ac.uk/student-life/accommodation
+Living in Cambridge -> https://www.postgraduate.study.cam.ac.uk/student-life/living-in-cambridge
+Sport, societies and music -> https://www.postgraduate.study.cam.ac.uk/student-life/sport-societies-and-music
+Student support and wellbeing -> https://www.postgraduate.study.cam.ac.uk/student-life/student-support
+Support for refugees -> https://www.postgraduate.study.cam.ac.uk/student-life/student-support/refugees
+Careers and prospects -> https://www.postgraduate.study.cam.ac.uk/student-life/careers
+Chat with our students -> https://www.postgraduate.study.cam.ac.uk/student-life/chat-with-us
+Courses -> https://www.postgraduate.study.cam.ac.uk/courses-overview
+Course Directory -> https://www.postgraduate.study.cam.ac.uk/courses
+Department directory -> https://www.postgraduate.study.cam.ac.uk/courses/departments
+Qualification types -> https://www.postgraduate.study.cam.ac.uk/courses/qualifications
+Part-time study -> https://www.postgraduate.study.cam.ac.uk/courses/part-time-study
+Finance -> https://www.postgraduate.study.cam.ac.uk/finance
+Tuition fees -> https://www.postgraduate.study.cam.ac.uk/finance/fees
+What is my fee status? -> https://www.postgraduate.study.cam.ac.uk/finance/fees/what-my-fee-status
+Living costs -> https://www.postgraduate.study.cam.ac.uk/finance/maintenance
+Funding -> https://www.postgraduate.study.cam.ac.uk/funding
+Doctoral training programmes -> https://www.postgraduate.study.cam.ac.uk/funding/doctoral-training-programmes
+External funding and loans -> https://www.postgraduate.study.cam.ac.uk/funding/external-funding-and-loans
+Colleges -> https://www.postgraduate.study.cam.ac.uk/colleges
+College listing -> https://www.postgraduate.study.cam.ac.uk/colleges/college-listing
+College Visit Days -> https://www.postgraduate.study.cam.ac.uk/events/college-visit-days
+Application deadlines -> https://www.postgraduate.study.cam.ac.uk/apply/application-deadlines
+Before you apply -> https://www.postgraduate.study.cam.ac.uk/apply/before/entry-requirements
+International qualifications -> https://www.postgraduate.study.cam.ac.uk/apply/before/international-qualifications
+English language requirements -> https://www.postgraduate.study.cam.ac.uk/apply/before/english-language-requirements
+Find a supervisor -> https://www.postgraduate.study.cam.ac.uk/apply/before/find-supervisor
+Widening access and participation -> https://www.postgraduate.study.cam.ac.uk/apply/before/widening-access
+How to apply -> https://www.postgraduate.study.cam.ac.uk/apply/how/supporting-documents
+References -> https://www.postgraduate.study.cam.ac.uk/apply/how/references
+Application fee -> https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee
+International applications -> https://www.postgraduate.study.cam.ac.uk/apply/how/international-applications
+Disabled applicants -> https://www.postgraduate.study.cam.ac.uk/apply/how/disabled-applicants
+Visiting students -> https://www.postgraduate.study.cam.ac.uk/apply/how/visiting-students
+Transferring from another university -> https://www.postgraduate.study.cam.ac.uk/apply/how/transfer-from-another-university
+AI and postgraduate applications -> https://www.postgraduate.study.cam.ac.uk/apply/how/ai-postgraduate-applications
+Admissions fraud -> https://www.postgraduate.study.cam.ac.uk/apply/how/admissions-fraud
+After you apply -> https://www.postgraduate.study.cam.ac.uk/apply/after/how-assess-application
+Interviews -> https://www.postgraduate.study.cam.ac.uk/apply/after/interviews
+Outcome of your application -> https://www.postgraduate.study.cam.ac.uk/apply/after/application-outcome
+Your offer -> https://www.postgraduate.study.cam.ac.uk/apply/after/your-offer
+Changing your start date to a later term -> https://www.postgraduate.study.cam.ac.uk/apply/after/changing-your-start-date
+Prepare to arrive -> https://www.postgraduate.study.cam.ac.uk/apply/after/prepare-to-arrive
+Track your application -> https://www.postgraduate.study.cam.ac.uk/apply/track-application
+International -> https://www.postgraduate.study.cam.ac.uk/international
+Visas and immigration -> https://www.postgraduate.study.cam.ac.uk/apply/after/visas-immigration
+International visits and events -> https://www.postgraduate.study.cam.ac.uk/international/international-visits-and-events
+Student views -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives
+Akhila’s story -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives/akhilas-story
+Alex’s story -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives/alexs-story
+Huijie’s story -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives/huijies-story
+Kelsey’s story -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives/kelseys-story
+Lu’s story -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives/lus-story
+Nilesh’s story -> https://www.postgraduate.study.cam.ac.uk/international/student-perspectives/nileshs-story
+Get in touch! -> https://www.postgraduate.study.cam.ac.uk/international/get-in-touch
+Events -> https://www.postgraduate.study.cam.ac.uk/events
+Postgraduate Open Days -> https://www.postgraduate.study.cam.ac.uk/events/openday
+Discover Cambridge webinars -> https://www.postgraduate.study.cam.ac.uk/events/discover-cambridge
+Getting here -> https://www.postgraduate.study.cam.ac.uk/events/getting-here
+Contact us -> https://www.postgraduate.study.cam.ac.uk/contact-us
+application fee waiver -> https://www.postgraduate.study.cam.ac.uk/apply/how/application-fee-waiver
+Log in -> https://apply.postgraduate.study.cam.ac.uk/applicant/login
+About us -> https://www.postgraduate.study.cam.ac.uk/about-us
+Admissions statistics -> https://www.postgraduate.study.cam.ac.uk/admissions-statistics
+Applicant Self-Service -> https://camsis.cam.ac.uk/psc/publicprod/EMPLOYEE/SA/c/UC_GRAD_APP_SELF_SERVICE.UC_PG_LOGIN_FL.GBL
+About our website -> https://www.postgraduate.study.cam.ac.uk/about-this-site
+Cookie notice -> https://www.postgraduate.study.cam.ac.uk/about-this-site/cookies
+Privacy policy -> https://www.postgraduate.study.cam.ac.uk/about-this-site/privacy-policy
+Event booking policy -> https://www.postgraduate.study.cam.ac.uk/how-we-use-participant-data
+University privacy policy -> https://www.cam.ac.uk/about-this-site/privacy-policy
+Information compliance -> https://www.information-compliance.admin.cam.ac.uk/data-protection/applicant-data
+Equality and Diversity -> http://www.equality.admin.cam.ac.uk/equality-and-diversity-cambridge/equal-opportunities-policy
+Terms of Study -> https://www.cambridgestudents.cam.ac.uk/new-students/manage-your-student-information/graduate-students/terms-study
+Student Protection Plan -> https://www.educationalpolicy.admin.cam.ac.uk/policy-index/student-engagement
+Freedom of Speech -> https://www.postgraduate.study.cam.ac.uk/freedom-speech
+Contact the University -> https://www.cam.ac.uk/about-the-university/contact-the-university?ucam-ref=global-footer
+Accessibility -> https://www.cam.ac.uk/about-this-site/accessibility?ucam-ref=global-footer
+Freedom of information -> https://www.information-compliance.admin.cam.ac.uk/foi?ucam-ref=global-footer
+Privacy policy and cookies -> https://www.cam.ac.uk/about-this-site/privacy-policy?ucam-ref=global-footer
+Statement on Modern Slavery -> https://www.governanceandcompliance.admin.cam.ac.uk/governance-and-strategy/anti-slavery-and-anti-trafficking?ucam-ref=global-footer
+Terms and conditions -> https://www.cam.ac.uk/about-this-site/terms-and-conditions?ucam-ref=global-footer
+University A-Z -> https://www.cam.ac.uk/university-a-z?ucam-ref=global-footer
+Study at Cambridge -> https://www.cam.ac.uk/study-at-cambridge?ucam-ref=global-footer
+Undergraduate -> https://www.undergraduate.study.cam.ac.uk/?ucam-ref=global-footer
+Postgraduate -> https://www.postgraduate.study.cam.ac.uk/?ucam-ref=global-footer
+Professional and continuing education -> https://www.pace.cam.ac.uk/?ucam-ref=global-footer
+Executive and professional education -> https://executiveprofessional.cam.ac.uk/?ucam-ref=global-footer
+Courses in education -> https://www.educ.cam.ac.uk/?ucam-ref=global-footer
+About the University -> https://www.cam.ac.uk/about-the-university?ucam-ref=global-footer
+How the University and Colleges work -> https://www.cam.ac.uk/about-the-university/how-the-university-and-colleges-work?ucam-ref=global-footer
+Give to Cambridge -> https://www.philanthropy.cam.ac.uk/give-now?ucam-ref=global-footer
+Jobs -> https://www.jobs.cam.ac.uk/?ucam-ref=global-footer
+Map -> https://map.cam.ac.uk/?ucam-ref=global-footer
+Visiting the University -> https://www.cam.ac.uk/about-the-university/visiting-the-university?ucam-ref=global-footer
+Cambridge University Press & Assessment -> https://www.cambridge.org/?ucam-ref=global-footer
+Research at Cambridge -> https://www.cam.ac.uk/research?ucam-ref=global-footer
+Research news -> https://www.cam.ac.uk/research/news?ucam-ref=global-footer
+About research at Cambridge -> https://www.cam.ac.uk/research/research-at-cambridge?ucam-ref=global-footer
+Public engagement -> https://www.cam.ac.uk/public-engagement?ucam-ref=global-footer

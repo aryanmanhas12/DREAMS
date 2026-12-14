@@ -1,0 +1,251 @@
+url: https://www.cochrane.org/learn
+final: https://www.cochrane.org/learn
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 3812
+
+Skip to main content
+
+Our use of cookies
+
+We use necessary cookies to make our site work. We'd also like to set optional analytics cookies to help us improve it. We won't set optional cookies unless you enable them. Using this tool will set a cookie on your device to remember your preferences. You can always change your cookie preferences at any time by clicking on the 'Cookies settings' link in the footer of every page.
+For more detailed information about the cookies we use, see our Cookies page .
+
+Necessary cookies
+Necessary cookies enable core functionality such as security, network management, and accessibility. You may disable these by changing your browser settings, but this may affect how the website functions.
+
+Analytics
+We'd like to set cookies so we can analyse our website usage with Matomo , to help us to improve our website and content. The data is anonymised and not shared with any third party. For more information see our Cookies page .
+
+Accept all
+Configure
+Accept selected
+
+English
+Español
+فارسی
+Français
+Русский
+Hrvatski
+Deutsch
+Bahasa Malaysia
+ไทย
+繁體中文
+简体中文
+Polski
+
+More languages
+
+Fewer languages
+
+About Cochrane translations
+
+Log in
+Cochrane Library
+
+Search form
+
+Search
+
+About us
+
+Our evidence
+
+Get involved
+
+Learn
+
+Courses and resources
+
+Webinars
+
+Products and services
+
+For authors
+
+Toggle navigation
+Toggle search
+
+Filters
+Close search ✖
+
+Filters
+
+Evidence
+
+Our evidence
+
+Exclude our evidence
+
+Handbooks/Manuals
+
+Cochrane Handbook for Systematic Reviews of Interventions
+
+Methodological Expectations of Cochrane Intervention Reviews (MECIR)
+
+Cochrane Style Manual
+
+News
+
+News
+
+Exclude news
+
+Breadcrumb
+
+Home
+
+Learn
+
+Free resources and tools for learning about health evidence
+
+On this page:
+
+Getting started with evidence
+
+Growing your expertise
+
+Explore our free resources and tools for learning about health evidence. Sign up for a Cochrane account to get started.
+
+Getting started with evidence
+
+Evidence Essentials: free course
+
+A beginner's guide to health evidence
+
+Key steps in a systematic review
+
+Free, bite-sized videos about systematic reviews
+
+Help to shape and share research
+
+Join our free Patient and Public Network
+
+Cochrane’s interactive short courses were the perfect starting point for my journey into the world of research. They make learning simple and exciting! Hosna Khazaei, researcher and Cochrane translator, Iran
+
+Cochrane has a unique, wonderful range of support, learning materials and resources. Writing my own systematic analysis, this help is invaluable. Anna Kidman, researcher, Australia
+
+Growing your expertise
+
+Courses and resources
+
+Explore our learning courses on methods, review scope/PICO, risk of bias, involving patients, software training and more
+
+Webinars
+
+Browse our upcoming training webinars or access our archive of recordings on methods, tools, ethics and more
+
+Events
+
+Discover events, courses and conferences from Cochrane partners around the world in our round-up
+
+In numbers
+
+230
+webinars delivered in the last 10 years
+
+24,998
+people attended our webinars over the last 10 years
+
+23
+online learning modules
+
+References and documentation
+
+Handbooks and manuals
+Review-writing guidance
+Editorial policies on Cochrane Library
+
+Cochrane Evidence Synthesis and Methods
+Read the journal and sign up for alerts
+
+Cochrane Database of Systematic Reviews
+Browse Cochrane reviews in the Cochrane Library
+
+Trusted evidence.
+
+Informed decisions.
+
+Better health.
+
+11-13 Cavendish Square
+
+London
+
+W1G 0AN
+
+United Kingdom
+
+Contact us
+
+News
+
+Press office
+
+About us
+
+Jobs
+
+Cochrane Library
+
+The Cochrane Collaboration is a charity (no. 1045921) and a company limited by guarantee (no. 03044323) registered in England & Wales. VAT registration number GB 718 2127 49.
+
+Copyright © 2026 The Cochrane Collaboration
+
+Website Terms & Conditions | Disclaimer | Privacy | Cookie policy | Cookie settings
+
+false
+2026-07-14
+
+-->
+
+---- links on the page ----
+Cookies page -> https://www.cochrane.org/cookies-policy
+Matomo -> https://links.cochrane.org/about-matomo
+English -> https://www.cochrane.org/learn
+Español -> https://www.cochrane.org/es/learn
+فارسی -> https://www.cochrane.org/fa/learn
+Français -> https://www.cochrane.org/fr/learn
+Русский -> https://www.cochrane.org/ru/learn
+Hrvatski -> https://www.cochrane.org/hr/learn
+Deutsch -> https://www.cochrane.org/de/learn
+Bahasa Malaysia -> https://www.cochrane.org/ms/learn
+ไทย -> https://www.cochrane.org/th/learn
+繁體中文 -> https://www.cochrane.org/zh-hant/learn
+简体中文 -> https://www.cochrane.org/zh-hans/learn
+Polski -> https://www.cochrane.org/pl/learn
+About Cochrane translations -> https://www.cochrane.org/get-involved/translate-our-evidence
+Log in -> https://www.cochrane.org/cochranelogin
+Cochrane Library -> https://www.cochranelibrary.com/
+(no text) -> https://www.cochrane.org/
+About us -> https://www.cochrane.org/about-us
+Our evidence -> https://www.cochrane.org/evidence
+Get involved -> https://www.cochrane.org/get-involved
+Courses and resources -> https://www.cochrane.org/learn/courses-and-resources
+Webinars -> https://www.cochrane.org/learn/webinars
+Products and services -> https://www.cochrane.org/products-and-services
+For authors -> https://www.cochrane.org/authors
+Sign up for a Cochrane account -> https://account.cochrane.org/
+(no text) -> https://www.cochrane.org/learn/courses-and-resources/evidence-essentials
+(no text) -> https://www.cochrane.org/learn/courses-and-resources/getting-started-evidence/key-steps-systematic-review
+(no text) -> https://www.cochrane.org/get-involved/patient-and-public-network
+(no text) -> https://www.cochrane.org/about-us/events
+Handbooks and manuals -> https://www.cochrane.org/authors/handbooks-and-manuals
+Review-writing guidance -> https://www.cochrane.org/node/364#the-cochrane-review-publishing-process
+Editorial policies on Cochrane Library -> https://www.cochranelibrary.com/cdsr/editorial-policies
+Read the journal and sign up for alerts -> https://onlinelibrary.wiley.com/journal/28329023
+Browse Cochrane reviews in the Cochrane Library -> https://www.cochranelibrary.com/cdsr/reviews/topics
+Contact us -> https://www.cochrane.org/contact-us
+News -> https://www.cochrane.org/about-us/news
+Press office -> https://www.cochrane.org/about-us/news/press-office
+Jobs -> https://www.cochrane.org/about-us/jobs
+(no text) -> https://links.cochrane.org/facebook
+(no text) -> https://links.cochrane.org/youtube
+(no text) -> https://links.cochrane.org/instagram
+(no text) -> https://links.cochrane.org/linkedin
+(no text) -> https://links.cochrane.org/bsky
+Website Terms & Conditions -> https://www.cochrane.org/website-terms-and-conditions
+Disclaimer -> https://www.cochrane.org/privacy-policy#disclaimer
+Privacy -> https://www.cochrane.org/privacy-policy
+Cookie policy -> https://www.cochrane.org/privacy-policy#cookies-policy

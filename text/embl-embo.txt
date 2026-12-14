@@ -1,0 +1,203 @@
+url: https://www.embl.org/about/info/course-and-conference-office/
+final: https://www.embl.org/about/info/course-and-conference-office/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 3988
+
+European Molecular Biology Laboratory Home
+
+Directory
+
+Search
+
+Edit
+
+Courses and Conferences
+
+EMBL Courses and Conferences are a major European platform for sharing and expanding research, knowledge, and contacts through face-to-face and virtual interaction
+
+Home
+
+About the programme
+
+Upcoming events
+
+Team
+
+Information for participants
+
+Blog
+
+Sustainability
+
+Our mission
+
+The EMBL Course and Conference Office (CCO) supports EMBL and external scientists in the organisation of conferences, workshops, practical courses, and key EMBL events.
+
+EMBL’s courses and conferences are advanced, innovative, and open. Equality, diversity, and inclusivity are central to our training values at EMBL, as outlined in our inclusivity criteria for courses and conferences .
+
+The annual programme of onsite courses and conferences is centred on EMBL’s dedicated Advanced Training Centre in Heidelberg but extends to events at the EMBL’s other sites and online.
+
+As part of EMBL’s external training unit, the CCO exists to achieve EMBL’s mission to train scientists, students and visitors at all levels. The team has created a framework where scientists can concentrate on science and critical discussion and their Course and Conference Programme facilitates networking opportunities between scientists at all stages of their careers.
+
+The EMBL Course and Conference Office facilitates the strengthening of relationships between international scientists in cutting edge life science research across a large range of disciplines by handling the operational aspects of top-class training events in a non-profit environment. We are offering:
+
+We are offering:
+
+Event management and coordination
+
+Financial forecasting & budget management
+
+Production of event webpage & conference publications
+
+Delegate management and registration
+
+Coordination and handling of abstracts
+
+Key contact for all logistical aspects of the event
+
+Venue management
+
+Coordination of room bookings & requirements
+
+Onsite logistical management
+
+Overall planning and supervision of events in the EMBL Advanced Training Centre
+
+Marketing
+
+Development & execution of event marketing campaigns
+
+Securing advertising exchange agreements
+
+Pursuing new promotional possibilities to attract a wide audience both within and outside of EMBL member states
+
+Critically assess feedback and develop according to EMBL scientists’ needs
+
+Sponsoring
+
+Work with the EMBL scientists to obtain financial support for events, including grants
+
+Development of a sponsorship strategy and promotional material
+
+Acquisition and management of sponsorship bookings
+
+Organisation of sponsorship exhibition
+
+Click on the image to download the poster
+
+Sign up for our quarterly events newsletter, event email announcements and our blog.
+
+Subscribe
+
+Information for participants
+
+Accommodation
+
+Financial assistance
+
+Travel information
+
+Information for data subjects
+
+Code of conduct
+
+Terms and conditions
+
+FAQs
+
+Inclusivity criteria
+
+EMBL Advanced Training Centre (ATC)
+
+The ideal venue in which to hold scientific conferences or practical courses in the heart of Europe.
+
+Sponsor an event
+
+As a non-profit organisation, EMBL’s exhibition prices reflect the real cost of your participation and are not tailored to make a profit. All the money acquired through sponsorship is used to cover event-related costs and helps us keep the registration fees as low as possible.
+
+On the video, exhibitors share their experience and the value they gained from exhibiting at the EMBO | EMBL Symposium “Seeing is Believing – Imaging the Processes of Life” dated 6 – 10 October 2015.
+
+EMBL is Europe’s life sciences laboratory – an intergovernmental organisation with more than 80 independent research groups covering the spectrum of molecular biology.
+
+View the EMBL.org directory
+
+Missions
+
+Research
+
+Scientific services
+
+Training
+
+Innovation and Translation
+
+Integration of Life Sciences
+
+About
+
+Contact us
+
+Events
+
+Jobs
+
+News
+
+People directory
+
+Social media
+
+Privacy policy
+Open science
+Research Assessment
+© EMBL 2026
+
+Intranet for staff
+
+Edit
+
+---- links on the page ----
+European Molecular Biology Laboratory Home -> https://www.embl.org/
+Directory -> https://www.embl.org/directory
+Search -> https://www.embl.org/search
+Edit -> https://www.embl.org/node/108434
+Courses and Conferences -> https://www.embl.org/about/info/course-and-conference-office
+Home -> https://www.embl.org/about/info/course-and-conference-office/
+About the programme -> https://www.embl.org/about/info/course-and-conference-office/about/
+Upcoming events -> https://www.embl.org/events/
+Team -> https://www.embl.org/about/info/course-and-conference-office/team/
+Information for participants -> https://www.embl.org/about/info/course-and-conference-office/information-for-participants/
+Blog -> https://www.embl.org/about/info/course-and-conference-office/blog/
+Sustainability -> https://www.embl.org/about/info/course-and-conference-office/sustainability/
+inclusivity criteria for courses and conferences -> https://www.embl.org/about/info/course-and-conference-office/inclusivity-criteria-for-embl-conferences-and-courses/
+Advanced Training Centre -> https://www.embl.org/about/info/course-and-conference-office/embl-advanced-training-centre-atc/
+(no text) -> https://www.embl.org/about/info/course-and-conference-office/wp-content/uploads/20261009_GenericPoster_2027_Digital-1.pdf
+Subscribe -> http://eepurl.com/dv95w9
+Accommodation -> https://www.embl.org/about/info/course-and-conference-office/information-for-participants/accommodation/
+Financial assistance -> https://www.embl.org/about/info/course-and-conference-office/financial-assistance/
+Travel information -> https://www.embl.org/about/info/course-and-conference-office/travel-information/
+Information for data subjects -> https://www.embl.org/about/info/course-and-conference-office/information-for-data-subjects/
+Code of conduct -> https://www.embl.org/about/info/course-and-conference-office/code-of-conduct/
+Terms and conditions -> https://www.embl.org/about/info/course-and-conference-office/terms-and-conditions/
+FAQs -> https://www.embl.org/about/info/course-and-conference-office/frequently-asked-questions/
+Sponsor an event -> https://www.embl.org/about/info/course-and-conference-office/sponsor-an-event/
+View the EMBL.org directory -> https://www.embl.org/directory/
+Missions -> https://www.embl.org/about/missions/
+Research -> https://www.embl.org/research/
+Scientific services -> https://www.embl.org/services-facilities/
+Training -> https://www.embl.org/training/
+Innovation and Translation -> https://www.embl.org/industry/
+Integration of Life Sciences -> https://www.embl.org/international-relations/
+About -> https://www.embl.org/about/
+Contact us -> https://www.embl.org/contact/
+Jobs -> https://embl.wd103.myworkdayjobs.com/EMBL
+News -> https://www.embl.org/news/
+People directory -> https://www.embl.org/people/
+Social media -> https://www.embl.org/social-media/
+Privacy policy -> https://www.embl.org/info/privacy-policy/
+Open science -> https://www.embl.org/about/open-science/
+Research Assessment -> https://www.embl.org/about/research-assessment/
+Intranet for staff -> https://www.embl.org/internal-information/
+Edit -> https://www.embl.org/node/108436

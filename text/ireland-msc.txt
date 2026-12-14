@@ -1,0 +1,824 @@
+url: https://www.tcd.ie/courses/postgraduate/
+final: https://www.tcd.ie/courses/postgraduate/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 11125
+
+Site Config > Global Body Code -->
+
+Skip to content
+
+Search
+
+Students
+
+Courses
+
+Research
+
+Faculties & Schools
+
+Alumni
+
+A-Z
+
+Gaeilge
+
+Search text
+
+Courses
+
+Menu
+
+Home
+
+Undergraduate
+
+Postgraduate
+
+Micro-credentials
+
+Fees
+
+CPD
+
+Short Courses
+
+Undergraduate
+
+A-Z of UG courses
+
+Prospectus
+
+Your Trinity Pathways
+
+Your Trinity education
+
+Fees
+
+Previous Undergraduate Fees
+
+Postgraduate
+
+A-Z of PG courses
+
+Postgraduate Research
+
+Arts, Humanities and Social Sciences
+
+School of Business
+
+School of Creative Arts
+
+School of Education
+
+School of English
+
+School of Histories and Humanities
+
+School of Languages, Literatures and Cultural Studies
+
+School of Law
+
+School of Linguistic, Speech and Communications Sciences
+
+School of Psychology
+
+School of Religion, Theology, and Peace Studies
+
+School of Social Sciences and Philosophy
+
+School of Social Work and Social Policy
+
+Engineering, Mathematics and Science
+
+School of Biochemistry and Immunology
+
+School of Chemistry
+
+School of Computer Science and Statistics
+
+School of Engineering
+
+School of Genetics and Microbiology
+
+School of Mathematics
+
+School of Natural Sciences
+
+School of Physics
+
+Health Sciences
+
+School of Dental Science
+
+School of Medicine
+
+School of Nursing and Midwifery
+
+School of Pharmacy and Pharmaceutical Sciences
+
+How to Apply
+
+Entry Requirements
+
+International Students
+
+Closing Dates
+
+Fees
+
+Previous Postgraduate Fees
+
+Micro-credentials
+
+About
+
+A-Z of Micro-credentials
+
+By School
+
+Micro credentials - business
+
+Leading Teams - Micro-credential
+
+Finance for Healthcare Professionals - Micro-credential
+
+Driving Performance with AI and Analytics - Micro-credential
+
+Mastering AI in Digital Marketing - Micro-credential
+
+Negotiating for Value - Micro-credential
+
+Finance for Non-Finance Executives - Micro-credential
+
+Foundations in Lean Ops Excellence - Micro-credential
+
+Patient-Centric Operational Excellence - Micro-credential
+
+Micro credentials - engineering
+
+Solar Energy Conversion and Application - Micro-credential
+
+Low Carbon Power Technology - Micro-credential
+
+Cyber-physical Systems and Control - Micro-credential
+
+Air Pollution: Monitoring Assessment and Control - Micro-credential
+
+Introduction to XR: Applications and Technology - Micro-credential
+
+Spatial Audio - Micro-credential
+
+Measuring Environmental Impact: Life Cycle Assessment for Sustainable Practices - Micro-credential
+
+Motion Picture Engineering - Micro-credential
+
+Transport Modelling and Planning - Micro-credential
+
+Micro credentials - nursingmidwifery
+
+Advancing Health and Assessment Practice for Healthcare Practitioners - Micro-credential
+
+Nurse Authority to Refer for Radiological Procedures - Micro-credential
+
+Perinatal Mental Health and Childbirth Related Trauma - Micro-credential
+
+Living Well with Chronic Cardiac Illness - Micro-credential
+
+Application of Simulation Practice in Healthcare - Micro-credential
+
+Childhood Adversity - Micro-credential
+
+Safeguarding Adults at Risk of Abuse - Micro-credential
+
+Professional Ethical Legal Communication Issues informing NM Prescribing Clinical Pract- Micro-credential
+
+Digital health - understanding the application of technology in modern healthcare - Micro-credential
+
+Enacting Human Rights in the Lives of Adults with Intellectual Disabilities - Micro-credential
+
+Micro credentials - psychology
+
+Mental Health & Psychosocial Support in HE - Micro-credential
+
+Micro credentials - Medicine
+
+Assessment & Management of Frailty in Ageing Adults - MC Module
+
+Trinity Innovation
+
+Practical Frameworks for Innovation - Micro-credential
+
+School of Natural Sciences
+
+Climate Leadership Development - Micro-credential
+
+How to Apply
+
+Learner Resources
+
+Enterprise Engagement
+
+Contact
+
+Funding and Sponsorship
+
+Fees
+
+Learner Fee Subsidy 2026
+
+CPD
+
+AZ of CPD Courses
+
+Portal at Trinity - Masterclass in A Shared Ownership for Wellbeing
+
+Introduction to Intercultural Communication for the Global Workplace
+
+Workplace Wellbeing
+
+Portal at Trinity - Masterclass in Creative Thinking for Business
+
+Portal at Trinity - Masterclass in Diversity and Unconscious Bias
+
+Portal at Trinity - Masterclass in Design Thinking for Strategy and Change Management
+
+Portal at Trinity - Masterclass in Emotional Intelligence for Future Leaders
+
+Portal at Trinity - Masterclass in Establishing a Business Case for Wellbeing
+
+Portal at Trinity - Masterclass in a Framework for Sustainable Workplace Wellbeing
+
+Portal at Trinity - Masterclass in Gathering Wellbeing Data in your Organisation
+
+Portal at Trinity - Masterclass in Innovation Planning
+
+Portal at Trinity - Masterclass in Introduction to Creative Problem Solving
+
+Portal at Trinity - Masterclass in Introduction to Design Thinking
+
+Portal at Trinity - Masterclass in Managing Innovation
+
+Portal at Trinity - Masterclass in Team Dynamics
+
+Portal at Trinity - Masterclass in Pitching your Idea
+
+Portal at Trinity - Masterclass in Rapid Idea Generation and Insight
+
+Portal at Trinity - Masterclass in Storytelling for Business Success
+
+Masterclass in Pharmaceutical Innovation
+
+Portal at Trinity - Masterclass in The Innovation Ecosystem
+
+Portal at Trinity - Masterclass in Tracking Innovation
+
+Sustainable Green Organisation
+
+Systemic Risk Management
+
+Short Courses
+
+A-Z of Short Courses
+
+Botany - Practical Course in Botanical Art
+
+Centre for Gender and Women’s Studies - Gender: History, Culture and Representation
+
+Classics - Ancient Greek Language and Culture – Beginners
+
+Classics - Ancient Greek Language and Culture – Intermediate
+
+Classics - Beginners Modern Greek Language
+
+Classics - Greek and Roman Mythology and Religion Part I
+
+Classics - Greek and Roman Mythology and Religion Part II
+
+Classics - Introduction to Greek Art and Architecture
+
+Classics - Introduction to Greek History
+
+Classics - Introduction to Roman Art and Architecture
+
+Classics - Introduction to Roman History
+
+Classics - Latin Language and Culture
+
+Classics - Post-Beginners Modern Greek Language
+
+English - English Literature
+
+English - Literature
+
+History of Art - Arts of Japan
+
+History of Art - Cultural Intersections in the History of Art 1
+
+History of Art - Cultural Intersections in the History of Art 2
+
+History of Art - Global Postmodern and Contemporary Art
+
+History of Art - Introduction to European Art 2
+
+History of Art - Introduction to European Architecture 2
+
+History of Art - Introduction to the History of Art 1
+
+History of Art - Introduction to the History of Architecture 1
+
+History of Art - Islamic Art and Architecture of the Medieval Mediterranean
+
+History of Art - Themes in Irish Art 1
+
+History of Art - Themes in Irish Art 2
+
+History - American Dreams: Culture in the US, 1840-present
+
+History - Empire, Oil, and Revolution: The Middle East in the 20th Century
+
+History - Europe Divided, c. 1480-1620
+
+History - Famine, Land and People: Ireland 1830s-1880s
+
+History - Humans and the Environment in Modern History
+
+Histories and Humanities - Introduction to Irish Family History
+
+Histories and Humanities - Irish Family History: Intermediate Level
+
+Irish Palaeography
+
+Languages - Introduction to Irish Sign Language (ISL)
+
+Languages - Irish Sign Language (ISL) for Beginners
+
+Languages - Japanese, Intermediate
+
+Languages - Japanese, Introduction to Language and Culture
+
+Languages - Japanese, Post-Beginners
+
+Languages - Korean, Introduction to Language and Culture
+
+Languages - Korean, Post-Beginners Language and Culture
+
+Languages - Portuguese
+
+Languages - Slavonic Languages - Russian
+
+Psychology: The Science of Behaviour and Mind
+
+The Lir Academy - Acting - Actors’ Ensemble
+
+The Lir Academy - Acting - The Clown Within Weekend Workshop
+
+The Lir Academy - Acting - Audiobook Narration
+
+The Lir Academy Acting Acting Level 1-3
+
+The Lir Academy Costume Level 1
+
+The Lir Academy Screen Acting Levels 1-3
+
+The Lir Academy Youth Academy 15 17
+
+The Lir Academy - Acting - Musical Theatre
+
+The Lir Academy - Acting - Musical Theatre Intensive
+
+The Lir Academy - Introduction to Playwriting
+
+The Lir Academy - Acting - Young Actors’ Programme (Two Weeks)
+
+Botany - Nature Connection Workshops
+
+The Lir Academy - Acting - Audition Workshop
+
+History of Art - Global History of Art
+
+Material Witnesses: Sixteen Objects and the Shaping of Global History
+
+Languages - Arabic
+
+Languages - Chinese, Introduction to Language and Culture
+
+Languages - Turkish, Introduction to Language and Culture
+
+Languages - Turkish, Post Beginners
+
+Languages - Turkish, Intermediate
+
+Languages - Slavonic Languages - Polish
+
+Languages - Slavonic Languages - Croatian
+
+Languages - Slavonic Languages - Bulgarian
+
+Languages - Slavonic Languages - Ukrainian
+
+The Lir Academy - Acting - Audition Masterclass
+
+The Lir Academy - Acting - Fundamentals of Acting
+
+The Lir Academy - Acting - Voice Over Acting
+
+The Lir Academy - Acting - Summer Acting Camps
+
+The Lir Academy Screenwriting Intensive
+
+The Lir Academy - Performance - Physical Theatre
+
+Philosophy Today
+
+Foundation Course in Cognitive Behavioural Psychotherapy
+
+Cognitive Behavioural Psychotherapy for Psychosis
+
+History of Art - Arts of Astrology: Science and Belief from the Thirteenth to Seventeenth Century
+
+History - Northern Ireland since 1921
+
+History - Saints and Sinners in Medieval Europe
+
+History-The Hundred Years War
+
+The Sexual Politics of Modern Ireland
+
+History - US History: Power, Politics, People
+
+History - The World Wars, 1914-1945
+
+The Lir Academy - Puppetry Performance Weekend
+
+The Lir Academy Acting Over 35s Level 1
+
+The Lir Academy Youth Academy 12-14
+
+The Lir Academy Theatre Directing Levels 1&2
+
+The Lir Academy Screenwriting Levels 1&2
+
+The Lir Academy Screen Acting Intensive Summer School
+
+History - Birth of an Empire: Ireland and the Atlantic World
+
+History - Debating Modern Britain: Conflict, Change, and Society in the Long Eighteenth Century
+
+History - Early Christian Ireland
+
+History - Global History
+
+history - Imagining History
+
+History - Japanese History
+
+History - The English invasion of Ireland and its impact
+
+History - Thinking about Thought: Ideas in history
+
+History - History in the Present
+
+Classics - Roman History
+
+Architects of Empire: Imperial Aggressors from Antiquity to the Present
+
+History of Art and Architecture - Modern Irish Art
+
+History of Art and Architecture - Modern European Art
+
+History of Art - Art, Piety and the Body in the Late Middle Ages and Early Renaissance
+
+The Lir Academy - Screen Acting Over 35s Level 1
+
+The Lir Academy - Prop Making Level 1
+
+The Lir Academy - Performance - I A Clown
+
+The Lir Academy - Acting Summer Intensives -
+
+A-Z
+Application Privacy Statement
+Fees
+
+Contact Us
+Academic Registry
+
+Watts Building
+
+Trinity College
+
+Dublin 2
+
+Ireland
+
+View the contact page for more contact and location information
+Email academic.registry@tcd.ie
+
+Postgraduate
+
+Search Bar. Find your Course
+
+Search
+
+Trinity offers both taught and research postgraduate opportunities. Spread across 47 acres in Dublin's city centre, Trinity's 23,000-strong student body comes from all 32 counties of Ireland, and 37% of students come from outside the country.
+
+Postgraduate
+
+A-Z of Courses
+
+Postgraduate Research
+
+Browse by School
+
+Prospectus
+
+View Prospectus
+
+How to Apply
+
+Read More
+
+Courses
+Postgraduate
+
+Updated 27 October 2026
+
+Trinity College Dublin, The University of Dublin.
+
+College Green, Dublin 2, Ireland
+T: +353 1 896 1000
+
+Trinity Associations and Charters
+
+Accessibility
+
+Cookie policy
+
+Privacy
+
+Cookies Settings
+
+Disclaimer
+
+Contact
+
+T-Net
+
+---- links on the page ----
+(no text) -> https://www.tcd.ie/
+Students -> https://www.tcd.ie/students/welcome
+Courses -> https://www.tcd.ie/courses/
+Research -> https://www.tcd.ie/research/
+Faculties & Schools -> https://www.tcd.ie/structure/faculties-and-schools/
+Alumni -> https://www.tcd.ie/alumni
+A-Z -> https://www.tcd.ie/az
+Gaeilge -> https://www.tcd.ie/gaeloifig/gaeilge/index.ga.php
+Undergraduate -> https://www.tcd.ie/courses/undergraduate/
+Postgraduate -> https://www.tcd.ie/courses/postgraduate/
+Micro-credentials -> https://www.tcd.ie/courses/microcredentials/
+Fees -> https://www.tcd.ie/courses/fees/
+CPD -> https://www.tcd.ie/courses/hci-cpd/
+Short Courses -> https://www.tcd.ie/courses/short-courses/
+A-Z of UG courses -> https://www.tcd.ie/courses/undergraduate/a-z-of-ug-courses/
+Prospectus -> https://www.tcd.ie/courses/undergraduate/prospectus/
+Your Trinity Pathways -> https://www.tcd.ie/courses/undergraduate/your-trinity-pathways/
+Your Trinity education -> https://www.tcd.ie/courses/undergraduate/your-trinity-education/
+Fees -> https://www.tcd.ie/courses/undergraduate/fees/
+Previous Undergraduate Fees -> https://www.tcd.ie/courses/undergraduate/fees/previous-undergraduate-fees/
+A-Z of PG courses -> https://www.tcd.ie/courses/postgraduate/a-z-of-pg-courses/
+Postgraduate Research -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/
+Arts, Humanities and Social Sciences -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/
+School of Business -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-business/
+School of Creative Arts -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-creative-arts/
+School of Education -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-education/
+School of English -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-english/
+School of Histories and Humanities -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-histories-and-humanities/
+School of Languages, Literatures and Cultural Studies -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-languages-literatures-and-cultural-studies/
+School of Law -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-law/
+School of Linguistic, Speech and Communications Sciences -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-linguistic-speech-and-communications-sciences/
+School of Psychology -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-psychology/
+School of Religion, Theology, and Peace Studies -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-religion-theology-and-peace-studies/
+School of Social Sciences and Philosophy -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-social-sciences-and-philosophy/
+School of Social Work and Social Policy -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/arts-humanities-and-social-sciences/school-of-social-work-and-social-policy/
+Engineering, Mathematics and Science -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/
+School of Biochemistry and Immunology -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-biochemistry-and-immunology/
+School of Chemistry -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-chemistry/
+School of Computer Science and Statistics -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-computer-science-and-statistics/
+School of Engineering -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-engineering/
+School of Genetics and Microbiology -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-genetics-and-microbiology/
+School of Mathematics -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-mathematics/
+School of Natural Sciences -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-natural-sciences/
+School of Physics -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/engineering-mathematics-and-science/school-of-physics/
+Health Sciences -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/health-sciences/
+School of Dental Science -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/health-sciences/school-of-dental-science/
+School of Medicine -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/health-sciences/school-of-medicine/
+School of Nursing and Midwifery -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/health-sciences/school-of-nursing-and-midwifery/
+School of Pharmacy and Pharmaceutical Sciences -> https://www.tcd.ie/courses/postgraduate/postgraduate-research/health-sciences/school-of-pharmacy-and-pharmaceutical-sciences/
+How to Apply -> https://www.tcd.ie/courses/postgraduate/how-to-apply/
+Entry Requirements -> https://www.tcd.ie/courses/postgraduate/how-to-apply/entry-requirements/
+International Students -> https://www.tcd.ie/courses/postgraduate/how-to-apply/international-students/
+Closing Dates -> https://www.tcd.ie/courses/postgraduate/closing-dates/
+Fees -> https://www.tcd.ie/courses/postgraduate/fees/
+Previous Postgraduate Fees -> https://www.tcd.ie/courses/postgraduate/fees/previous-postgraduate-fees/
+About -> https://www.tcd.ie/courses/microcredentials/about/
+A-Z of Micro-credentials -> https://www.tcd.ie/courses/microcredentials/a-z-of-microcredentials/
+By School -> https://www.tcd.ie/courses/microcredentials/by-school/
+Micro credentials - business -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/
+Leading Teams - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/leading-teams---micro-credential/
+Finance for Healthcare Professionals - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/finance-for-healthcare-professionals---micro-credential/
+Driving Performance with AI and Analytics - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/driving-performance-with-ai-and-analytics---micro-credential/
+Mastering AI in Digital Marketing - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/mastering-ai-in-digital-marketing---micro-credential/
+Negotiating for Value - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/negotiating-for-value---micro-credential/
+Finance for Non-Finance Executives - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/finance-for-non-finance-executives---micro-credential/
+Foundations in Lean Ops Excellence - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/foundations-in-lean-ops-excellence---micro-credential/
+Patient-Centric Operational Excellence - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---business/patient-centric-operational-excellence---micro-credential/
+Micro credentials - engineering -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/
+Solar Energy Conversion and Application - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/solar-energy-conversion-and-application---micro-credential/
+Low Carbon Power Technology - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/low-carbon-power-technology---micro-credential/
+Cyber-physical Systems and Control - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/cyber-physical-systems-and-control---micro-credential/
+Air Pollution: Monitoring Assessment and Control - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/air-pollution-monitoring-assessment-and-control---micro-credential/
+Introduction to XR: Applications and Technology - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/introduction-to-xr-applications-and-technology---micro-credential/
+Spatial Audio - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/spatial-audio---micro-credential/
+Measuring Environmental Impact: Life Cycle Assessment for Sustainable Practices - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/measuring-environmental-impact-life-cycle-assessment-for-sustainable-practices----micro-credential/
+Motion Picture Engineering - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/motion-picture-engineering---micro-credential/
+Transport Modelling and Planning - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---engineering/transport-modelling-and-planning---micro-credential/
+Micro credentials - nursingmidwifery -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/
+Advancing Health and Assessment Practice for Healthcare Practitioners - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/advancing-health-and-assessment-practice-for-healthcare-practitioners---micro-credential/
+Nurse Authority to Refer for Radiological Procedures - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/nurse-authority-to-refer-for-radiological-procedures---micro-credential/
+Perinatal Mental Health and Childbirth Related Trauma - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/perinatal-mental-health-and-childbirth-related-trauma---micro-credential/
+Living Well with Chronic Cardiac Illness - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/living-well-with-chronic-cardiac-illness---micro-credential/
+Application of Simulation Practice in Healthcare - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/application-of-simulation-practice-in-healthcare---micro-credential/
+Childhood Adversity - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/childhood-adversity---micro-credential/
+Safeguarding Adults at Risk of Abuse - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/safeguarding-adults-at-risk-of-abuse---micro-credential/
+Professional Ethical Legal Communication Issues informing NM Prescribing Clinical Pract- Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/professional-ethical-legal-communication-issues-informing-nm-prescribing-clinical-pract--micro-credential/
+Digital health - understanding the application of technology in modern healthcare - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/digital-health---understanding-the-application-of-technology-in-modern-healthcare---micro-credential/
+Enacting Human Rights in the Lives of Adults with Intellectual Disabilities - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---nursingmidwifery/enacting-human-rights-in-the-lives-of-adults-with-intellectual-disabilities---micro-credential/
+Micro credentials - psychology -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---psychology/
+Mental Health & Psychosocial Support in HE - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---psychology/mental-health-amp-psychosocial-support-in-he---micro-credential/
+Micro credentials - Medicine -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---medicine/
+Assessment & Management of Frailty in Ageing Adults - MC Module -> https://www.tcd.ie/courses/microcredentials/by-school/micro-credentials---medicine/assessment-amp-management-of-frailty-in-ageing-adults---mc-module/
+Trinity Innovation -> https://www.tcd.ie/courses/microcredentials/by-school/trinity-innovation/
+Practical Frameworks for Innovation - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/trinity-innovation/practical-frameworks-for-innovation---micro-credential/
+School of Natural Sciences -> https://www.tcd.ie/courses/microcredentials/by-school/school-of-natural-sciences/
+Climate Leadership Development - Micro-credential -> https://www.tcd.ie/courses/microcredentials/by-school/school-of-natural-sciences/climate-leadership-development---micro-credential/
+How to Apply -> https://www.tcd.ie/courses/microcredentials/how-to-apply/
+Learner Resources -> https://www.tcd.ie/courses/microcredentials/learner-resources/
+Enterprise Engagement -> https://www.tcd.ie/courses/microcredentials/enterprise-engagement/
+Contact -> https://www.tcd.ie/courses/microcredentials/contact/
+Funding and Sponsorship -> https://www.tcd.ie/courses/microcredentials/funding-and-sponsorship/
+Fees -> https://www.tcd.ie/courses/microcredentials/fees/
+Learner Fee Subsidy 2026 -> https://www.tcd.ie/courses/microcredentials/learner-fee-subsidy-2026/
+AZ of CPD Courses -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/
+Portal at Trinity - Masterclass in A Shared Ownership for Wellbeing -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-a-shared-ownership-for-wellbeing/
+Introduction to Intercultural Communication for the Global Workplace -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/introduction-to-intercultural-communication-for-the-global-workplace/
+Workplace Wellbeing -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/workplace-wellbeing/
+Portal at Trinity - Masterclass in Creative Thinking for Business -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-creative-thinking-for-business/
+Portal at Trinity - Masterclass in Diversity and Unconscious Bias -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-diversity-and-unconscious-bias/
+Portal at Trinity - Masterclass in Design Thinking for Strategy and Change Management -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-design-thinking-for-strategy-and-change-management/
+Portal at Trinity - Masterclass in Emotional Intelligence for Future Leaders -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-emotional-intelligence-for-future-leaders/
+Portal at Trinity - Masterclass in Establishing a Business Case for Wellbeing -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-establishing-a-business-case-for-wellbeing/
+Portal at Trinity - Masterclass in a Framework for Sustainable Workplace Wellbeing -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-a-framework-for-sustainable-workplace-wellbeing/
+Portal at Trinity - Masterclass in Gathering Wellbeing Data in your Organisation -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-gathering-wellbeing-data-in-your-organisation/
+Portal at Trinity - Masterclass in Innovation Planning -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-innovation-planning-/
+Portal at Trinity - Masterclass in Introduction to Creative Problem Solving -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-introduction-to-creative-problem-solving/
+Portal at Trinity - Masterclass in Introduction to Design Thinking -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-introduction-to-design-thinking/
+Portal at Trinity - Masterclass in Managing Innovation -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-managing-innovation-/
+Portal at Trinity - Masterclass in Team Dynamics -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-team-dynamics/
+Portal at Trinity - Masterclass in Pitching your Idea -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-pitching-your-idea/
+Portal at Trinity - Masterclass in Rapid Idea Generation and Insight -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-rapid-idea-generation-and-insight/
+Portal at Trinity - Masterclass in Storytelling for Business Success -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-storytelling-for-business-success/
+Masterclass in Pharmaceutical Innovation -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/masterclass-in-pharmaceutical-innovation/
+Portal at Trinity - Masterclass in The Innovation Ecosystem -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-the-innovation-ecosystem-/
+Portal at Trinity - Masterclass in Tracking Innovation -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/portal-at-trinity---masterclass-in-tracking-innovation-/
+Sustainable Green Organisation -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/sustainable-green-organisation/
+Systemic Risk Management -> https://www.tcd.ie/courses/hci-cpd/az-of-cpd-courses/systemic-risk-management/
+A-Z of Short Courses -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/
+Botany - Practical Course in Botanical Art -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/botany---practical-course-in-botanical-art/
+Centre for Gender and Women’s Studies - Gender: History, Culture and Representation -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/centre-for-gender-and-womens-studies---gender-history-culture-and-representation/
+Classics - Ancient Greek Language and Culture – Beginners -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---ancient-greek-language-and-culture--beginners/
+Classics - Ancient Greek Language and Culture – Intermediate -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---ancient-greek-language-and-culture--intermediate/
+Classics - Beginners Modern Greek Language -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---beginners-modern-greek-language/
+Classics - Greek and Roman Mythology and Religion Part I -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---greek-and-roman-mythology-and-religion-part-i/
+Classics - Greek and Roman Mythology and Religion Part II -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---greek-and-roman-mythology-and-religion-part-ii/
+Classics - Introduction to Greek Art and Architecture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---introduction-to-greek-art-and-architecture/
+Classics - Introduction to Greek History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---introduction-to-greek-history/
+Classics - Introduction to Roman Art and Architecture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---introduction-to-roman-art-and-architecture/
+Classics - Introduction to Roman History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---introduction-to-roman-history/
+Classics - Latin Language and Culture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---latin-language-and-culture-/
+Classics - Post-Beginners Modern Greek Language -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---post-beginners-modern-greek-language/
+English - English Literature -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/english---english-literature/
+English - Literature -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/english---literature/
+History of Art - Arts of Japan -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---arts-of-japan/
+History of Art - Cultural Intersections in the History of Art 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---cultural-intersections-in-the-history-of-art-1/
+History of Art - Cultural Intersections in the History of Art 2 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---cultural-intersections-in-the-history-of-art-2/
+History of Art - Global Postmodern and Contemporary Art -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---global-postmodern-and-contemporary-art/
+History of Art - Introduction to European Art 2 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---introduction-to-european-art-2/
+History of Art - Introduction to European Architecture 2 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---introduction-to-european-architecture-2/
+History of Art - Introduction to the History of Art 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---introduction-to-the-history-of-art-1/
+History of Art - Introduction to the History of Architecture 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---introduction-to-the-history-of-architecture-1/
+History of Art - Islamic Art and Architecture of the Medieval Mediterranean -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---islamic-art-and-architecture-of-the-medieval-mediterranean/
+History of Art - Themes in Irish Art 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---themes-in-irish-art-1/
+History of Art - Themes in Irish Art 2 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---themes-in-irish-art-2/
+History - American Dreams: Culture in the US, 1840-present -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---american-dreams-culture-in-the-us-1840-present/
+History - Empire, Oil, and Revolution: The Middle East in the 20th Century -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---empire-oil-and-revolution-the-middle-east-in-the-20th-century/
+History - Europe Divided, c. 1480-1620 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---europe-divided-c-1480-1620/
+History - Famine, Land and People: Ireland 1830s-1880s -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---famine-land-and-people-ireland-1830s-1880s/
+History - Humans and the Environment in Modern History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---humans-and-the-environment-in-modern-history/
+Histories and Humanities - Introduction to Irish Family History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/histories-and-humanities---introduction-to-irish-family-history/
+Histories and Humanities - Irish Family History: Intermediate Level -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/histories-and-humanities---irish-family-history-intermediate-level/
+Irish Palaeography -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/irish-palaeography/
+Languages - Introduction to Irish Sign Language (ISL) -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---introduction-to-irish-sign-language-isl/
+Languages - Irish Sign Language (ISL) for Beginners -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---irish-sign-language-isl-for-beginners/
+Languages - Japanese, Intermediate -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---japanese-intermediate/
+Languages - Japanese, Introduction to Language and Culture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---japanese-introduction-to-language-and-culture/
+Languages - Japanese, Post-Beginners -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---japanese-post-beginners/
+Languages - Korean, Introduction to Language and Culture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---korean-introduction-to-language-and-culture/
+Languages - Korean, Post-Beginners Language and Culture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---korean-post-beginners-language-and-culture/
+Languages - Portuguese -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---portuguese/
+Languages - Slavonic Languages - Russian -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---slavonic-languages---russian/
+Psychology: The Science of Behaviour and Mind -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/psychology-the-science-of-behaviour-and-mind/
+The Lir Academy - Acting - Actors’ Ensemble -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---actors-ensemble/
+The Lir Academy - Acting - The Clown Within Weekend Workshop -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---the-clown-within-weekend-workshop/
+The Lir Academy - Acting - Audiobook Narration -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---audiobook-narration/
+The Lir Academy Acting Acting Level 1-3 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-acting-acting-level-1-3/
+The Lir Academy Costume Level 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-costume-level-1-/
+The Lir Academy Screen Acting Levels 1-3 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-screen-acting-levels-1-3/
+The Lir Academy Youth Academy 15 17 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-youth-academy-15-17/
+The Lir Academy - Acting - Musical Theatre -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---musical-theatre/
+The Lir Academy - Acting - Musical Theatre Intensive -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---musical-theatre-intensive/
+The Lir Academy - Introduction to Playwriting -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---introduction-to-playwriting/
+The Lir Academy - Acting - Young Actors’ Programme (Two Weeks) -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---young-actors-programme-two-weeks/
+Botany - Nature Connection Workshops -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/botany---nature-connection-workshops/
+The Lir Academy - Acting - Audition Workshop -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---audition-workshop-/
+History of Art - Global History of Art -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---global-history-of-art-/
+Material Witnesses: Sixteen Objects and the Shaping of Global History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/material-witnesses-sixteen-objects-and-the-shaping-of-global-history-/
+Languages - Arabic -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---arabic/
+Languages - Chinese, Introduction to Language and Culture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---chinese-introduction-to-language-and-culture/
+Languages - Turkish, Introduction to Language and Culture -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---turkish-introduction-to-language-and-culture/
+Languages - Turkish, Post Beginners -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---turkish-post-beginners/
+Languages - Turkish, Intermediate -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---turkish-intermediate/
+Languages - Slavonic Languages - Polish -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---slavonic-languages---polish/
+Languages - Slavonic Languages - Croatian -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---slavonic-languages---croatian/
+Languages - Slavonic Languages - Bulgarian -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---slavonic-languages---bulgarian/
+Languages - Slavonic Languages - Ukrainian -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/languages---slavonic-languages---ukrainian/
+The Lir Academy - Acting - Audition Masterclass -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---audition-masterclass-/
+The Lir Academy - Acting - Fundamentals of Acting -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---fundamentals-of-acting/
+The Lir Academy - Acting - Voice Over Acting -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---voice-over-acting/
+The Lir Academy - Acting - Summer Acting Camps -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting---summer-acting-camps/
+The Lir Academy Screenwriting Intensive -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-screenwriting-intensive/
+The Lir Academy - Performance - Physical Theatre -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---performance---physical-theatre/
+Philosophy Today -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/philosophy-today/
+Foundation Course in Cognitive Behavioural Psychotherapy -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/foundation-course-in-cognitive-behavioural-psychotherapy/
+Cognitive Behavioural Psychotherapy for Psychosis -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/cognitive-behavioural-psychotherapy-for-psychosis/
+History of Art - Arts of Astrology: Science and Belief from the Thirteenth to Seventeenth Century -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---arts-of-astrology-science-and-belief-from-the-thirteenth-to-seventeenth-century-/
+History - Northern Ireland since 1921 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---northern-ireland-since-1921/
+History - Saints and Sinners in Medieval Europe -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history----saints-and-sinners-in-medieval-europe/
+History-The Hundred Years War -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-the-hundred-years-war/
+The Sexual Politics of Modern Ireland -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-sexual-politics-of-modern-ireland/
+History - US History: Power, Politics, People -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---us-history-power-politics-people/
+History - The World Wars, 1914-1945 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---the-world-wars-1914-1945/
+The Lir Academy - Puppetry Performance Weekend -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---puppetry-performance-weekend/
+The Lir Academy Acting Over 35s Level 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-acting-over-35s-level-1-/
+The Lir Academy Youth Academy 12-14 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-youth-academy-12-14/
+The Lir Academy Theatre Directing Levels 1&2 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-theatre-directing-levels-12/
+The Lir Academy Screenwriting Levels 1&2 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-screenwriting-levels-12/
+The Lir Academy Screen Acting Intensive Summer School -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy-screen-acting-intensive-summer-school/
+History - Birth of an Empire: Ireland and the Atlantic World -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---birth-of-an-empire-ireland-and-the-atlantic-world-/
+History - Debating Modern Britain: Conflict, Change, and Society in the Long Eighteenth Century -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---debating-modern-britain-conflict-change-and-society-in-the-long-eighteenth-century/
+History - Early Christian Ireland -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---early-christian-ireland/
+History - Global History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---global-history-/
+history - Imagining History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---imagining-history-/
+History - Japanese History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---japanese-history-/
+History - The English invasion of Ireland and its impact -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---the-english-invasion-of-ireland-and-its-impact/
+History - Thinking about Thought: Ideas in history -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---thinking-about-thought-ideas-in-history-/
+History - History in the Present -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history---history-in-the-present-/
+Classics - Roman History -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/classics---roman-history-/
+Architects of Empire: Imperial Aggressors from Antiquity to the Present -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/architects-of-empire-imperial-aggressors-from-antiquity-to-the-present-/
+History of Art and Architecture - Modern Irish Art -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art-and-architecture---modern-irish-art-/
+History of Art and Architecture - Modern European Art -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art-and-architecture---modern-european-art-/
+History of Art - Art, Piety and the Body in the Late Middle Ages and Early Renaissance -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/history-of-art---art-piety-and-the-body-in-the-late-middle-ages-and-early-renaissance/
+The Lir Academy - Screen Acting Over 35s Level 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---screen-acting-over-35s-level-1/
+The Lir Academy - Prop Making Level 1 -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---prop-making-level-1-/
+The Lir Academy - Performance - I A Clown -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---performance---i-a-clown/
+The Lir Academy - Acting Summer Intensives - -> https://www.tcd.ie/courses/short-courses/a-z-of-short-courses/the-lir-academy---acting-summer-intensives---/
+A-Z -> https://www.tcd.ie/courses/a-z/
+Application Privacy Statement -> https://www.tcd.ie/courses/application-privacy-statement/
+A-Z of Courses -> https://www.tcd.ie/courses/postgraduate/a-z-of-ug-courses/
+View Prospectus -> https://www.tcd.ie/study/prospectus/index.php
+(no text) -> https://www.tcd.ie/diversity-inclusion/athena-swan/
+(no text) -> http://www.coimbra-group.eu/
+(no text) -> https://www.tcd.ie/about/leru/
+Accessibility -> https://www.tcd.ie/accessibility/
+Cookie policy -> https://www.tcd.ie/about/policies/it-policies/cookie-policy/
+Privacy -> https://www.tcd.ie/privacy/
+Disclaimer -> https://www.tcd.ie/disclaim/
+Contact -> https://www.tcd.ie/contacts/
+T-Net -> https://tcdud.sharepoint.com/sites/T-Net
+(no text) -> https://www.youtube.com/user/trinitycollegedublin
+(no text) -> http://facebook.com/trinitycollegedublin
+(no text) -> https://twitter.com/tcddublin
+(no text) -> https://www.linkedin.com/school/trinity-college-dublin/
+(no text) -> https://www.instagram.com/trinitycollegedublin/

@@ -1,0 +1,411 @@
+url: https://www.iiserpune.ac.in/announcements
+final: https://www.iiserpune.ac.in/announcements
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 2779
+
+Skip to main content
+
+en
+हिं
+
+About
+Research
+Education
+Engage with IISER Pune
+
+A-
+A
+A+
+
+About
+
+About us
+
+Introduction
+
+Vision
+
+Leadership
+
+Accolades
+
+Facts and Figures
+
+Reports and Brochures
+
+People
+
+Faculty
+
+Fellows and Project Scientists
+
+Post-Doctoral Fellows
+
+Non-Teaching Staff
+
+Students
+
+Alumni
+
+Campus and Facilities
+
+About Campus
+
+Student Life
+
+Hostel
+
+Sports Facilities
+
+Medical Facilities
+
+IT Infrastructure
+
+Guest House and Convention Centre
+
+Day Care
+
+Library
+
+Research
+
+Departments
+
+Biology
+
+Chemistry
+
+Data Science
+
+Earth and Climate Science
+
+Humanities and Social Sciences
+
+Mathematics
+
+Physics
+
+Science Education
+
+Research Centres and Initiatives
+
+Research Facilities
+
+Publications
+
+Education
+
+Programmes
+
+BS-MS Programme
+
+MSc Programme
+
+Integrated PhD Programme
+
+PhD Programme
+
+Admissions
+
+Fee Payment and Policies
+
+Career Development and Placement Cell
+
+News & Events
+
+News
+
+Research News
+
+New in Campus
+
+Spotlight
+
+Events
+
+Beyond the Campus
+
+In the Media
+
+Events
+
+Colloquia
+
+Conferences
+
+Public Lectures
+
+Seminars
+
+Workshops
+
+Institute Events
+
+Announcements
+
+Engage with IISER Pune
+
+Outreach and Training
+
+Science Activity Centre
+
+Science Media Centre
+
+iRISE
+
+MS-DEED
+
+Center for Chemistry Education and Research
+
+CoESME
+
+Student-led Outreach
+
+Partnerships
+
+International Relations
+
+Industry linkages
+
+National Partnerships
+
+Specialised Technical Services
+
+Alumni Affairs
+
+Giving to IISER Pune
+
+WEBMAIL
+
+IISER Pune, Dr. Homi Bhabha Road,
+
+Pune 411008, India
+
+Ph.: +91 20 25908000
+
+News
+Events
+Announcements
+
+Announcements
+
+Nov 23, 2026
+
+A select set of IISER Pune courses to be opened for industry professionals
+
+Apr 21, 2026
+
+A select set of IISER Pune courses to be opened for industry professionals
+
+Jan 01, 2026
+
+Postdoctoral positions in Mathematics
+
+Admission Applications Portal
+Recruitment Portal
+
+Explore ways of giving
+Connect with us
+
+Tender Notices & EoI
+
+Opportunities
+
+Reports & Brochures
+
+Publications
+
+NIRF Ranking
+
+Visit IISER Pune
+
+Useful Links
+
+Academic Calendar
+
+Internal Committee (PoSH)
+
+Policies & Guidelines
+
+Women in Science
+
+Alumni Registration
+
+Website Policies
+
+Sitemap
+
+Contact
+
+DONATE
+
+WEBMAIL
+
+This website is owned and managed by IISER Pune
+
+IISER Pune, Dr. Homi Bhabha Road,
+
+Pune 411008, India
+
+Ph.: +91 20 25908000
+
+Right to Information
+
+Feedback
+
+Copyright Policy
+
+Terms of Use
+
+Help
+
+Privacy Policy
+
+Disclaimer
+
+⚠️ External Link Warning
+
+You are about to leave this site and open an external link.
+
+• The content on external websites is not controlled or endorsed by us.
+
+• Please ensure the link is safe before proceeding.
+
+• Continue only if you trust the destination.
+
+⚠️ बाहरी लिंक चेतावनी
+
+आप इस साइट को छोड़कर एक बाहरी लिंक खोलने वाले हैं।
+
+• बाहरी वेबसाइटों की सामग्री हमारे नियंत्रण या समर्थन में नहीं है।
+
+• कृपया आगे बढ़ने से पहले सुनिश्चित करें कि लिंक सुरक्षित है।
+
+• केवल तभी जारी रखें जब आप गंतव्य पर भरोसा करते हों।
+
+Cancel
+रद्द
+
+Continue
+आगे
+
+---- links on the page ----
+(no text) -> https://www.iiserpune.ac.in/
+Go to site search page -> https://www.iiserpune.ac.in/search
+en -> https://www.iiserpune.ac.in/setoption?option=lang&optionvalue=en
+हिं -> https://www.iiserpune.ac.in/setoption?option=lang&optionvalue=hi
+About -> https://www.iiserpune.ac.in/institute/about
+Research -> https://www.iiserpune.ac.in/research
+Education -> https://www.iiserpune.ac.in/education
+Engage with IISER Pune -> https://www.iiserpune.ac.in/engage/outreach-and-training
+Icon -> https://www.iiserpune.ac.in/setoption?option=highcontrast&optionvalue=yes
+A- -> https://www.iiserpune.ac.in/setoption?option=textsize&optionvalue=smaller
+A -> https://www.iiserpune.ac.in/setoption?option=textsize&optionvalue=normal
+A+ -> https://www.iiserpune.ac.in/setoption?option=textsize&optionvalue=larger
+Introduction -> https://www.iiserpune.ac.in/institute/about/introduction
+Vision -> https://www.iiserpune.ac.in/institute/about/vision
+Leadership -> https://www.iiserpune.ac.in/institute/about/leadership
+Accolades -> https://www.iiserpune.ac.in/institute/about/accolades
+Facts and Figures -> https://www.iiserpune.ac.in/institute/about/facts-and-figures
+Reports and Brochures -> https://www.iiserpune.ac.in/institute/about/reports-and-brochures
+People -> https://www.iiserpune.ac.in/institute/people
+Fellows and Project Scientists -> https://www.iiserpune.ac.in/institute/people/fellows-and-project-scientists
+Post-Doctoral Fellows -> https://www.iiserpune.ac.in/institute/people/postdoctoral-fellows
+Non-Teaching Staff -> https://www.iiserpune.ac.in/institute/people/non-teaching-staff
+Students -> https://www.iiserpune.ac.in/institute/people/students
+Alumni -> https://www.iiserpune.ac.in/institute/people/students?alumni=true
+Campus and Facilities -> https://www.iiserpune.ac.in/institute/campus
+About Campus -> https://www.iiserpune.ac.in/institute/campus/about-campus
+Student Life -> https://www.iiserpune.ac.in/institute/campus/student-life
+Hostel -> https://www.iiserpune.ac.in/institute/campus/hostel
+Sports Facilities -> https://www.iiserpune.ac.in/institute/campus/sports-facilities
+Medical Facilities -> https://www.iiserpune.ac.in/institute/campus/medical-facilities
+IT Infrastructure -> https://www.iiserpune.ac.in/institute/campus/it-infrastructure
+Guest House and Convention Centre -> https://www.iiserpune.ac.in/institute/campus/guest-house-and-convention-centre
+Day Care -> https://www.iiserpune.ac.in/institute/campus/day-care
+Library -> https://www.iiserpune.ac.in/library
+Biology -> https://www.iiserpune.ac.in/research/department/biology
+Chemistry -> https://www.iiserpune.ac.in/research/department/chemistry
+Data Science -> https://www.iiserpune.ac.in/research/department/data-science
+Earth and Climate Science -> https://www.iiserpune.ac.in/research/department/earth-and-climate-science
+Humanities and Social Sciences -> https://www.iiserpune.ac.in/research/department/humanities-and-social-sciences
+Mathematics -> https://www.iiserpune.ac.in/research/department/mathematics
+Physics -> https://www.iiserpune.ac.in/research/department/physics
+Science Education -> https://www.iiserpune.ac.in/research/department/science-education
+Research Centres and Initiatives -> https://www.iiserpune.ac.in/research/research-centres-and-initiatives
+Research Facilities -> https://www.iiserpune.ac.in/research/research-facilities
+Publications -> https://www.iiserpune.ac.in/research/publications
+BS-MS Programme -> https://www.iiserpune.ac.in/education/programmes/bs-ms-programme
+MSc Programme -> https://www.iiserpune.ac.in/education/programmes/masters-programmes
+Integrated PhD Programme -> https://www.iiserpune.ac.in/education/programmes/integrated-phd-programme
+PhD Programme -> https://www.iiserpune.ac.in/education/programmes/phd-programme
+Admissions -> https://www.iiserpune.ac.in/education/admissions
+Fee Payment and Policies -> https://www.iiserpune.ac.in/education/fee-payment-and-policies
+Career Development and Placement Cell -> https://www.iiserpune.ac.in/education/career-development-and-placement-cell
+News -> https://www.iiserpune.ac.in/news
+Research News -> https://www.iiserpune.ac.in/news?category=research-news
+New in Campus -> https://www.iiserpune.ac.in/news?category=new-in-campus
+Spotlight -> https://www.iiserpune.ac.in/news?category=spotlight
+Events -> https://www.iiserpune.ac.in/news?category=events
+Beyond the Campus -> https://www.iiserpune.ac.in/news?category=beyond-the-campus
+In the Media -> https://www.iiserpune.ac.in/news?category=in-the-media
+Events -> https://www.iiserpune.ac.in/events
+Colloquia -> https://www.iiserpune.ac.in/events/colloquia
+Conferences -> https://www.iiserpune.ac.in/events/conferences
+Public Lectures -> https://www.iiserpune.ac.in/events/public-lectures
+Seminars -> https://www.iiserpune.ac.in/events/seminars
+Workshops -> https://www.iiserpune.ac.in/events/workshops
+Institute Events -> https://www.iiserpune.ac.in/events/institute-events
+Announcements -> https://www.iiserpune.ac.in/announcements
+Science Activity Centre -> https://www.iiserpune.ac.in/engage/outreach-and-training/science-activity-centre
+Science Media Centre -> https://www.iiserpune.ac.in/engage/outreach-and-training/science-media-centre
+iRISE -> https://www.iiserpune.ac.in/engage/outreach-and-training/irise
+MS-DEED -> https://www.iiserpune.ac.in/engage/outreach-and-training/ms-deed
+Center for Chemistry Education and Research -> https://www.iiserpune.ac.in/engage/outreach-and-training/ccer
+CoESME -> https://www.iiserpune.ac.in/engage/outreach-and-training/coesme
+Student-led Outreach -> https://www.iiserpune.ac.in/engage/outreach-and-training/student-outreach
+Partnerships -> https://www.iiserpune.ac.in/engage/partnerships
+International Relations -> https://www.iiserpune.ac.in/engage/partnerships/international-relations
+Industry linkages -> https://www.iiserpune.ac.in/engage/partnerships/industry-linkages
+National Partnerships -> https://www.iiserpune.ac.in/engage/partnerships/national-partnerships
+Specialised Technical Services -> https://www.iiserpune.ac.in/engage/partnerships/specialised-technical-services
+Alumni Affairs -> https://www.iiserpune.ac.in/engage/alumni-affairs
+Giving to IISER Pune -> https://www.iiserpune.ac.in/engage/giving-to-iiser-pune
+WEBMAIL -> https://mail.google.com/
+Events -> https://www.iiserpune.ac.in/events/
+Announcements -> https://www.iiserpune.ac.in/announcements/
+A select set of IISER Pune courses to be opened for industry professionals -> https://www.iiserpune.ac.in/announcements/53/a-select-set-of-iiser-pune-courses-to-be-opened-for-industry-professionals
+A select set of IISER Pune courses to be opened for industry professionals -> https://www.iiserpune.ac.in/announcements/51/a-select-set-of-iiser-pune-courses-to-be-opened-for-industry-professionals
+Postdoctoral positions in Mathematics -> https://www.iiserpune.ac.in/announcements/10/postdoctoral-positions-in-mathematics
+Admission Applications Portal -> https://www.iiserpune.ac.in/admissionapplication
+Recruitment Portal -> https://www.iiserpune.ac.in/recruitment
+Connect with us -> https://www.iiserpune.ac.in/pages/connect-with-us
+Tender Notices & EoI -> https://www.iiserpune.ac.in/tenders
+Opportunities -> https://www.iiserpune.ac.in/opportunities
+NIRF Ranking -> https://www.iiserpune.ac.in/institute/page/nirf-ranking
+Visit IISER Pune -> https://www.iiserpune.ac.in/pages/visit-iiser-pune
+Useful Links -> https://www.iiserpune.ac.in/pages/useful-links
+Academic Calendar -> https://www.iiserpune.ac.in/pages/academic-calendar
+Internal Committee (PoSH) -> https://www.iiserpune.ac.in/policies-and-guidelines/internal-committee-posh
+Policies & Guidelines -> https://www.iiserpune.ac.in/policies-and-guidelines
+Women in Science -> https://wisc.acads.iiserpune.ac.in/
+Alumni Registration -> https://alumniconnect.iiserpune.ac.in/user/signup.dz
+Website Policies -> https://www.iiserpune.ac.in/pages/website-policies
+Sitemap -> https://www.iiserpune.ac.in/sitemap
+Contact -> https://www.iiserpune.ac.in/contact
+(no text) -> https://www.india.gov.in/
+DONATE -> https://www.iiserpune.ac.in/engage/giving-to-iiser-pune/support-us
+(no text) -> https://www.linkedin.com/school/iiserp
+(no text) -> https://twitter.com/IISERPune
+(no text) -> https://www.facebook.com/IISERP
+(no text) -> https://www.instagram.com/iiser.pune/
+(no text) -> https://www.youtube.com/c/IISERPuneSMC
+Right to Information -> https://www.iiserpune.ac.in/pages/right-to-information
+Feedback -> https://www.iiserpune.ac.in/pages/feedback
+Copyright Policy -> https://www.iiserpune.ac.in/pages/copyright-policy
+Terms of Use -> https://www.iiserpune.ac.in/pages/terms-of-use
+Help -> https://www.iiserpune.ac.in/pages/help
+Privacy Policy -> https://www.iiserpune.ac.in/pages/privacy-policy
+Disclaimer -> https://www.iiserpune.ac.in/pages/disclaimer

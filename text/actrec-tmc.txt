@@ -1,0 +1,458 @@
+url: https://actrec.gov.in/life-sciences
+final: https://actrec.gov.in/life-sciences
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 18777
+
+Top left menu
+
+Home
+Sitemap
+Career
+Alumni
+Webmail
+Contact
+Donations
+
+Skip to Main Content
+Screen Reader Access
+
+Language
+
+English
+Hindi
+
+Login
+Register
+
+JRF 2027 Application
+New Vendor -->
+New Observership -->
+
+New Patient
+
+New Recruitments
+
+New Courses
+
+Main Menu
+
+About Us
+Research
+
+Basic
+
+Research Areas
+
+Biomolecular Structure, Function and alteration
+Cell and Tumor Biology
+Carcinogenesis, Genome Biology, and Precision Medicine
+Therapy resistance and stem cell biology
+Tumor Immunology & Immunotherapy
+Cancer Theranostics and Clinical Pharmacology
+Animal Oncology
+Faculty
+Publications
+Infrastructure
+Research Databases
+Translational / Clinical
+
+Research Areas
+
+Nucleic Acid Biology
+Hypoxia and Clinical Genomics
+Clinical Pharmacology and Phase I Trials
+Molecular Hematology
+Neuro Oncology
+Radiobiology and Medical Physics
+Molecular Pathology
+Faculty
+Publications
+IEC III
+Research Funding
+Education & Training
+
+Academic Programs
+
+Life Sciences
+Health Sciences
+SCOPE Cell
+
+Student Satisfaction Survey
+HBNI Guidlines
+JRF 2027
+Clinical Services
+
+Disease Managment Groups
+
+Adult Haemato Lymphoid
+Bone and Soft Tissue
+Breast
+Gastro Intestinal (GI)
+Gynecology
+Head & Neck Services
+Neuro Oncology
+Paediatric Hemato Lymphoid
+Paediatric Solid Tumours
+Uro-Oncology
+Thoracic oncology
+Departments
+
+Anatomy Skills Laboratory
+Anesthesiology, Critical Care and Pain
+Cancer Cytogenetics
+Clinical Pharmacology
+Composite Laboratory
+Dental and Prosthetic Services
+Digital and Computational Oncology
+General Medicine
+Hematopathology
+Intellectual Property Cell
+Medical Oncology
+Microbiology
+Nuclear Medicine
+Nursing
+Occupational Therapy
+Onco-Pathology
+Palliative Medicine
+Physiotherapy
+Pulmonary Medicine
+Radiation Oncology
+Radio Diagnosis
+Surgical Oncology
+Transfusion Medicine
+Transplant Immunology & Immunogenetics
+Proton Therapy Center
+TMC-MIZUHO Research Labs
+Patients & Families
+
+Online Patient Services
+
+Registration
+E-Medical Record (EMR)
+EMR Android/IOS App
+Online Expert Opinion
+Referral Investigation Portal
+Out Patient Services
+
+Radiology Investigation Guidelines
+In Patient Services
+
+Discharge Procedure
+During Your Stay
+Service Directory
+Schedule of Charges
+International Patients
+Accommodation
+Donation to ACTREC
+Patient Handbook
+Patient Feedback Form
+How to Reach Us
+
+Search
+
+Life Sciences
+
+breadCrumb
+
+Home
+
+Education & Training
+
+Academic Programs
+
+Life Sciences
+
+Menu
+
+Ph.D PROGRAM
+Check Eligibility
+How to Apply
+Stipend
+Security Deposit
+Student Facilities
+Pre-joining Procedures
+
+TRAINING PROGRAMS
+Obeservership Program
+Summer Training
+Short Term Training
+Appliacation Procedure
+-->
+Academic Programs
+The Academic Research Program at the Centre covers diverse areas of Life Sciences with emphasis on Cancer Biology. Principal Investigators attempt to unravel the molecular mechanisms responsible for many manifestations of cancer using in vitro cell line and animal model systems. We have dedicated scientists who ask very basic and pertinent questions such as-- What makes a normal cell to convert into a cancer cell? What are the underlying genetic changes that could bring about this transformation? What causes some of these cancers to be inherited, how does the disease spread? What is the role of immune response? Why does cancer become aggressive and why many of the cancers resist treatments? Why are some cancers cured and while others are not? Is life style a reason? Can tobacco or smoking cause cancer? etc. etc. Some of the research that happens in the institute is a little more abstract. A set of dedicated scientists wonder about size and shape of organelles inside a cell or ask what can we learn from some humble organism such as the drosophila or how the process of development is linked to diseases such as cancer. Another set of PIs solve or use structures of molecules and ask why and why not about the way these structure and their alterations dictate normal and disease conditions.
+Education and Training is a vital mandate of the centre, and scientists of the centre participate in teaching and training activities at various degree colleges and departments of the University of Mumbai, DY Patil University, and other neighbouring Universities. Senior scientists of the centre are members of national and international boards of various research committees.
+Since 2006, the centre has been affiliated to the Homi Bhabha National Institute (HBNI), a deemed University under the UGC Act. At present, 21 scientists of the Centre are recognized as research guides for the Ph.D. degree programs in Life Sciences.
+Admission to the Ph.D. Program
+Applications for the Ph.D. programs are invited through advertisements through newspapers and online media and on institute website every year. A candidate, and an Indian citizen can apply for the programs through online. The selection takes place by short listing the candidates based on their performance in an entrance examination (online) and an interview at the ACTREC.
+Eligibility Criteria for Applicants
+Students with a two years M.Sc. (Applied Biology / Biochemistry / Bioinformatics / Biophysics / Biotechnology / Botany / Life Sciences / Microbiology / Molecular Biology / Zoology or related Biological Sciences), M.Tech.(Bioinformatics / Biotechnology), M.V.Sc. or M.Pharm. from a recognized University, with over 60% aggregate marks can apply for the entrance examination. Candidates awaiting for results can also apply. Candidates who have completed their post-graduate course of only one year are not eligible for the Doctoral Programs at the centre.
+How to Apply
+Candidates fulfilling the minimum eligibility requirements shall APPLY ONLINE. The application fee transfer through NEFT/RTGS/ Debit Card/ Credit Card/ UPI (No fees for female/ SC/ ST/ Physically Handicapped candidates).
+The candidates who fulfill the eligibility criteria will be informed to appear for an entrance examination (online) in their selected cities. Those who clear the exams are informed through their email Ids along with the interview dates. The short listed candidates list will also be displayed on the institute’s website about the interview dates.
+In addition, candidates who have qualified the Junior Research Fellowship(JRF) from CSIR/ UGC/ DBT or other recognized agencies in the national level and applied will be called for the direct interview at ACTREC. Candidates who have appeared the JGEEBILS exam, ACTREC will post a list of candidates and are eligible to apply at ACTREC. These candidates must APPLY ONLINE.
+Final admission of successful candidates into the Ph.D. program is subject to the candidates satisfying HBNI eligibility criteria and completion of other institutional requirements like medical examination. On admission into the Ph.D. program, the candidates are offered Junior Research Fellowships.
+Stipend
+Junior Research Fellows (JRFs) at ACTREC receive a monthly stipend of Rs. 31,000/- + 27% HRA (if hostel facility is not allotted) as applicable. The Fellowship is paid on every month after receipt of the monthly attendance certificate from the Research Guide / Principal Investigator. Candidates having Fellowship from agencies like CSIR, DBT, UGC, etc. can avail external Fellowship. Junior Research Fellowships are tenable for a period of 2 years, extendable by a further period of not more than 2 years, on an annual review/renewal basis. JRFs are upgraded to Senior Research Fellows (SRFs) after two years and receive monthly stipend of Rs. 35,000/- + 27% HRA (if hostel facility is not allotted) as applicable, on the recommendation of the Doctoral Committee (DC) after their performance in an open seminar. Extension for successive years is considered after extensive evaluation of the work done during the previous year. JRFs and SRFs are not regular employees of the Centre and will not be considered for any direct appointment.
+
+The Fellow will have to open a savings bank account at Central Bank of India, ACTREC branch to facilitate remittances of monthly Fellowship on due date. To open the bank account Fellow has to produce necessary documents at the bank branch.
+Security Deposit
+The Fellow will have to make deposit of Rs. 30,000/- (Rupees Thirty Thousand only) (for SC/ST candidate security deposit Rs. 20,000/-) as security which may be remitted in four installments as indicated below:
+
+First installment of Rs. 10,000/- at the time of joining.
+Remaining amount of Rs. 20,000/- for general and Rs. 10,000/- for SC/ST may be deposited by deduction from monthly Fellowship @ Rs.5000/- per month.
+The security deposit is refundable without interest at the time of relieving the Fellow from the Institute after adjusting the dues towards any loss sustained by the institute on account of his negligence and any such other adjustment as may be ordered by the Competent Authority. Security deposit will be forfeited if the Fellowship is terminated on disciplinary grounds or the Fellow leaves the centre without his resignation being accepted before completion of Fellowship period or if the Fellow leaves the Centre within 2 years of joining.
+Anti Ragging
+The Fellow will have to observe the Work and Conduct rules being applicable in force from time to time at the ACTREC campus. The Fellow will have to fill online anti-ragging undertaking from UGC websites (www.antiragging.in and www.amanmovement.org) and submit the acknowledgement at the time of joining (as per updated UGC regulations).
+Student Facilities
+
+Hostel Facilities
+Hostel facilities are made available on first come first served basis. Those JRF/SRFs who have not been provided hostel accommodation should make their own living arrangements.
+Medical Facilities
+JRFs and SRFs can avail medical facility under CHSS scheme as per DAE rules.
+Recreational Facilities
+Fellows have access to a well equipped gymnasium and indoor facilities located in the Faculty Guest House ‘Retreat’ on the campus.
+Canteen Facility
+The subsidized canteen and cafeteria facilities are available at ACTREC on payment basis.
+Common Instrument Facilities
+Sophisticated state-of-the-art equipments are commissioned in the Common Instrument Rooms. These instruments include high-speed and ultra centrifuges, radioactivity counters, spectrophotometers, fluorimeter, high pressure liquid chromatography systems, gel documentation system, ELISA reader and UV transilluminator. Equipment for genomics studies include an image analysis system for comparative genomic hybridization, dHPLC system, microarray system, tissue arrayer, real time PCR and DNA sequencers. The proteomic facility has state-of-art mass spectrometers- MALDI-TOF-TOF (BrukersUltraflex II) and 5600+Quadrapole TOF (ABSCIX)..The other equipment arenanodrop spectrometer, bioanalyzer, flow cytometers, CD polarimeter, micro PET/CT/SPECT animal imaging system, XRD and isothermal calorimeter. ACTREC’s Digital Imaging facility houses several advanced, state of the art imaging platforms, including: LSM510 confocal microscope, Multiphoton confocal LSM780 microscope, 3i Mariana spinning disk confocal microscope, Leica SP8 confocal microscope with STED super resolution system, Axio Imager .Z1, and AxioVert 200M. The facilities provide services to the entire ACTREC community and external users.
+Pre-joining Procedure
+
+Assignment of Research Project to JRF
+The selected JRFs visit the laboratories that have openings for Ph.D programs. On the basis of their discussion with respective Principal Investigators, the JRFs submit their preferences for the laboratories they wish to join. Similarly, Principal Investigators also submit their preferences and depending on best possible match between the two preferences, the JRF is allocated to a specific laboratory.
+Academic Coursework
+Before initiating the Ph.D. project work, all JRFs at ACTREC go through a core training course of HBNI, which comprises of different facets of Cancer Biology through several modules encompassing disciplines such as Cell Biology and Cancer Cell Biology; Molecular Biology and Epigenetics; Genetics, Stem Cell Biology and Immunology; and Macromolecular Biophysics and Statistics. On completion of the core course, the JRFs take up the requisite number of Electives in areas such as Tumor Immunology; Carcinogenesis, Chemoprevention and DNA repair; Angiogenesis and Metastasis; Cancer Therapeutics; Deregulation of Cell Growth in Cancer; Animal Models in Cancer Research; and Structural Bioinformatics, Biophysics and Structural Biology. JRFs are also given orientation in Research Methodologies, Intellectual Property Rights, Epidemiology and Bioinformatics, and Orientation to Cancer Clinics. The JRFs also receive training in using instruments and equipments, Orientation to Advanced Techniques and Laboratory Safety Guidelines. The progress of the JRFs is monitored through a series of written tests, take home assignments, presentations based on the lectures delivered in each module, and seminar presentations. The JRFs have to score an average of 60% marks in the Cancer Biology core course and electives. The JRFs will be evaluated by research guides after completion of one year and the marks given are added to the cumulative total marks.
+Open Viva-voce Examination
+As per HBNI guidelines, the PhD candidate has to defend his/her thesis in an open viva voce in the presence of thesis reviewer/s, doctoral committee members, faculty and students.
+Procedure for Redressal of Grievances By Mentor / St
+A healthy student-mentor relationship is of atmost importance in research environment for the career of both, student and mentor. On rare occasions, when a difference of opinion arises between student and mentor, it is expected that the matter is resolved by open communication between both sides. If this attempt fails, then a process is required to either ensure that conflicts are resolved in an appropriate fashion or find an alternative legitimate solution. The process is outlined below and at each step the minutes of the process and decision is recorded. These discussions are confidential.
+
+Important Clause: The committees (described below) responsible for resolving such conflicts should ask for evidence of communication on the specific issue before entertaining any complaint, either from a student or from a mentor. Insufficient evidence will result in the committees asking the complainant to first discuss the issue with the other party. If the evidence shows that the complainant has made a genuine attempt to resolve the matter with the other party and the conflict has not been resolved, the following steps are followed.
+First year students: First year students, who haven’t faced 1st Doctoral Committee (DC) meeting, either the Student or the Guide should approach and inform the Academic Committee (AC). The AC should meet both of them individually and attempt to identify the nature of the problem and provide a possible solution.
+Students in the second year and above: For students who have cleared the OGCE and have moved on, the student or mentor should approach the internal members of the DC. The DC members should meet both the mentor and the student individually and attempt to identify the problem and provide a possible solution. Once the problem is identified, the DC can provide a solution that will hopefully resolve the issue, failing which the student/mentor can take the problem to the ACas described above.
+If all of the above intervention methods do not resolve the issue, the AC Chairperson directs the matter to the Director, ACTREC. A committee will be set up by the Director, ACTREC which will have an external counsellor as one of the committee member.
+Training programs
+
+Training Programs (Observership / summer / short)
+ACTREC offers an active Training Program which plays a vital role in creating in the minds of bright, young students an awareness about cutting-edge research carried out at the Centre, and the opportunities available for pursuing cancer research as a career. During the training, students get to work on small scientific queries under the close supervision of scientists and clinicians of the Centre. ACTREC also accepts staff or doctoral students of academic/ research institutions either as observers or as trainees, to learn specific techniques/ technologies that they can then put into use in their parent institution. Training requests from individuals who have completed academic studies and who wish to get exposure to the research milieu are also accepted.
+Observership Program
+Students or Faculty of academic or research institutions who wish to observe specific techniques can approach the Centre’s Principal Investigators directly for Observership for not more than 15 days.
+Summer Training
+ACTREC scientists take M.Sc.(I/II) students during their college summer breaks. Students can apply directly to individual scientist. The period of training vary from one to two months.
+Short Term Training
+Students (Bachelor’s or Master’s) and whose college requires a dissertation work to be conducted at a research centre as a part of their curriculum can approach Principal Investigators of the Centre for short term training in specific areas of Cancer Research. Faculty/ teachers/staff or doctoral students of academic/ research institutions who wish to learn specific techniques, or persons who have completed their academic courses and are not presently employed, also can approach the PIs for training in a bid to get exposure to the research milieu. The period of training can vary from one to six months, extendable in exceptional cases.
+Application Procedure
+Those who wish to join the Center as a Trainee or an Observer may send an email enquiry directly to the Scientist/Clinician by attaching CV, mentioning the reason for seeking training and the period of training (with start and end dates). Trainees should apply well in advance. Currently, the Centre charges Rs. 3000/- pm for observership/ training fees from students and staff affiliated to privately funded colleges and institutions.
+
+For Research Scientist
+
+Clinical Research & Trials
+
+PhD & MD/PhD Education
+
+ACTREC Institute
+
+Find a Researcher
+
+Research Areas
+
+Find a Research Position
+
+Library
+
+Institute Links
+
+TMC, Mumbai
+
+TMH, Mumbai
+
+CCE, Mumbai
+
+HBCH, Varanasi
+
+HBCH, Sangrur, Punjab
+
+HBCHRC, Vishakhapatnam
+
+BBCI, Guhawati
+
+Societies
+
+IACR
+
+MIG
+
+India Bioscience
+
+ISBC
+
+EMSI
+
+Brain Tumor Foundation of India
+
+For Healthcare Professionals
+
+Departments & Divisions
+Find a Fellowship -->
+Continuing Medical Education -->
+-->
+-->
+
+Close
+
+Basic Translational / Clinical
+
+Footer left Links
+
+Privacy Policy
+Copyright Policy
+Hyperlinking Policy
+Terms of Use
+Accessibility
+Disclaimer
+FAQ’s
+
+Footer Right Links
+
+Events
+Tenders
+Gallery
+
+Facebook
+
+Google+
+
+Youtube
+
+Copyright © 2026 Tata Memorial Centre Advanced Centre for Treatment, Research & Education in Cancer.
+
+Visitors : | Last Updated: 14-12-2026
+
+Back to Top
+
+---- links on the page ----
+Home -> https://actrec.gov.in/
+Sitemap -> https://actrec.gov.in/sitemap
+Career -> https://actrec.gov.in/jobs
+Alumni -> https://actrec.gov.in/actrec-alumni-association-aaa
+Webmail -> https://mail.actrec.gov.in/webmail/
+Contact -> https://actrec.gov.in/contact-us-0
+Donations -> https://webapps.actrec.gov.in/donation
+Screen Reader Access -> https://actrec.gov.in/screen-reader-access
+Hindi -> https://actrec.gov.in/hi/node/112
+Login -> https://webapps.actrec.gov.in/
+Register -> https://actrec.gov.in/#
+JRF 2027 Application -> https://actrec.gov.in/jrf-2027
+New Vendor -> https://webapps.actrec.gov.in/Vendor/VendorRegistration
+New Patient -> https://apps.actrec.gov.in/abha
+New Courses -> https://actrec.gov.in/courses
+About Us -> https://actrec.gov.in/mission-and-vision
+Biomolecular Structure, Function and alteration -> https://actrec.gov.in/research-areas/8
+Cell and Tumor Biology -> https://actrec.gov.in/research-areas/9
+Carcinogenesis, Genome Biology, and Precision Medicine -> https://actrec.gov.in/research-areas/10
+Therapy resistance and stem cell biology -> https://actrec.gov.in/research-areas/11
+Tumor Immunology & Immunotherapy -> https://actrec.gov.in/research-areas/12
+Cancer Theranostics and Clinical Pharmacology -> https://actrec.gov.in/research-areas/13
+Animal Oncology -> https://actrec.gov.in/research-areas/73
+Faculty -> https://actrec.gov.in/faculty-basic
+Publications -> https://actrec.gov.in/publication-basic
+Infrastructure -> https://actrec.gov.in/infrastructure
+Research Databases -> https://actrec.gov.in/research-databases
+Nucleic Acid Biology -> https://actrec.gov.in/translational-research/22
+Hypoxia and Clinical Genomics -> https://actrec.gov.in/translational-research/23
+Clinical Pharmacology and Phase I Trials -> https://actrec.gov.in/translational-research/38
+Molecular Hematology -> https://actrec.gov.in/translational-research/24
+Neuro Oncology -> https://actrec.gov.in/translational-research/25
+Radiobiology and Medical Physics -> https://actrec.gov.in/translational-research/26
+Molecular Pathology -> https://actrec.gov.in/translational-research/27
+Faculty -> https://actrec.gov.in/faculty-translational
+Publications -> https://actrec.gov.in/publication-translational
+IEC III -> https://actrec.gov.in/tmc-iec-iii
+Research Funding -> https://tmc.gov.in/crs_web/CRS-Funding
+Life Sciences -> https://actrec.gov.in/life-sciences
+Health Sciences -> https://actrec.gov.in/health-science
+SCOPE Cell -> https://actrec.gov.in/scope-cell
+Student Satisfaction Survey -> https://actrec.gov.in/student-satisfaction-survey
+HBNI Guidlines -> https://actrec.gov.in/sites/default/files/HBNI_Guidlines.pdf
+Adult Haemato Lymphoid -> https://actrec.gov.in/disease_managment_groups/adult-haemato-lymphoid
+Bone and Soft Tissue -> https://actrec.gov.in/disease_managment_groups/bone-and-soft-tissue
+Breast -> https://actrec.gov.in/disease_managment_groups/breast
+Gastro Intestinal (GI) -> https://actrec.gov.in/disease_managment_groups/gastro-intestinal-gi
+Gynecology -> https://actrec.gov.in/disease_managment_groups/gynecology
+Head & Neck Services -> https://actrec.gov.in/disease_managment_groups/head-neck-services
+Neuro Oncology -> https://actrec.gov.in/disease_managment_groups/neuro-oncology
+Paediatric Hemato Lymphoid -> https://actrec.gov.in/disease_managment_groups/paediatric-hemato-lymphoid
+Paediatric Solid Tumours -> https://actrec.gov.in/disease_managment_groups/paediatric-solid-tumours
+Uro-Oncology -> https://actrec.gov.in/disease_managment_groups/uro-oncology
+Thoracic oncology -> https://actrec.gov.in/disease_managment_groups/thoracic
+Anatomy Skills Laboratory -> https://actrec.gov.in/departments/anatomy-skills-laboratory
+Anesthesiology, Critical Care and Pain -> https://actrec.gov.in/departments/anesthesiology-critical-care-and-pain
+Cancer Cytogenetics -> https://actrec.gov.in/departments/cancer-cytogenetics
+Clinical Pharmacology -> https://actrec.gov.in/departments/clinical-pharmacology
+Composite Laboratory -> https://actrec.gov.in/departments/composite-laboratory
+Dental and Prosthetic Services -> https://actrec.gov.in/departments/dental-and-prosthetic-services
+Digital and Computational Oncology -> https://actrec.gov.in/departments/digital-and-computational-oncology
+General Medicine -> https://actrec.gov.in/departments/general-medicine
+Hematopathology -> https://actrec.gov.in/departments/hematopathology
+Intellectual Property Cell -> https://actrec.gov.in/departments/Intellectual%20Property%20Cell
+Medical Oncology -> https://actrec.gov.in/departments/medical-oncology
+Microbiology -> https://actrec.gov.in/departments/microbiology
+Nuclear Medicine -> https://actrec.gov.in/departments/nuclear-medicine
+Nursing -> https://actrec.gov.in/departments/nursing-department
+Occupational Therapy -> https://actrec.gov.in/departments/occupational-therapy
+Onco-Pathology -> https://actrec.gov.in/departments/oncopathology
+Palliative Medicine -> https://actrec.gov.in/departments/palliative-medicine
+Physiotherapy -> https://actrec.gov.in/departments/physiotherapy
+Pulmonary Medicine -> https://actrec.gov.in/departments/pulmonary-medicine
+Radiation Oncology -> https://actrec.gov.in/departments/radiation-oncology
+Radio Diagnosis -> https://actrec.gov.in/departments/radio-diagnosis
+Surgical Oncology -> https://actrec.gov.in/departments/surgical-oncology
+Transfusion Medicine -> https://actrec.gov.in/departments/transfusion-medicine
+Transplant Immunology & Immunogenetics -> https://actrec.gov.in/departments/transplant-immunology-immunogenetics
+Proton Therapy Center -> https://actrec.gov.in/protontherapy
+TMC-MIZUHO Research Labs -> https://actrec.gov.in/tmc-mizuho-research-laboratories
+E-Medical Record (EMR) -> https://tmc.gov.in/m_webemr2/emr/Login
+EMR Android/IOS App -> https://actrec.gov.in/emr-androidios-app
+Online Expert Opinion -> https://www.navya.care/
+Referral Investigation Portal -> https://actrec.gov.in/referral-investigation-portal
+Out Patient Services -> https://actrec.gov.in/out-patient-procedure
+Radiology Investigation Guidelines -> https://actrec.gov.in/radiology-investigation-guidelines
+In Patient Services -> https://actrec.gov.in/in-patient-procedure
+Discharge Procedure -> https://actrec.gov.in/in-patient-procedure#dischargeProcedure
+During Your Stay -> https://actrec.gov.in/in-patient-procedure#duringYourStay
+Service Directory -> https://actrec.gov.in/service-directory
+Schedule of Charges -> https://actrec.gov.in/schedule-charges
+International Patients -> https://actrec.gov.in/international-patients
+Accommodation -> https://actrec.gov.in/accommodation-campus
+Donation to ACTREC -> https://actrec.gov.in/donations
+Patient Handbook -> https://tmc.gov.in/patientbooklet
+Patient Feedback Form -> https://actrec.gov.in/feedback-redressal
+How to Reach Us -> https://actrec.gov.in/how-reach-us
+ACTREC Institute -> https://actrec.gov.in/overview
+Library -> https://actrec.gov.in/library-home
+TMC, Mumbai -> https://tmc.gov.in/
+TMH, Mumbai -> https://tmc.gov.in/TMH/
+CCE, Mumbai -> https://tmcepi.gov.in/
+HBCH, Varanasi -> https://mpmmcc.tmc.gov.in/
+HBCH, Sangrur, Punjab -> https://hbchs.tmc.gov.in/
+HBCHRC, Vishakhapatnam -> https://hbchrcv.tmc.gov.in/
+BBCI, Guhawati -> http://www.bbcionline.org/
+IACR -> http://iacr.in/
+MIG -> https://actrec.gov.in/MIG/MIG-INDEX.html
+India Bioscience -> https://indiabioscience.org/
+ISBC -> http://www.isbc-society.org/
+EMSI -> https://www.emsi.org.in/
+Brain Tumor Foundation of India -> http://braintumourindia.org/index.html
+Privacy Policy -> https://actrec.gov.in/privacy-policy
+Copyright Policy -> https://actrec.gov.in/copyright-policy
+Hyperlinking Policy -> https://actrec.gov.in/hyperlink-policy
+Terms of Use -> https://actrec.gov.in/terms-use
+Accessibility -> https://actrec.gov.in/accessibility
+Disclaimer -> https://actrec.gov.in/disclaimer
+Events -> https://actrec.gov.in/content/event-tabs
+Tenders -> https://actrec.gov.in/tenders
+Gallery -> https://actrec.gov.in/photo_gallery
+Facebook -> https://www.facebook.com/ACTRECTMC/
+(no text) -> https://twitter.com/ACTREC_TMC
+Youtube -> https://www.youtube.com/channel/UCbjc1WadObMdvt8x_bByVmA/

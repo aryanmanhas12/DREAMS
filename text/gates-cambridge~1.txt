@@ -1,0 +1,325 @@
+url: https://www.gatescambridge.org/apply/timeline/
+final: https://www.gatescambridge.org/apply/timeline/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 4179
+
+Cambridge University Scholarship Deadlines | Gates Cambridge
+
+Skip to main content
+
+Programme
+
+The scholarship
+
+The experience
+
+The University
+
+Apply
+
+Eligibility
+
+Criteria
+
+Timeline
+
+How to apply
+
+How we select
+
+Frequently Asked Questions
+
+Our Scholars
+
+Directory
+
+News
+
+Films and podcast
+
+Publications
+
+About
+
+The Trust
+
+People
+
+Community representatives
+
+Our values
+
+Contact
+
+Members
+
+Current Scholars
+
+Alumni
+
+Search
+
+Search
+
+Please enter a search term
+
+Search
+
+Timeline
+
+Home
+Apply
+Timeline
+
+Applications for entry in the academic year 2027/8 are now open.
+
+Gates Cambridge manages two selection rounds each year; full details are below.
+
+If, after reading the details below, you are not sure in which round you should apply please email info@gatescambridge.org with details.
+
+You may be eligible for other funding offered by the University of Cambridge. See www.student-funding.cam.ac.uk for more details.
+
+US citizens resident in the USA
+
+All other eligible applicants
+
+US citizens resident in the USA
+
+This is the earlier round for applicants who are both US citizens and currently resident in the United States; it is specific to Gates Cambridge.
+
+Students meeting these criteria must apply in October and submit all their documents by this date (including references). They are not eligible for the later round.
+
+US citizens who are studying/working/living overseas at the time of application should apply in the later round (see below).
+
+What stage?
+
+Date
+
+Applications open
+
+11th September 2026
+
+Application deadline
+
+Wednesday 14th October 2026 (Full application must be submitted by 11:59pm UK time on the date given)
+
+Departmental ranking
+
+late October to November 2026
+
+All applicants notified of application outcome
+
+by 11:59pm UK time on Monday 14th December 2026
+
+Review and selection by panels
+
+Friday 22nd and Saturday 23rd January 2027
+
+Scholarships offered
+
+by early February 2027
+
+Scholarships accepted
+
+72 hours after offer
+
+Top
+
+All other eligible applicants
+
+The large majority of applicants will apply in this round, which is aligned with the University’s postgraduate funding competition. There are two possible application deadlines and these are based on the course to which you are applying.
+
+Please apply by the Course Funding Deadline referenced in the University Course Directory (found in the column on the right of the web page). All application documents should be submitted by 11:59pm UK time on the stated date.
+
+Please note that if the Course Application Deadline is earlier than the Course Funding Deadline, your entire application, including funding sections and references, must be complete and submitted by the Course Application Deadline. The Course Application Deadline is also referenced in the University Course Directory (linked above). In particular, the PhD in Law and MLitt often have an earlier Course Application Deadline, so please check carefully.
+
+What stage?
+
+Date
+
+Applications open
+
+11th September 2026
+
+Application deadline*
+
+Dependent on your course – usually either Tuesday 8th December 2026 or Wednesday 6th January 2027 (see Course Directory ). (Full application must be submitted by 11:59pm UK time)
+
+Departmental ranking
+
+December – February
+
+All applicants notified of application outcome
+
+by 11:59pm UK time on Monday 8th March 2027
+
+Review and selection by panels
+
+Monday 22nd March and Tuesday 23rd March 2027
+
+Scholarships offered
+
+by early April 2027
+
+Scholarships accepted
+
+72 hours after offer
+
+*Please refer to the postgraduate admissions web pages for up-to-date details.
+
+Top
+
+Programme
+
+The Scholarship
+
+The experience
+
+The University
+
+Apply
+
+Eligibility
+
+Criteria
+
+Timeline
+
+How to apply
+
+How we select
+
+Frequently Asked Questions
+
+Our Scholars
+
+Directory
+
+News
+
+Films and podcast
+
+Publications
+
+About
+
+The Trust
+
+People
+
+Community representatives
+
+Our values
+
+Contact
+
+© 2026 Gates Cambridge Trust
+
+Accessibility
+
+Data Protection
+
+Disclaimer
+
+Modern Slavery
+
+Privacy and cookies
+
+Sitemap
+
+Programme
+
+The scholarship
+
+The experience
+
+The University
+
+Apply
+
+Eligibility
+
+Criteria
+
+Timeline
+
+How to apply
+
+How we select
+
+Frequently Asked Questions
+
+Our Scholars
+
+Directory
+
+News
+
+Films and podcast
+
+Publications
+
+Publications
+
+About
+
+The Trust
+
+People
+
+Community representatives
+
+Our values
+
+Contact
+
+Members
+
+Current Scholars
+
+Alumni
+
+---- links on the page ----
+(no text) -> https://www.gatescambridge.org/
+Programme -> https://www.gatescambridge.org/programme/
+The scholarship -> https://www.gatescambridge.org/programme/the-scholarship/
+The experience -> https://www.gatescambridge.org/programme/the-experience/
+The University -> https://www.gatescambridge.org/programme/the-university/
+Apply -> https://www.gatescambridge.org/apply/
+Eligibility -> https://www.gatescambridge.org/apply/eligibility/
+Criteria -> https://www.gatescambridge.org/apply/criteria/
+Timeline -> https://www.gatescambridge.org/apply/timeline/
+How to apply -> https://www.gatescambridge.org/apply/how-to-apply/
+How we select -> https://www.gatescambridge.org/apply/how-we-select/
+Frequently Asked Questions -> https://www.gatescambridge.org/apply/frequently-asked-questions/
+Our Scholars -> https://www.gatescambridge.org/our-scholars/
+Directory -> https://www.gatescambridge.org/our-scholars/directory/
+News -> https://www.gatescambridge.org/our-scholars/news/
+Films and podcast -> https://www.gatescambridge.org/our-scholars/films/
+Publications -> https://www.gatescambridge.org/our-scholars/magazines/
+About -> https://www.gatescambridge.org/about/
+The Trust -> https://www.gatescambridge.org/about/the-trust/
+People -> https://www.gatescambridge.org/about/people/
+Community representatives -> https://www.gatescambridge.org/about/community-representatives/
+Our values -> https://www.gatescambridge.org/about/our-values/
+Contact -> https://www.gatescambridge.org/about/contact/
+Current Scholars -> https://www.gatescambridge.org/current-scholars
+Alumni -> https://www.gatescambridge.org/alumni
+(no text) -> https://www.facebook.com/gatescambridge
+(no text) -> https://www.instagram.com/gates.cambridge/
+(no text) -> https://twitter.com/Gates_Cambridge
+(no text) -> https://www.youtube.com/user/GatesCambridge
+(no text) -> https://www.cam.ac.uk/research/news/women-in-stem-stepheni-uh
+www.student-funding.cam.ac.uk -> http://www.student-funding.cam.ac.uk/
+University Course Directory -> https://www.postgraduate.study.cam.ac.uk/courses
+postgraduate admissions -> https://www.postgraduate.study.cam.ac.uk/application-process
+(no text) -> https://www.cam.ac.uk/
+Accessibility -> https://www.gatescambridge.org/accessibility-statement/
+Data Protection -> https://www.gatescambridge.org/data-protection/
+Disclaimer -> https://www.gatescambridge.org/disclaimer/
+Modern Slavery -> https://www.governanceandcompliance.admin.cam.ac.uk/governance-and-strategy/anti-slavery-and-anti-trafficking
+Privacy and cookies -> https://www.gatescambridge.org/privacy-cookies/
+Sitemap -> https://www.gatescambridge.org/sitemap/
+Publications -> https://www.gatescambridge.org/our-scholars/magazines/scholar-magazine-archive/

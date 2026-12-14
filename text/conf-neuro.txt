@@ -1,0 +1,273 @@
+url: https://ibro.org/grants/
+final: https://ibro.org/grants/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 4279
+
+Menu
+
+About
+
+About IBRO
+
+Governance
+
+Leadership
+
+Regional Committees
+
+Membership
+
+Secretariat
+
+Get Involved
+
+Support the community
+
+Become a member
+
+Regional Committees
+
+Get in touch
+
+Resources
+
+DONATE
+
+Grants
+
+Grants calendar
+
+Open calls
+
+Travel grants
+
+Funding Terms and Conditions
+
+Frequently Asked Questions (FAQs)
+
+Training
+
+Training calendar
+
+Open calls
+
+Funding Terms and Conditions
+
+Frequently Asked Questions (FAQs)
+
+Journals
+
+Neuroscience
+
+IBRO Neuroscience Reports
+
+Author Interview Series
+
+50 Years of Neuroscience
+
+IBRO World Congress
+
+IBRO 2027 website
+
+Partnership
+
+News & Events
+
+News
+
+IBRO news
+
+Member news
+
+Partner news
+
+Events
+
+Home > Grants
+
+Grants
+
+Find out about our programs, browse our grants calendar, view our open calls, and read through our T&C’s and FAQs.
+
+IBRO Grants
+
+Grants calendar
+
+Open calls
+
+IBRO Grants Portal
+
+Funding terms and conditions
+
+FAQ
+
+Contact us
+
+Useful Links
+
+IBRO-Supported Schools and Training
+
+IBRO Travel Grants
+
+IBRO Grants Overview
+
+IBRO provides a broad range of grants and funding opportunities to support neuroscience around the world.
+
+Career Development Event Organization
+
+Career Development
+
+Collaborative Research Grants foster international collaboration between emerging and/or established research groups.
+
+Exchange Fellowships enable early-career neuroscientists to broaden the scope of their neuroscience training by conducting goal-directed laboratory visits.
+
+FENS/IBRO-PERC Early Career Training Program offers a unique opportunity for early-career researchers to participate in hands-on training at leading laboratories..
+
+FENS/IBRO-PERC Exchange Fellowships aims to foster methodological training by supporting goal-directed laboratory visits in established European laboratories.
+
+FENS Schools Network: IBRO-PERC Stipends program aims to support MSc and PhD neuroscience students in Europe to participate in NENS schools.
+
+IBRO-supported Training offers structured educational programs in neuroscience for scientists from different parts of the world.
+
+Neuroscience Capacity Accelerator For Mental Health aims to enhance research related to mental health in Low- and Middle-Income Countries.
+
+Neuroscience Training Grants help early career neuroscientists cover the costs of attending neuroscience training courses.
+
+Parenthood Grants ensure continuity for scientific projects run by early-career researchers approaching parental leave .
+
+Rising Stars Awards offer substantial support for early career investigators setting up new laboratories.
+
+Travel Grants support the participation of PhD students, post-doctoral fellows, and early career investigators in international neuroscience meetings and events.
+
+Event Organization
+
+Equitable Meeting Awards provide ear-marked funding for DEI and/or early career activities or sessions linked to the main conferences of IBRO’s scientific member societies.
+
+IBRO Fund for Undergraduate Research Internship Programs promotes diversity in neuroscience by supporting research internships for underrepresented minority undergraduates.
+
+IBRO/Dana Brain Awareness Week Grants support activities increasing awareness about the brain and neuroscience research, by funding outreach and awareness campaigns.
+
+Schools Support enables the organization of schools on varying themes with emphasis on training those from economically disadvantaged countries.
+
+Seeding Neuroscience Grants aim to support the development of emerging neuroscience societies or thematic networks.
+
+Speaker Support aims to support organizers in facilitating the participation of speakers from diverse and underrepresented backgrounds in smaller neuroscience events.
+
+Browse our Grants Calendar for more information about the calls for applications.
+
+Check out IBRO-supported activities in our Events Calendar and Events Map .
+
+Bringing Neuroscience To The World
+
+Stay up to date with IBRO’s news, events and opportunities
+Sign up to our newsletters
+
+Copyright © 2025 IBRO International Brain Research Organization
+
+secretariat@ibro.org
+
+Brussels office: Rue d’Egmont 11, 1000, Brussels, Belgium | +32 2 426 56 96
+
+About
+
+About
+
+Governance
+
+Membership
+
+Get in touch
+
+Resources
+
+IBRO World Congress
+
+Grants
+
+Grants calendar
+
+Open calls
+
+Training
+
+Training calendar
+
+Open calls
+
+Journals
+
+Neuroscience
+
+IBRO Neuroscience Reports
+
+Engagement
+
+Support the IBRO Community
+
+News And Events
+
+News
+
+Events
+
+---- links on the page ----
+(no text) -> https://ibro.org/
+About IBRO -> https://ibro.org/about/
+Governance -> https://ibro.org/about/governance/
+Leadership -> https://ibro.org/about/governance/leadership/
+Regional Committees -> https://ibro.org/about/governance/regional-committees/
+Membership -> https://ibro.org/about/governance/membership/
+Secretariat -> https://ibro.org/about/governance/secretariat/
+Support the community -> https://ibro.org/engagement/support-the-ibro-community/
+Get in touch -> https://ibro.org/get-involved/get-in-touch/
+Resources -> https://ibro.org/resources/
+DONATE -> https://ibro.org/donation/
+Grants -> https://ibro.org/grants/
+Grants calendar -> https://ibro.org/grants/grants-calendar/
+Open calls -> https://ibro.org/grants/?tab=open-calls
+Travel grants -> https://ibro.org/grant/travel-grants/
+Funding Terms and Conditions -> https://ibro.org/grants/terms-and-conditions/
+Frequently Asked Questions (FAQs) -> https://ibro.org/grants/frequently-asked-questions/
+Training -> https://ibro.org/training/
+Training calendar -> https://ibro.org/training/training-calendar/
+Open calls -> https://ibro.org/training/?tab=open-calls
+Journals -> https://ibro.org/journals/
+Neuroscience -> https://ibro.org/journals/neuroscience/
+IBRO Neuroscience Reports -> https://ibro.org/journals/ibro-neuroscience-reports/
+Author Interview Series -> https://ibro.org/journals/author-interviews/
+50 Years of Neuroscience -> https://ibro.org/journals/50-years-of-neuroscience/
+IBRO World Congress -> https://ibro.org/ibro-world-congress/
+IBRO 2027 website -> https://ibroworldcongress.org/
+Partnership -> https://ibro.org/partnerships/
+News & Events -> https://ibro.org/news/
+IBRO news -> https://ibro.org/news/ibro
+Member news -> https://ibro.org/news/members
+Partner news -> https://ibro.org/news/partners
+Events -> https://ibro.org/events/
+IBRO Grants Portal -> https://ibro.smapply.org/
+Funding terms and conditions -> https://ibro.org/terms-and-conditions/
+FAQ -> https://ibro.org/frequently-asked-questions/
+Contact us -> https://ibro.org/grants/programs-contact-form/
+Collaborative Research Grants -> https://ibro.org/grant/collaborative-research-grants/
+Exchange Fellowships -> https://ibro.org/grant/exchange-fellowships/
+FENS/IBRO-PERC Early Career Training Program -> https://ibro.org/grant/early-career-training-prog-ectp/
+FENS/IBRO-PERC Exchange Fellowships -> https://ibro.org/grant/fens-ibro-perc-exchange-fellowships/
+FENS Schools Network: IBRO-PERC Stipends -> https://ibro.org/grant/stipends-for-fens-schools-network/
+IBRO-supported Training -> https://ibro.org/grant/ibro-supported-training/
+Neuroscience Capacity Accelerator For Mental Health -> https://ibro.org/grant/neuroscience-capacity-accelerator-for-mental-health/
+Neuroscience Training Grants -> https://ibro.org/grant/neuroscience-training-grants/
+Parenthood Grants -> https://ibro.org/grant/parenthood-grants/
+Rising Stars Awards -> https://ibro.org/grant/rising-stars-awards/
+Equitable Meeting Awards -> https://ibro.org/grant/equitable-meeting-awards/
+IBRO Fund for Undergraduate Research Internship Programs -> https://ibro.org/grant/fund-for-undergraduate-research-internship-programs/
+IBRO/Dana Brain Awareness Week Grants -> https://ibro.org/grant/brain-awareness-week-grants/
+Schools Support -> https://ibro.org/grant/schools-support/
+Seeding Neuroscience Grants -> https://ibro.org/grant/seeding-neuroscience-grants/
+Speaker Support -> https://ibro.org/grant/speaker-support/
+Grants Calendar -> https://ibro.org/grants/calendar-view/
+Events Calendar -> https://ibro.org/events-calendar/
+Events Map -> https://ibro.org/events-map/
+Sign up to our newsletters -> https://ibro.org/newsletter-subscription/
+Engagement -> https://ibro.org/engagement/

@@ -1,0 +1,165 @@
+url: https://www.grants.gov.au/Fo/Show?FoUuid=a48c97d8-cdcf-41ce-a65c-55a3f90561d7
+final: https://www.grants.gov.au/Fo/Show?FoUuid=a48c97d8-cdcf-41ce-a65c-55a3f90561d7
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 3036
+
+Skip to main content
+
+Info & Links
+
+Login
+
+or New User Registration
+
+Email
+
+Password
+
+Forgotten password?
+
+Navigation Menus
+
+Forecast Opportunities
+
+Future Opportunities
+
+Grant Opportunities
+
+Current Opportunities
+
+Submit an Application
+
+Grant Awards
+
+Grant Decisions
+
+Help and Information
+
+Search
+
+Forecast Opportunities
+
+Future Opportunities
+
+Grant Opportunities
+
+Current Opportunities
+
+Submit an Application
+
+Grant Awards
+
+Grant Decisions
+
+Help and Information
+
+User
+
+Email
+
+Password
+
+Forgotten password?
+New user registration
+
+Search
+
+Search
+
+Search
+
+or
+
+To access this element change to forms mode OFF
+
+The GrantConnect Helpdesk will be unavailable from 24 December 2026 to 1 January 2027. The Helpdesk will reopen at 9:00 am (AEDT) on Monday, 4 January 2027.
+
+Forecast Opportunity View - MaitriSFGP-2025-26
+
+Maitri Scholarships and Fellowships Grant Programs 2025-26 Forecast Opportunity
+
+Contact Details
+
+Centre for Australia-India Relations
+
+Email Address:
+
+maitrischoalrs@dfat.gov.au
+
+You must be a logged in GrantConnect registered user to watch a Forecast Opportunity
+
+FO ID:
+
+MaitriSFGP-2025-26
+
+Agency:
+
+Department of Foreign Affairs and Trade
+
+Program Name:
+
+Centre for Australia-India Relations, Maitri Scholarships and Fellowships Grant Program 2025-2026
+
+Description:
+
+This grant opportunity seeks applications from Australian universities and organisations for the Maitri Scholarships and Fellowships Program (MSFP).
+
+1. Maitri Scholarships will support high-performing Indian scholars to complete PhD studies in STEM-related fields outlined in A New Roadmap for Australia's Economic Engagement with India such as: agribusiness, clean energy, defence industries, health, resources and METS, space, technology and IT at universities across Australia. Eligible universities can apply and nominate a Scholar for the program.
+
+2. Maitri Fellowships will fund Australian Organisations with experience in the Australia-India bilateral relationship to engage a nominated Fellow to work on geostrategic or geoeconomic policy issues. Funding will be provided under three streams: 1) Inward Fellowships; 2) Outward Fellowships; and 3) Two-way Fellowships.
+
+The Grant Guidelines will provide detailed information regarding the program and eligibility requirements. Interested parties should register on Grant Connect using to key word ‘Maitri’ to receive notification of the grant opportunity publication and to access addenda and FAQ as they are published. The grant round may launch from September 2025.
+
+Status:
+
+As Published
+
+Estimated Period of Release:
+
+July to December 2025
+
+Web Address:
+
+https://australiaindiacentre.org.au
+
+Linked Grant Opportunities:
+
+GO7905
+Maitri Scholarships and Fellowships Grant Programs 2025-26 | Closed
+
+Contact Details
+
+Centre for Australia-India Relations
+
+Email Address:
+
+maitrischoalrs@dfat.gov.au
+
+Return to top
+
+With the exception of the Commonwealth Coat of Arms, this site is licensed under a Creative Commons Attribution 3.0 licence (CC BY 3.0 AU). The Department of Finance is not responsible for GrantConnect content sourced elsewhere.
+
+×
+
+Edit Form
+
+---- links on the page ----
+(no text) -> https://www.grants.gov.au/
+Info & Links -> https://www.grants.gov.au/InfoLinks
+New User Registration -> https://www.grants.gov.au/RegisteredUser/Register
+Forgotten password? -> https://www.grants.gov.au/RegisteredUser/ForgotPassword
+Forecast Opportunities -> https://www.grants.gov.au/fo/list
+Future Opportunities -> https://help.grants.gov.au//getting-started-with-grantconnect/information-made-easy/forecast-opportunities/
+Grant Opportunities -> https://www.grants.gov.au/go/list
+Current Opportunities -> https://help.grants.gov.au//getting-started-with-grantconnect/information-made-easy/current-opportunities/
+Submit an Application -> https://help.grants.gov.au//getting-started-with-grantconnect/submit-an-application/
+Grant Awards -> https://www.grants.gov.au/ga/list
+Grant Decisions -> https://www.grants.gov.au/gd/list
+Help and Information -> https://www.grants.gov.au/help/redirect
+A New Roadmap for Australia's Economic Engagement with India -> https://www.dfat.gov.au/geo/countries-economies-and-regions/india/new-roadmap-australias-economic-engagement-india#:~:text=The%20Roadmap%20identifies%20four%20focus,agribusiness%20and%20technology%2C%20and%20tourism.
+https://australiaindiacentre.org.au -> https://australiaindiacentre.org.au/
+GO7905 -> https://www.grants.gov.au/Go/Show?GoUuid=5e07932c-e576-4b8d-802a-806891f3caac
+(no text) -> http://creativecommons.org/licenses/by/3.0/au/
+Creative Commons Attribution 3.0 licence -> https://creativecommons.org/licenses/by/3.0/au/

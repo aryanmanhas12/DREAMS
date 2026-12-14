@@ -1,0 +1,100 @@
+url: https://org.iisc.ac.in/mbbs-mph-internship_homepage/
+final: https://org.iisc.ac.in/mbbs-mph-internship_homepage/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 3730
+
+Office of Research Grants
+
+MBBS / MPH Internship Program
+
+Home
+
+MBBS Supervisors
+
+MPH Supervisors
+
+FAQ
+
+Apply here
+
+List of selected candidates for the MBBS/MPH Internship Program 2026
+
+Indian Institute of Science (IISc) is hosting the research internship program for MBBS and MPH students to facilitate research exposure and help develop future physician scientists in the country. Under this program, the selected students will get an opportunity to work under the supervision of a faculty at IISc, Bengaluru campus for a period of 1 to 2 months.
+
+Who can apply?
+
+MBBS students: Students registered at an MCI / NMC recognized medical school in India who are in their Phase 3 – part 2 are eligible to apply. Those who will be completing their Phase 3 – part 1 before September 2026 are also eligible to apply. Students who have completed their MBBS course and are in MBBS internship (House surgency/surgeonship) are NOT eligible to apply. Applicants from institutions that do not follow the Phase 3 – Part 1 / Part 2 structure may apply if they have completed their para-clinical subjects and have entered the clinical phase of their MBBS training.
+
+MPH (Master of Public Health) students: Students who have completed / will complete their 1 st year MPH degree before June 2026 at a recognized institute in India are eligible to apply.
+Students who have availed the internship earlier are NOT eligible to apply under this program.
+Latest transcripts/Marks sheet will be checked before the start of the internship.
+IISc reserves the right to determine the eligibility of applicants at any stage of the application and selection process.
+
+Duration:
+
+The internship is for 4 weeks (minimum) to 8 weeks (maximum) .
+Selected students may avail this opportunity only once between mid-May & December 2026 in consultation with IISc faculty.
+
+Stipend:
+
+Selected candidates will be provided a stipend of INR 35000 (consolidated) .
+Candidates will NOT be provided hostel accommodation.
+A certificate of participation will be awarded after the successful completion of the program.
+
+How to apply?
+Students may complete the below Google form to apply for the internship:
+MBBS: Google form
+MPH: Google form
+Application Deadline (Closed): 10th April 2026 (5.00 PM IST).
+
+Important notes:
+
+Fill all the mandatory sections in the Google form.
+
+Faculty/Laboratory preference: Select faculty based on your research interests in the google form. To identify the participating IISc faculty in the program, visit the MBBS / MPH supervisors page.
+
+Statement of Intent (200 words max): The Statement of Intent will be used to evaluate the applicant for admission into the internship program. You may use this section to provide insights into your academic record, career goals, and describe how the internship will benefit your aspirations.
+
+Support letter: The applicant must submit a letter of support from the Registrar/Dean/Principal of their institution on the official letterhead in the prescribed format given below (should be less than 10 MB).
+Click here to download the template in word format
+
+Incomplete applications will not be considered.
+The supervisors preferred by the applicants will evaluate the respective applications for the selection of interns for their lab.
+Only selected candidates for the internship program will be informed through email tentatively by mid of May 2026. The list of selected students will also be put up on the ORG website.
+For any queries, refer to FAQs section.
+
+Contact Information:
+Email: iisc.opportunities@gmail.com
+Click here to view the Internship program guidelines .
+Click here to download the poster
+
+© ORG, IISc, Bengaluru
+
+Research Highlights
+
+Telephone: +91 80 2293 3082 Maps & Directions
+
+Hestia | Developed by ThemeIsle
+
+---- links on the page ----
+Office of Research Grants -> https://org.iisc.ac.in/
+(no text) -> https://iisc.ac.in/
+Home -> https://org.iisc.ac.in/mbbs-mph-internship_homepage/
+MBBS Supervisors -> https://org.iisc.ac.in/supervisors-mbbs-internship/
+MPH Supervisors -> https://org.iisc.ac.in/supervisors-for-mph-internship/
+FAQ -> https://org.iisc.ac.in/mbbs-mph-internship-faq/
+Apply here -> https://org.iisc.ac.in/mbbs-mph-internship-apply/
+List of selected candidates for the MBBS/MPH Internship Program 2026 -> https://org.iisc.ac.in/wp-content/uploads/2026/07/List-of-Selected-Students_MBBS-MPH-Internship-Program_2026_4.pdf
+MBBS: Google form -> https://forms.gle/WNHHXdVUQVfGb9z8A
+MPH: Google form -> https://forms.gle/1itdsL5PaekGdJn97
+Click here to download the template in word format -> https://org.iisc.ac.in/wp-content/uploads/2024/02/Support-Letter_MBBS_MPH_Internship-program_2024-1.docx
+Click here to view the Internship program guidelines . -> https://org.iisc.ac.in/wp-content/uploads/2026/06/Guidelines_MBBS-MPH-Internship-program_2026_Ver3.pdf
+Click here to download the poster -> https://org.iisc.ac.in/wp-content/uploads/2026/03/MBBS_MPH_Internship_2026_Poster.pdf
+(no text) -> https://org.iisc.ac.in/wp-content/uploads/2026/03/MBBS-MPH-Internship_Extended-Deadline.png
+Research Highlights -> https://iisc.ac.in/research/research-highlights/
+Maps & Directions -> https://www.google.com/maps?ll=13.017444,77.565548&z=8&t=m&hl=en-US&gl=US&mapclient=embed&cid=2444194743683246570
+(no text) -> https://twitter.com/ORGIISc
+(no text) -> https://www.linkedin.com/company/org-iisc
+ThemeIsle -> https://themeisle.com/

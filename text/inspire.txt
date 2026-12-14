@@ -1,0 +1,64 @@
+url: https://online-inspire.gov.in/
+final: https://online-inspire.gov.in/
+status: 0 (UNABLE_TO_VERIFY_LEAF_SIGNATURE)
+source: reader
+read: 2026-12-14T15:00:11.519Z
+chars: 2051
+
+Language
+Home
+About DST
+INSPIRE Scheme
+FAQs
+Guidelines & Formats
+Res Exposure Trg
+Edu Boards Data
+KVPY
+Notice Board
+Contact Us
+Stop
+Call for Applications under INSPIRE-SHE (2025) has been extended till 14th December 2026 (23:59 hrs. IST). No further extension will be provided.
+Announcement
+Scholarship
+Fellowship
+Faculty
+Dr. Jitendra Singh
+Hon'ble Minister of State (Independent Charge) of the Ministry of Science and Technology & Earth Sciences
+
+.
+Welcome to the Online Portal of the INSPIRE Programme
+
+"Innovation in Science Pursuit for Inspired Research (INSPIRE)" is an innovative programme sponsored and managed by the Department of Science & Technology for attraction of talent to Science. The basic objective of INSPIRE is to communicate to the youth of the country the excitements of creative pursuit of science, attract talent to the study of science at an early age and thus build the required critical human resource pool for strengthening and expanding the Science & Technology system and R & D base.
+A striking feature of the programme is that it does not believe in conducting competitive exams for identification of talent at any level. It believes in and relies on the efficacy of the existing educational structure for identification of talent.
+"Science knows no country, because knowledge belongs to humanity, and is the torch which illuminates the world."
+-Louis Pasteur
+
+Those who receive provisional offer letter are advised to read it carefully and upload requisite documents timely.
+Sign In
+
+Login Id
+Password
+Captcha Verification
+
+.
+
+Reset Password
+
+New User? Register here
+
+Legacy User? Register here
+
+Need Help ?
+
+Guidelines for Security Upgrade - TLS 1.2 Browser Compatibility Guide,click here., click here
+
+For support, please click here
+
+For detailed steps to change your LOGIN ID & PASSWORD, click here., click here
+
+For steps to change your college or university, click here
+
+Copyright © 2013 Department of Science and Technology
+
+This site is best viewed with Internet Explorer 11+, Firefox 27+ and Chrome 38+
+Visitors: 23,34,18,005

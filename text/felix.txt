@@ -1,0 +1,15 @@
+url: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships
+final: https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships
+status: 403
+source: reader
+read: 2026-12-14T15:00:11.519Z
+chars: 258
+
+www.ox.ac.uk
+Performing security verification
+
+This website uses a security service to protect against malicious bots. This page is displayed while the website verifies you are not a bot.
+
+Ray ID: a69e0ff9eb62c4c8
+Performance and Security by Cloudflare
+Privacy

@@ -1,0 +1,118 @@
+url: https://summerofcode.withgoogle.com/
+final: https://summerofcode.withgoogle.com/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 1955
+
+close
+
+Home
+About
+How it works
+Get started
+Past programs
+
+Help
+Rules
+Terms
+
+Before submitting a pull request, read the organization's contribution guidelines and AI policy.
+
+What is Google Summer of Code?
+
+Google Summer of Code is a global, online program focused on bringing new contributors into open source software development. GSoC Contributors work with an open source organization on a 12+ week programming project under the guidance of mentors.
+Learn more
+
+New Contributors
+
+Countries
+
+Lines of Code
+
+Open Source Organizations
+
+Mentors
+
+Years
+
+Become a GSoC contributor
+
+Are you new to open source and want to learn more about some interesting projects that you can contribute to? Join GSoC where mentors will help guide you on your journey!
+
+It is very important to reach out to the organizations that you are interested in as soon as possible. The more conversations you have with the community before you submit your proposal the better your chances of being selected into the GSoC.
+
+play_circle_outline
+
+Want to learn more about Google Summer of Code?
+Watch video
+
+people_alt
+
+Open source organizations are ready to welcome new, excited contributors into their communities
+Watch video
+
+lightbulb
+
+Learn how to apply to be a GSoC contributor
+Watch video
+
+Open source organizations
+
+Over 1,000 open source organizations have mentored 21,000+ new GSoC contributors since 2005. Our mentoring organizations are eager to teach newcomers to open source about their communities and the thrill of open source development.
+
+Learn why your organization should participate in GSoC
+
+play_circle Watch video
+
+Interested in being a GSoC Mentor?
+
+play_circle Watch video
+text_snippet Read mentor guide
+Organization registration closed
+
+Latest News
+
+Google Open Source Blog
+View all news
+
+Google Summer of Code Home
+
+Introducing developers to open source software development
+
+About
+Get started
+How it works
+Past programs
+Program timeline
+
+News
+Help
+GSoC YouTube
+Contact
+
+Privacy
+Rules
+Terms
+
+---- links on the page ----
+Home -> https://summerofcode.withgoogle.com/
+About -> https://summerofcode.withgoogle.com/about
+How it works -> https://summerofcode.withgoogle.com/how-it-works
+Get started -> https://summerofcode.withgoogle.com/get-started
+Past programs -> https://summerofcode.withgoogle.com/archive
+Help -> https://summerofcode.withgoogle.com/help
+Rules -> https://summerofcode.withgoogle.com/rules
+Terms -> https://summerofcode.withgoogle.com/terms
+Watch video -> https://www.youtube.com/watch?v=Wxjxwx7mqaI&list=PLOU2XLYxmsIL7-SZlT0UHBWEG3DBwbaoA&index=5
+Watch video -> https://www.youtube.com/watch?v=p6xdQInKZh8&list=PLOU2XLYxmsIJ5kxKS2DO7y-X8EecbFT7g
+Watch video -> https://youtu.be/YN7uGCg5vLg
+play_circle Watch video -> https://www.youtube.com/watch?v=L4JNz6zWzLs&list=PLOU2XLYxmsIL7-SZlT0UHBWEG3DBwbaoA&index=10
+play_circle Watch video -> https://www.youtube.com/watch?v=85vwk-Sqa5E&list=PLOU2XLYxmsIL7-SZlT0UHBWEG3DBwbaoA&index=1
+text_snippet Read mentor guide -> https://google.github.io/gsocguides/mentor/
+View all news -> https://opensource.googleblog.com/search/label/gsoc
+Program timeline -> https://developers.google.com/open-source/gsoc/timeline
+GSoC YouTube -> https://www.youtube.com/c/GoogleOpenSource/playlists
+Contact -> https://developers.google.com/open-source/gsoc/contact
+(no text) -> https://www.google.com/
+Privacy -> https://policies.google.com/privacy?hl=en

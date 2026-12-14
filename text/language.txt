@@ -1,0 +1,10 @@
+url: https://www.goethe.de/ins/in/en/index.html
+final: https://www.goethe.de/ins/in/en/index.html
+status: 403
+source: reader
+read: 2026-12-14T15:00:11.519Z
+chars: 51
+
+Forbidden
+
+Your request was forbidden by the server.

@@ -1,0 +1,420 @@
+url: https://birac.nic.in/big.php
+final: https://birac.nic.in/big.php
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 3708
+
+Biotechnology Industry Research Assistance Council
+
+|
+
+Proposal Format |
+
+LogIn / Register
+|
+English |
+
+हिंदी | -->
+
+हिंदी
+
+|
+
+|
+
+|
+
+-A
+
+A
+
+A+
+
+|
+
+Toggle navigation
+
+About
+
+About Us
+
+Message from Managing Director
+
+Our Board
+
+Code of Conduct
+
+Publications
+
+BIRAC Departments
+
+Programmes
+
+Incubation
+
+BioNEST
+
+Ideation to Early Stage
+
+BIG
+
+SITARE
+
+E-YUVA
+
+Ideation to Early Stage
+
+Ideation to Late Stage
+
+BIPP
+
+i4
+
+BIPP
+
+SBIRI
+SBIRI(New)
+
+BIPP
+
+Translation Research
+
+PACE
+PACE(New)
+
+Social Innovation
+
+SPARSH
+SPARSH
+
+Equity Funding
+
+SEED Fund
+
+LEAP Fund
+
+BioAngels Program
+
+Fund of Funds - AcE
+
+Strategic Research Funding
+Thematic Support
+
+Quest for Assistive Technologies
+
+SoCH
+जनCARE
+
+जनCARE
+
+Banana Fortification
+
+Product Commercialization Program Fund
+
+PCP Fund
+
+Focused Call
+
+Establishing preclinical models
+for Drug discovery
+
+DBT BIRAC AMR Mission
+
+Partnerships
+
+ABOUT BIRAC PARTNERSHIPS
+
+CEFIPRA-BPI France
+
+IndCEPI
+
+ATGC
+
+Indo-Australian Biotechnology Fund
+
+DBT-BMGF-BIRAC
+
+Early Translation Accelator (ETA)
+
+Grand Challenges India (GCI)
+
+Industry Innovation Programme on Medical Electronics (IIPME)
+
+LEHS (WISH)
+
+National Biopharma Mission
+
+NESTA
+
+RAPID USAID-TB Diagnostics Programme
+
+TEKES
+
+TIE
+
+TISS
+
+UKTI (UK Trade & Investment)
+
+Wellcome Trust
+
+UNHIE
+
+TATA Trust-Social Alpha
+
+CSR:Join Hands with BIRAC
+
+Mentorship
+
+Ignite
+
+Workshops
+
+Regional Centres
+
+BRIC
+
+BREC
+
+BRBC
+
+BRTC
+
+Mentorship
+
+Ignite
+
+Workshops
+
+IP & TT
+
+IP & Technology Management Cell
+
+Call for Proposal
+
+Contact Us
+
+Biotechnology Ignition Grant Scheme (BIG)
+
+Home
+
+Biotechnology Ignition Grant Scheme (BIG)
+
+Biotechnology Ignition Grant (BIG) scheme is the flagship programme of BIRAC which supports young startups. BIG provides early-stage funding support of INR 50 Lakhs as grant-in-aid for a period of 18 months to translate their innovative ideas into Proof of Concept.
+
+LIST OF BIG-24 AWARDEES
+
+LIST OF BIG-23 AWARDEES
+
+LIST OF BIG-22 AWARDEES
+
+List of Awardees Under Special Call of BIG for NER
+
+LIST OF BIG-21 AWARDEES
+
+LIST OF BIG-20 AWARDEES
+
+LIST OF BIG-19 AWARDEES
+
+LIST OF BIG-18 AWARDEES
+
+LIST OF BIG-17 AWARDEES
+
+LIST OF BIG-16 AWARDEES
+
+LIST OF BIG-15 AWARDEES
+
+The purpose of the BIG Scheme is to:
+
+Foster generation of ideas with commercialisation potential
+
+Upscale and validate of proof of concept
+
+Encourage researchers to take technology closer to market through a start up
+
+Stimulate enterprise formation
+
+As part of this scheme, successful BIG Innovators receive up to INR 50 lakh for research projects with commercialization potential with duration of up to 18 months.
+
+Call announcement calendar:
+
+The call for proposal is announced twice a year, i.e. on 1st January and 1st July. Call for proposals typically remains open for about 45 days.
+The BIG Scheme is currently managed through 8 BIG Partners across the country who works with the Ignition grantees (BIG Innovators) to provide mentoring, monitoring, networking and other business development related activities.
+
+BIG Partners
+
+BIG Associate Partners
+
+FAQs (BIG Scheme)
+Click here to view list of Associate Partners
+Click here to view guidelines (BIG Scheme)
+
+Click here to view guidelines (BIG Scheme)
+
+Click here to view guidelines (BIG Scheme)
+
+Click here to view Process of Flow (BIG Scheme)
+
+Proformas for online submission of proposals
+
+Registration guidelines for BIG Scheme
+
+Annual Reports
+
+Compliance
+
+RTI
+
+DBT-BIRAC MOU
+
+Birac News
+
+Tenders
+
+Tenders
+
+Vacancy
+
+What's New
+
+Loan Non-repayment
+
+Caution
+
+Supported projects
+
+Supported projects
+
+TRL
+
+Feedback
+
+Website Policy
+
+Disclaimer
+-->
+
+| Contact Us
+| Terms and Conditions
+
+| Web Information Manager
+
+This is the official Website of Biotechnology Industry Research Assistance Council (BIRAC) , a Public Sector Enterprise, set up by Department of Biotechnology (DBT), Government of India © 2026
+
+Last Updated: 02 December, 2026
+
+---- links on the page ----
+Biotechnology Industry Research Assistance Council -> https://birac.nic.in/index.php
+Proposal Format -> https://birac.nic.in/howtoSubmitProposal.php
+LogIn / Register -> https://birac.nic.in/login.php
+हिंदी -> https://birac.nic.in/index.php?lg=hi
+(no text) -> https://birac.nic.in/screen-reader-access.php
+(no text) -> https://twitter.com/BIRAC_2012
+(no text) -> https://birac.nic.in/videoGallery.php
+(no text) -> https://birac.nic.in/birac_site_map.php
+About Us -> https://birac.nic.in/desc_new.php?id=89
+Message from Managing Director -> https://birac.nic.in/birac_md_message.php
+Our Board -> https://birac.nic.in/bod.php
+Code of Conduct -> https://birac.nic.in/webcontent/1684306604_Code_of_Conduct_English.pdf
+Publications -> https://birac.nic.in/desc_new.php?id=111
+BIRAC Departments -> https://birac.nic.in/birac_departments.php
+BioNEST -> https://birac.nic.in/bionest.php
+BIG -> https://birac.nic.in/desc_new.php?id=275
+SITARE -> https://birac.nic.in/desc_new.php?id=261
+E-YUVA -> https://birac.nic.in/e_yuva.php
+Ideation to Late Stage -> https://birac.nic.in/birac_i4.php
+BIPP -> https://birac.nic.in/bipp.php
+BIPP -> https://birac.nic.in/desc_new.php?id=216
+SBIRI -> https://birac.nic.in/desc_new.php?id=217
+SBIRI(New) -> https://birac.nic.in/bipp.php?scheme=2
+PACE -> https://birac.nic.in/desc_new.php?id=286
+PACE(New) -> https://birac.nic.in/bipp.php?scheme=3
+SPARSH -> https://birac.nic.in/siip.php
+SPARSH -> https://birac.nic.in/desc_new.php?id=110
+SEED Fund -> https://birac.nic.in/seedFundNew.php
+LEAP Fund -> https://birac.nic.in/leapFundNew.php
+BioAngels Program -> https://birac.nic.in/Bioangels.php
+Fund of Funds - AcE -> https://birac.nic.in/aceFundNew.php
+Quest for Assistive Technologies -> https://birac.nic.in/desc_new.php?id=1037
+SoCH -> https://birac.nic.in/desc_new.php?id=1038
+जनCARE -> https://birac.nic.in/desc_new.php?id=1040
+Banana Fortification -> https://birac.nic.in/desc_new.php?id=96
+PCP Fund -> https://birac.nic.in/desc_new.php?id=629
+Establishing preclinical models for Drug discovery -> https://birac.nic.in/desc_new.php?id=1035
+DBT BIRAC AMR Mission -> https://birac.nic.in/desc_new.php?id=853
+ABOUT BIRAC PARTNERSHIPS -> https://birac.nic.in/about_partnership.php
+CEFIPRA-BPI France -> https://birac.nic.in/desc_new.php?id=278
+IndCEPI -> https://birac.nic.in/desc_new.php?id=635
+ATGC -> https://birac.nic.in/desc_new.php?id=639
+Indo-Australian Biotechnology Fund -> https://birac.nic.in/desc_new.php?id=862
+DBT-BMGF-BIRAC -> https://birac.nic.in/desc_new.php?id=109
+Early Translation Accelator (ETA) -> https://birac.nic.in/desc_new.php?id=280
+Grand Challenges India (GCI) -> https://birac.nic.in/grandchallengesindia
+Industry Innovation Programme on Medical Electronics (IIPME) -> https://birac.nic.in/desc_new.php?id=277
+LEHS (WISH) -> https://birac.nic.in/desc_new.php?id=272
+National Biopharma Mission -> https://birac.nic.in/nationalbiopharmamission.php
+NESTA -> https://birac.nic.in/desc_new.php?id=273
+RAPID USAID-TB Diagnostics Programme -> https://birac.nic.in/desc_new.php?id=279
+TEKES -> https://birac.nic.in/desc_new.php?id=268
+TIE -> https://birac.nic.in/desc_new.php?id=269
+TISS -> https://birac.nic.in/desc_new.php?id=270
+UKTI (UK Trade & Investment) -> https://birac.nic.in/desc_new.php?id=271
+Wellcome Trust -> https://birac.nic.in/desc_new.php?id=101
+UNHIE -> https://birac.nic.in/desc_new.php?id=730
+TATA Trust-Social Alpha -> https://birac.nic.in/desc_new.php?id=729
+CSR:Join Hands with BIRAC -> https://birac.nic.in/desc_new.php?id=933
+Ignite -> https://birac.nic.in/desc_new.php?id=276
+Workshops -> https://birac.nic.in/desc_new.php?id=100
+BRIC -> https://birac.nic.in/desc_new.php?id=265
+BREC -> https://birac.nic.in/desc_new.php?id=274
+BRBC -> https://birac.nic.in/desc_new.php?id=758
+BRTC -> https://birac.nic.in/desc_new.php?id=759
+IP & Technology Management Cell -> https://birac.nic.in/desc_new.php?id=93
+Call for Proposal -> https://birac.nic.in/cfp.php
+Contact Us -> https://birac.nic.in/desc_new.php?id=90
+LIST OF BIG-24 AWARDEES -> https://birac.nic.in/webcontent/1759752792_big_24_awardees.pdf
+LIST OF BIG-23 AWARDEES -> https://birac.nic.in/webcontent/1706009241_BIG_23_Final_Awardees.pdf
+LIST OF BIG-22 AWARDEES -> https://birac.nic.in/webcontent/1691146780_Final_list_of_BIG_22_Awardees.pdf
+List of Awardees Under Special Call of BIG for NER -> https://birac.nic.in/webcontent/1682069225_Final_list_BIG_NER.pdf
+LIST OF BIG-21 AWARDEES -> https://birac.nic.in/webcontent/1676014626_Final_list_of_BIG_21_Awardees.pdf
+LIST OF BIG-20 AWARDEES -> https://birac.nic.in/webcontent/1659441022_list_of_BIG20_Awardee.pdf
+LIST OF BIG-19 AWARDEES -> https://birac.nic.in/webcontent/1645462288_BIG_19_Final_list.pdf
+LIST OF BIG-18 AWARDEES -> https://birac.nic.in/webcontent/1630669396_BIG_18_Awardees.pdf
+LIST OF BIG-17 AWARDEES -> https://birac.nic.in/webcontent/BIG_17_Call_Awardee.pdf
+LIST OF BIG-16 AWARDEES -> https://birac.nic.in/webcontent/1597924215_BIG_16_Awardees_list.pdf
+LIST OF BIG-15 AWARDEES -> https://birac.nic.in/webcontent/1584097052_big_15_awardee_list.pdf
+(no text) -> http://www.ccamp.res.in/
+(no text) -> http://www.kiitincubator.in/
+(no text) -> http://www.ikpknowledgepark.com/
+(no text) -> http://www.venturecenter.co.in/
+(no text) -> http://www.fitt-iitd.org/
+(no text) -> https://siicincubator.com/
+(no text) -> https://aidea.naarm.org.in/
+(no text) -> https://www.sineiitb.org/
+(no text) -> https://birac.nic.in/webcontent/159701040077_BIG_Associate_Partners.pdf
+FAQs (BIG Scheme) -> https://birac.nic.in/webcontent/1596458927_updated_faq_big_scheme.pdf
+Click here to view guidelines (BIG Scheme) -> https://birac.nic.in/webcontent/1563866235_BIG_Guideline_23_07_2019.pdf
+Click here to view guidelines (BIG Scheme) -> https://birac.nic.in/webcontent/1568612112_BIG_Guidelies.pdf
+Click here to view guidelines (BIG Scheme) -> https://birac.nic.in/webcontent/1761936564_big_new_guidelines_nov_2025.pdf
+Click here to view Process of Flow (BIG Scheme) -> https://birac.nic.in/webcontent/BIG_process_flow_final.ppt
+Proformas for online submission of proposals -> https://birac.nic.in/webcontent/big_user_guide_nov_25.docx
+Registration guidelines for BIG Scheme -> https://birac.nic.in/webcontent/big_user_registration_guidelines.pdf
+Annual Reports -> https://birac.nic.in/desc_new.php?id=69
+Compliance -> https://birac.nic.in/desc_new.php?id=294
+RTI -> https://birac.nic.in/desc_new.php?id=184
+DBT-BIRAC MOU -> https://birac.nic.in/desc_new.php?id=820
+Birac News -> https://birac.nic.in/desc_new.php?id=54
+Tenders -> https://birac.nic.in/misc.php?type=t
+Vacancy -> https://birac.nic.in/misc.php?type=v
+What's New -> https://birac.nic.in/desc_new.php?id=396
+Loan Non-repayment -> https://birac.nic.in/desc_new.php?id=283
+Caution -> https://birac.nic.in/desc_new.php?id=963
+Supported projects -> https://birac.nic.in/birac_supported_projects.php
+TRL -> https://birac.nic.in/desc_new.php?id=443
+Feedback -> https://birac.nic.in/birac_feedback.php
+Terms and Conditions -> https://birac.nic.in/termsandcondition.php
+Web Information Manager -> https://birac.nic.in/birac_web_information_manager.php
+(no text) -> https://www.g20.org/en/
+(no text) -> https://amritmahotsav.mygov.in/
+(no text) -> https://www.india.gov.in/

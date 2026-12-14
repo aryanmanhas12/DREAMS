@@ -1,0 +1,1231 @@
+url: https://translationalneuromodeling.org/cpcourse/
+final: https://translationalneuromodeling.org/cpc/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 55549
+
+🎉 🥳 🍾
+
+The CPC is celebrating its 10th anniversary!
+
+2024 is a special year for us - to celebrate our anniversary with you, we made some changes in the CPC structure:
+
+Poster Session
+
+We are introducing a Poster Session, providing a platform for on-site participants to showcase their research,
+projects, and ideas. We are happy to receive all applications which fit into the broader context of Computational
+Psychiatry.
+
+Speakers and Attendees Reception
+
+We will organize a speakers and attendees gathering including drinks and snacks at the Dozentenfoyer of ETH together with our
+speakers and fellow attendees. If you want to join the gathering, sign up by purchasing a ticket during the
+registration process. Pease note that due to spatial constraints, places are limited.
+
+New Design
+
+As you probably already noticed, we have updated our design, including our website! We tried our best to
+make it as intuitive as possible so you can find everything you need to know about the CPC on one
+page.
+
+Ok, got it
+
+Woo-Young Ahn
+
+Seoul National University, South Korea
+
+md size at top -->
+
+Biography
+
+Woo-Young (Young) Ahn is a Professor in the Department of Psychology at Seoul National University (September 2024 - Present; Associate Professor from September 2019 to August 2024; Assistant Professor from September 2017 to August 2019). He was previously an Assistant Professor in the Department of Psychology and an affiliated faculty at Translational Data Analytics at The Ohio State University (August 2015 - August 2017). He earned his B.S. in materials science & engineering in 2002 from Seoul National University and then went to Harvard University as a doctoral candidate for applied physics and received his S.M. in applied physics in 2003. Due to his interests in the human mind, he decided to change his major to clinical psychology so that he could study the human mind from multiple perspectives. He continued on to receive his M.A. in clinical psychology from Seoul National University in 2006, and his Ph.D. in clinical psychology from Indiana University, Bloomington in August 2012 co-advised by Jerome Busemeyer and Brian O'Donnell. He completed his (APA accredited) clinical psychology internship at the University of Illinois at Chicago (UIC) in June 2012. He worked then as a postdoc with Read Montague and Peter Dayan for two years at Virginia Tech Carilion Research Institute (VTCRI) and for a year at Virginia Commonwealth University Institute for Drug and Alcohol Studies. When he is outside of the lab, he enjoys playing tennis 🎾 and hitting the gym.
+
+Back to main page
+
+Sophie Bavard
+
+Paris Brain Institute
+
+md size at top -->
+
+Biography
+
+I am a postdoctoral researcher at the Motivation, Brain and Behavior lab, based at the Paris Brain Institute (Paris, France). I received a bachelor’s degree in fundamental mathematics and a master’s degree in cellular neuroscience from the Université Pierre et Marie Curie (Paris 6), and a PhD in computational neuroscience from the Ecole normale supérieure (PSL University, Paris, France). My current work in cognitive neuroscience involves computational applications in value-based decision-making. I am interested in the different strategies we use to make decisions, their inter-individual variability, and the neuropathologies emerging from their dysfunction.
+
+Back to main page
+
+David Benrimoh
+
+McGill University, Canada
+
+md size at top -->
+
+Biography
+
+David Benrimoh is a neuropsychiatrist who completed his psychiatry residency at McGill. He received an MSc. in Neuroscience from UCL, working with Karl Friston on computational models of auditory hallucinations. He received a second MSc. in Psychiatry from McGill, working with Simon Ducharme and Bratislav Misic on transdiagnostic imaging in psychosis. He is the founder and chief science officer at Aifred Health, a digital mental health company using artificial intelligence to create decision support tools for mental health clinicians; Aifred won the $1M USD second place prize in the global IBM-sponsored AI XPRIZE. He is the author of over 70 publications. He completed his fellowship in Neuropsychiatry at Stanford University, where he conducted research on the mechanistic underpinnings of rapid acting rTMS. Now returned to McGill, his research focus is on computational psychiatry approaches to understanding the mechanisms underlying psychosis onset and using machine learning methods to predict it, and using this knowledge to develop novel treatment paradigms using rTMS. Clinically, he works in psychotic disorders, with a focus on early psychosis, and he has also set up a neuropsychiatric consultation clinic for functional neurological disorder and other neuropsychiatric conditions.
+
+Back to main page
+
+Katja Brand
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+I studied Neuroscience and Psychology at the University of Otago, and obtained my MSc degree in 2022. Since 2023 I am a doctoral student at the Translational Neuromodeling Unit, where my research focuses on measuring respiratory interoceptive processing in the insula using EEG and MEG.
+
+Back to main page
+
+Michael Breakspear
+
+University of Newcastle, Australia
+
+md size at top -->
+
+Biography
+
+I am a Professor of Neuroscience and Psychiatry at the University of Newcastle, Group Leader of the Systems Neuroscience Group at the Hunter Medical Research Institute and consultant psychiatrist at the Awabakal Aboriginal Medical Service, Newcastle. I lead a multi-disciplinary program that models large-scale systems of the brain, bridging from mathematical foundations to clinical translation. In most organ systems, scientific understanding of molecular and cellular processes has led to better treatments. However, this has not held true for the brain and psychiatric disease. Despite our substantial understanding of the neuron, we do not understand the systems-level rules of the brain and how they breakdown in brain disorders. Drawing on mathematics, psychiatry and neuroscience, I study systems-level models of brain disorders, using these to shed light on disease mechanisms and provide new diagnostic and prognostic tools.
+
+Back to main page
+
+Heidi Brunner
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Back to main page
+
+Madalina-Octavia Buciuman
+
+Ludwig-Maximilians-Universität Munich, Germany
+
+md size at top -->
+
+Back to main page
+
+Munmun De Choudhury
+
+Georgia Institute of Technology, USA
+
+md size at top -->
+
+Biography
+
+Munmun De Choudhury is J. Z. Liang Professor at the School of Interactive Computing and Co-Lead of Patient-Centered Care Delivery at the Pediatric Technology Center in Georgia Institute of Technology. Dr. De Choudhury is known for her contributions to the fields of computational social science, human-computer interaction, and digital mental health. Through fostering interdisciplinary collaborations across academia, industry, and public health sectors, Dr. De Choudhury and her collaborators have contributed significantly to advancing the development of computational techniques for early detection and intervention in mental health, as well as in unpacking how social media use benefits or harms mental well-being.
+
+De Choudhury's contributions have been recognized through awards like the 2023 SIGCHI Societal Impact Award, the 2023 ICWSM and the 2022 Web Science Trust Test-of-Time Awards, the 2021 ACM-W Rising Star Award, as well as nearly two dozen paper awards. In 2024, she was inducted into the SIGCHI Academy. Beyond her academic contributions, Dr. De Choudhury is a persistent contributor to policy-framing and advocacy initiatives, and is frequently sought for expert advice to governments, and national and international media. Notably, Dr. De Choudhury was an invited contributor to the Office of U.S. Surgeon General’s 2023 Advisory on The Healing Effects of Social Connection. Recently, she served as a member of the Technical Advisory Group of the Commission for Social Connection at the World Health Organization.
+
+Back to main page
+
+Réka Enz
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Réka Enz studied Cognitive Science at the University of Osnabrück. She moved to Zürich in 2020 to pursue a Masters Degree in Neural Systems and Computations. Since 2021 Réka has worked in close collaboration with the Translational Modeling Unit, starting as a Research Assisstant, working on her thesis project, and later as a Research Coordinator at UZH and the Schulthess Clinic. She recently started as a doctoral student at the Schulthess Clinic and ETH Zurich focusing on digital medicine for chronic pain patients.
+
+Back to main page
+
+Dominik Firisz
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Dominik Firisz, originally from Budapest, is a Cognitive Science undergraduate at Aarhus University, Denmark. His academic interests center on the neural and computational mechanisms underlying psychopathologies such as schizophrenia, bipolar disorder, and psychopathy, with a particular focus on modeling and quantifying cognitive processes. He aims to integrate neuroimaging methods such as MEG, EEG, and fMRI with computational modeling approaches to better characterize and understand mental disorders.
+
+Back to main page
+
+Charlotte Fraza
+
+Donders Institute, Netherlands
+
+md size at top -->
+
+Biography
+
+Charlotte Fraza is currently a postdoctoral researcher at King’s College London in the AIM Lab, working under Professor Nikolaos Koutsouleris and Dr. Paris Alexandros Lalousis. Her current research aims to identify individualized predictive markers for psychosis and schizophrenia using diverse datasets and advanced machine learning approaches. Before that, she completed her Ph.D. in Neuroscience at the Donders Institute, where she was supervised by Prof. Dr. Andre Marquand and Prof. Dr. Christian Beckmann. Her doctoral research, Brain Charting for Precision Psychiatry, focused on developing individualized neurobiological models to better understand brain disorders. Her work includes contributions on normative modelling of large-scale neuroimaging data and on linking genetic variation to cognition and individual brain deviations.
+
+Back to main page
+
+Herman Galioulline
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Herman is currently pursuing a PhD at the Translational Neuromodeling Unit. He is interested in the predictive modeling of mental states, especially using large biomedical databases. He hopes to contribute novel developments to the machine learning tools that underly such analyses, as well as demonstrate how they could be useful in clinical practice. Besides research, Herman enjoys bouldering, entrepreneurship, and socializing over (good) food.
+
+Back to main page
+
+Prashanti Ganesh
+
+Brown University, USA
+
+md size at top -->
+
+Back to main page
+
+Marta Garrido
+
+University of Melbourne, Australia
+
+md size at top -->
+
+Biography
+
+Professor Marta Garrido is the Director of the Cognitive Neuroscience Hub. Initially trained in Engineering Physics, she was then awarded a PhD in Neuroscience. Prof Garrido uses a combination of brain imaging techniques and computational modelling to understand how the brain learns from experience and make decisions in both neurotypical individuals and in people with psychosis.
+
+Back to main page
+
+Carter Goldman
+
+Laureate Institute for Brain Research, USA
+
+md size at top -->
+
+Biography
+
+Carter Goldman is an incoming Neuroscience PhD student at the University of Sussex. His research focuses on how humans and machines form generative models of the world. For humans, he is particularly interested in whether neural activity supports inference through message-passing or sampling algorithms. For machines, he aims to improve the efficiency of machine learning systems by incorporating principles from brain-inspired frameworks, such as predictive coding. Carter earned his B.A. in Computer Science from the University of North Carolina at Chapel Hill, graduating with highest distinction. Following graduation, he joined Dr. Ryan Smith's Computational Psychiatry Lab at the Laureate Institute for Brain Research, working full-time as a research specialist. His work centered on developing computational models of decision-making to investigate how affective states and traits influence cognition. He has applied a variety of modeling approaches—including reinforcement learning, active inference, and stochastic evidence accumulation—to help uncover the computational mechanisms underlying psychiatric disorders such as anxiety and depression.
+
+Back to main page
+
+Helene Haker Rössler
+
+University of Zurich, Switzerland
+
+md size at top -->
+
+Back to main page
+
+Jakob Heinzle
+
+University of Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Jakob studied Physics at the Swiss Federal Institute of Technology (ETH) in Zürich. During his PhD with Kevan A.C. Martin at the Institute for Neuroinformatics (ETH, Zürich, Switzerland) he developed a layered cortical microcircuit model of the frontal eye fields, a brain region important for the control of eye movement in primates. Jakob then moved to Berlin where he worked with John-Dylan Haynes and developed and applied novel methods to study multivariate and information theoretical aspects of brain connectivity with fMRI. Since 2012, Jakob is a Senior Researcher and Head of Laboratories at the Translational Neuromodeling Unit.
+
+Back to main page
+
+Alex Hess
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Alex Hess received his Bachelor's and Master's Degrees from ETH where he studied Health Science and Technology and is currently a PhD candidate at the TNU. In his research, Alex investigates the role of brain-body interactions for mental health using computational models of respiratory interoception. Also, he has a general interest in Bayesian Statistics and Causal Inference. In his free-time he enjoys good food in good company and he is a passionate floorball player.
+
+Back to main page
+
+Jinwoo Jeong
+
+Seoul National University, South Korea
+
+md size at top -->
+
+Biography
+
+Jinwoo is a graduate student pursuing a Master’s degree in Computer Science with a specialization in Artificial Intelligence. He received his Bachelor’s degree from Seoul National University, double majoring in Psychology and Child and Family Studies. As a research assistant at the Computational Clinical Science Lab at Seoul National University, he is currently applying deep reinforcement learning and computational modeling to analyze individual differences in human behavior. Building on his industry experience as a software engineer, he is also responsible for the development and management of various software programs in the lab.
+
+Back to main page
+
+Alexandra Kalberer
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Alexandra earned her Bachelor of Science in Psychology from the University of Zurich in 2019, followed by a Research Master in Cognitive and Clinical Neuroscience at Maastricht University, which she completed in 2022. In her master's thesis, she used Hidden Semi-Markov Models to investigate EEG brain states linked to auditory verbal hallucinations, which sparked her interest for computational psychiatry. This led her to the Translational Neuromodeling Unit (TNU), where she joined as a Research Assistant and became a core organizer of the Computational Psychiatry Course. After nearly two years at the TNU, Alexandra recently began her PhD there, focusing on digital health solutions for patients experiencing chronic fatigue. In parallel, she is pursuing the MAS ETH in Digital Clinical Research.
+
+Back to main page
+
+Imre Kertesz
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Imre Kertesz received his BSc and MSc degrees in Information Technology and Electrical Engineering from ETH Zurich. He is currently a PhD candidate at the Translational Neuromodeling Unit (TNU), where he works on generative models of brain connectivity using fMRI data. His projects at the TNU involve model development with a special focus on whole-brain connectivity.
+
+Back to main page
+
+Dongwon Lee
+
+Seoul National University, South Korea
+
+md size at top -->
+
+Biography
+
+Dongwon is a graduate student in the Interdisciplinary Program in Artificial Intelligence at Seoul National University (since September 2025). He received his B.S. in Computer Engineering, with a minor in Applied Statistics, from Gachon University in February 2025. His research interests lie at the intersection of computational clinical psychology, neural computation, and artificial intelligence. He is particularly interested in developing interpretable deep learning–based cognitive models—especially those leveraging RNNs—that achieve both strong predictive performance and theoretical interpretability. More broadly, he aims to advance artificial intelligence by drawing insights from neural and cognitive mechanisms. Outside the lab, Dongwon enjoys playing the guitar and working out at the gym.
+
+Back to main page
+
+Nicolas Legrand
+
+Aarhus University, Denmark
+
+md size at top -->
+
+Biography
+
+I am an assistant professor at Aarhus University working under the supervision of Chris Mathys where I use nonparametric predictive coding to study the formation of delusions. From 2019 to 2022, I was a postdoctoral fellow in the Embodied Computation Group at Aarhus University, where I developed novel tasks to measure cardiac interoception using Bayesian psychophysics. I am the creator and maintainer of several Python packages for physiological signal analysis, psychophysics, predictive coding neural networks and computational models of learning and metacognition.
+
+Back to main page
+
+Andre Marquand
+
+Donders Institute, Netherlands
+
+md size at top -->
+
+Biography
+
+Andre Marquand is a computational neuroscientist interested in the development of novel statistical techniques for neuroimaging data, aiming to further the understanding of human brain function. He has a particular focus on machine learning techniques that aim to learn to detect patterns of statistical regularity in empirical data. These methods hold significant promise for decoding cognitive states and predicting clinically relevant variables in health and disease.
+
+Back to main page
+
+Chris Mathys
+
+Aarhus University, Denmark
+
+md size at top -->
+
+Biography
+
+Chris Mathys is Professor of Cognitive Science at Aarhus University in Denmark and a TNU alumnus. His group's research is focused on the creation of computational models of behaviour and brain function, with a recent emphasis on the modelling of delusions. As a graduate student, Chris developed hierarchical Gaussian filtering (HGF), a modelling approach that allows for the automatic, principled, and agent-specific adjustment of learning rates in rapidly changing environments. This enables the quantification of individual differences in learning, inference, and decision-making. In addition to his original background in physics and information technology, Chris has a degree in Psychology and Psychopathology and has completed post-graduate training as a clinical psychologist.
+
+Back to main page
+
+Samuel William Nehrer
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+I am a Master’s student in Neural Systems and Computation at the Institute of Neuroinformatics in Zurich. I completed my undergraduate studies in Cognitive Science at Aarhus University, where I began developing Julia implementations of active inference models for computational cognitive modeling. I am interested in applying these models to human psychopharmacology, in combination with models of brain connectivity, to better understand the mechanisms of pharmacological agents in health and disease. Apart from that, I enjoy philosophy, hiking, and mountain biking.
+
+Back to main page
+
+Christian Ohlendorf
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Christian received his Bachelor’s degree from the “Goethe University Frankfurt” in Biophysics and his Master’s in “Neural Systems and Computation” from the Institute of Neuroinformatics at the ETH/UZH Zürich. As a PhD candidate at the TNU, his research so far has focused on Dynamic Causal Modeling for M/EEG data.
+
+Back to main page
+
+Inês Pereira
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Inês Pereira studied Medicine at the NOVA Medical School of Lisbon and at the Charité Universitätsmedizin Berlin. She continued working in Berlin as a Neurology resident. She further obtained her MSc Degree in Neural Systems and Computation in 2020 at UZH and ETH Zurich, and completed her PhD at the TNU on the Computational Psychiatry of Fatigue.
+
+Inês works on mathematical models of brain connectivity using mostly fMRI data. Her projects at the TNU involve both model development as well as model application on specific patient populations. She is interested in particular in furthering our understanding of the pathophysiology of fatigue, and has been working with people affected by multiple sclerosis.
+
+Apart from research, Inês also thoroughly enjoys the outdoors, including splitboarding, biking and sailing.
+
+Back to main page
+
+Mathias Pessiglione
+
+Paris Brain Institute, France
+
+md size at top -->
+
+Biography
+
+Mathias Pessiglione is co-leading the 'Motivation, Brain & Behavior' team at the Paris Brain Institute. He was trained in biology and psychology, did a PhD in cognitive science with Léon Tremblay (Paris Sorbonne University), then a post-doc with Ray Dolan and Chris Frith in the Functional Imaging Lab (University College London) and finally obtained a permanent position in 2007 as Inserm Research Scientist and later Director. His research focuses on decision-making mechanisms, addressing both basic questions (to understand why the brain sometimes makes bad decisions) and clinical issues (to better understand distorsions of decision-making in pathological conditions). His approach combines experimental psychology, brain imaging and computational modeling, in both healthy volunteers and patients with neuro-psychiatric diseases.
+
+Back to main page
+
+Frederike Petzschner
+
+Brown University, USA
+
+md size at top -->
+
+Biography
+
+Dr. Frederike Petzschner is an Assistant Professor at the Carney Institute for Brain Science at Brown University. She is also a director of the Carney Brainstorm Program that accelerates the translation of computational brain science to clinical applications and commercialization. Prior to this, Frederike worked at the Translational Neuromodeling Unit at the University of Zurich and ETH Zurich with Prof. Klaas Enno Stephan. Her research focus is human perception and mental health: She uses mathematical models in combination with behavior and brain imaging to understand brain-body and brain-world interactions in the healthy population and in patients suffering from psychosomatic symptoms, Disordered Gambling, Obsessive-Compulsive Disorder and Chronic Pain.Before coming to Zurich, Frederike received a Master with Honors degree in Physics at the University of Würzburg and a PhD with Stefan Glasauer in systemic Neuroscience at the LMU Munich. She graduated both programs of the Bavarian Elite Network with the highest possible distinction.Besides her academic interest, Frederike is a member of the national council for digital ecology in Germany (Rat für digitale Ökologie), an alumni of the WEF Global Shapers.
+
+Back to main page
+
+Barbora Rehák Bučková
+
+Radboud University
+
+md size at top -->
+
+Biography
+
+I am currently a postdoctoral researcher at the Donders Institute, where I focus on harmonizing cognitive scales across databases to improve prediction of schizophrenia outcomes. My work draws on my background in artificial intelligence, statistics, and computational biology. I completed my Ph.D. at the Czech Technical University in Prague, where I developed methods for multi-modal neuroimaging data analysis. Throughout my career, I've contributed to national health initiatives in the Czech Republic and have been grateful for support from grants such as the Fulbright Fellowship at the University of Pennsylvania.
+
+Back to main page
+
+Lionel Rigoux
+
+Max Planck Institute Cologne, Germany
+
+md size at top -->
+
+Back to main page
+
+Marion Rouault
+
+CNRS and Paris Brain Institute, France
+
+md size at top -->
+
+Back to main page
+
+Eric Schulz
+
+Max Planck Institute for Biological Cybernetics, Germany
+
+md size at top -->
+
+Back to main page
+
+Florian Marian Schönleitner
+
+ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+I received my bachelor's degree in engineering sciences from the Technical University of Munich (TUM) in 2018 and passed the elite master's degree in neuroengineering (TUM) with honours in 2022. Between 2018 and 2021 I was employed at the Institute for Cognitive Systems (TUM) where I worked on adaptive machine learning algorithms for the decoding of neuronal signals in brain-computer interfaces. In my master thesis I worked on interpretable machine learning methods in hearing diagnostics using Bayesian Inference in a joint project between the University of Tübingen, the Harvard Medical School and the TUM. Since 2022 I am part of the Translational Neuromodeling Unit where I focus on the development of mechanistic models of the insular cortex as well as EEG and MEG data analysis.
+
+Back to main page
+
+Jakob Siemerkus
+
+University of Zurich, Switzerland
+
+md size at top -->
+
+Back to main page
+
+Ryan Smith
+
+Laureate Institute for Brain Research, USA
+
+md size at top -->
+
+Biography
+
+Dr. Smith holds master's degrees in Neuroscience and Philosophy, as well as a Ph.D. in Psychology, each completed at the University of Arizona (UA). He did postdoctoral work with Drs. Scott Killgore and Richard Lane at the UA Psychiatry Department and with Dr. Karl Friston at University College London. In 2019, he accepted a faculty position at the Laureate Institute for Brain Research (LIBR). He is currently a Principal Investigator at LIBR and Research Associate Professor at the University of Tulsa. Dr. Smith's work focuses on computational mechanisms of interoception, emotion, and decision-making in individuals with anxiety, depression, and substance use disorders. His specific interests relate to how brain-body interactions during emotional responses influence information-seeking and multi-step planning, and how these mechanisms may be altered within affective disorders.
+
+Back to main page
+
+Klaas Enno Stephan
+
+University of Zurich & ETH Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Klaas Enno Stephan is a computational neuroscientist and medical doctor. He is Full Professor for Translational Neuromodeling & Computational Psychiatry at the University of Zurich and ETH Zurich. His scientific work covers the entire translational pipeline, from the development of disease theories via the creation of computational methods to their application in clinical studies. A central goal is the development of clinically useful “computational assays” for psychiatry and psychosomatics. Based on generative models of brain activity and behaviour, the hope is that such assays will support more precise diagnostics and individualized treatment recommendations, leading to a transformation of clinical practice and redefinition of mental diseases. Current research foci include psychosis and brain-body interactions in fatigue and depression. In order to enable the clinical validation of his work, Klaas founded the Translational Neuromodeling Unit (TNU) at Zurich, an interdisciplinary institution with the mission to translate advances in computational neuroscience into tools for clinical practice. The TNU assembles computational scientists and clinicians under one roof and operates a dedicated research clinic for evaluating the diagnostic and prognostic utility of computational assays in prospective patient studies.
+
+Back to main page
+
+Peter Thestrup Waade
+
+Aarhus University, Denmark
+
+md size at top -->
+
+Biography
+
+Peter Thestrup Waade is a PhD candidate in Cognitive Science at Aarhus University. He works with computational modeling, especially within predictive processing, and applies it to social coordination. He has developed the Julia software for the Hierarchical Gaussian Filter and works continuously on its development. He also works within active inference and computational psychiatry, as well as motion capture and movement synchrony, applied to partner dancing.
+
+Back to main page
+
+Ashley Tyrer
+
+Aarhus University, Denmark
+
+md size at top -->
+
+Biography
+
+Ashley is a postdoctoral researcher in the Embodied Computation Group (ECG) at Aarhus University, Denmark. Her research interests focus on the effects of noradrenaline on uncertainty and decision-making, and how these may be compromised in neurodevelopmental disorders such as ADHD. She recently completed a large-scale within-subject MEG study investigating the effects of central versus peripheral noradrenergic perturbation on predictive processing, interoception, and metacognition. Before moving to Denmark, Ashley completed her PhD as part of the Wellcome Trust Neural Dynamics PhD Programme at the University of Bristol, UK, with Prof Rosalyn Moran, during which she applied both Dynamic Causal Modelling of EEG and fMRI data, and Active Inference modelling of behavioural data.
+
+Back to main page
+
+Sofie Valk
+
+Max Planck Institute for Human Cognitive and Brain Sciences, Germany
+
+md size at top -->
+
+Biography
+
+Sofie Valk is a Lise Meitner research group leader at the Max Planck Institute for Human Cognitive and Brain Sciences in Leipzig, Germany and research group leader at Research Center Jülich, in Jülich, Germany. Sofie is interested in understanding how our social world gets into our heads, or put more scientifically how our socio-cultural environments shape our brain structure and function across the lifespan and what this means for behaviour and mental health. She has studied artificial intelligence and social philosophy for her BSc and Cognitive sciences as a MSc at the University of Amsterdam. Sofie has received various awards and recognitions, among which the Hector Research Development Award, Jacobs foundation research fellowship, Otto Hahn Award, and recently the ERC starting grant.
+
+Back to main page
+
+Lilian Weber
+
+University of Oxford, United Kingdom
+
+md size at top -->
+
+Biography
+
+Lilian is a professor for cognitive modelling at the Institute for Cognitive Science at Osnabrück University in Germany. After studying psychology and physics, she did a PhD in Translational Neuromodelling at ETH Zurich, followed by postdoctoral years at the University of Oxford. She is interested in how we flexibly adapt our cognitive strategies to changes in our internal and external circumstances. To study the neuro-cognitive mechanisms underlying this flexibility, she uses a combination of modelling (Baysian inference and RL), measuring (behaviour and EEG) and interfering with brain function (via pharmacology and transcranial focussed ultrasound neuromodulation).
+
+Back to main page
+
+Tianqi Zhan
+
+University College London
+
+md size at top -->
+
+Biography
+
+I am a PhD student and Marie Skłodowska-Curie Trainee Fellow as part of the CODE Doctoral Network on metacognition. My research focuses on understanding the individual differences and neural basis of metacognitive control.
+
+Back to main page
+
+Ariel Zylberberg
+
+Columbia University, USA
+
+md size at top -->
+
+Biography
+
+Ariel Zylberberg is Staff Scientist at Columbia University. His research explores the neural and computational mechanisms underlying perception, decision-making, confidence, and cognition. His work combines behavioral experiments, mathematical modeling, and neuroscience to investigate how the brain represents uncertainty and transforms sensory information into decisions and actions.
+
+Back to main page
+
+Magdalena del Rio
+
+Brown University
+
+md size at top -->
+
+Biography
+
+Magda is a postdoc in the Learning, Memory and Decision lab at Brown University. She is interested in the underpinnings of belief updating and their resistance to change, particularly in relation to psychiatric symptomatology. Previously, she completed her PhD on atypical perception with Jamie Ward at the University of Sussex, followed by a postdoc with Tobias Hauser at the Max Planck UCL Centre for Computational Psychiatry, where she focused on information gathering and obsessive-compulsive symptoms.
+
+Back to main page
+
+Roland von Känel
+
+University Hospital Zurich, Switzerland
+
+md size at top -->
+
+Biography
+
+Roland von Känel, MD, is Chair of Consultation-Liaison Psychiatry and Psychosomatic Medicine at the University of Zurich and Director of the Department of Consultation-Liaison Psychiatry and Psychosomatic Medicine at the University Hospital Zurich. He is an internist, psychiatrist and psychotherapist, specialized in psychosomatic medicine. His research interests include biobehavioral pathways linking psychological stress with cardiovascular disease and persistent somatic symptoms.
+
+Back to main page
+
+CPC 2026
+
+About
+
+Speakers
+
+Talks
+
+Tutorials
+
+Posters
+
+Social
+
+Fees
+
+Material
+
+-->
+
+FAQs
+
+Team
+
+Mastodon
+
+GitHub
+
+LinkedIn
+
+Computational Psychiatry Course (CPC) 2026
+
+-->
+
+Download Course Guide
+
+The CPC 2026 is over. We are looking forward to seeing you at the next CPC in September 2027. Stay tuned - the exact dates and more information will be announced soon!
+
+About the CPC
+
+The Computational Psychiatry Course (CPC) is organized since 2015 by the Translational Neuromodeling Unit (TNU) ,
+University of Zurich & ETH Zurich, and is designed to provide students from different fields with the necessary toolkit to master challenges in computational psychiatry
+research. The CPC is meant to be practically useful for students at all levels (MDs, Master, PhD, Postdoc, PI) and from diverse backgrounds (neuroscience, psychology, medicine,
+engineering, physics, etc.), who would like to apply modeling techniques to study cognition or brain physiology in mental health. The course will teach not only the theory of
+computational modeling, but also demonstrate open source software in application to example data sets.
+
+Structure
+
+Conceptually, the CPC is divided into two parts. The Main Course consists of an initial introduction to psychiatry and psychosomatic medicine, followed by in-depth coverage of computational methods and a final conference-like day with talks about practical applications from internationally renown speakers. The practical Tutorials will provide 3-hour, small-group, in-depth and hands-on sessions on a specific modeling approach. All practical sessions will use open-source software packages.
+
+Philosophy
+
+The goal of the CPC is to create a space for students, scientists, and clinicians in which they can share and advance the state of knowledge in computational psychiatry. To make the CPC as inclusive as possible, we provide free online access to participants from low-income countries . Everyone is welcome at the CPC. To this end, we encourage all participants to treat each other respectfully. This Code of Conduct defines a set of guidelines to facilitate this. Some background knowledge in statistics and computational methods is needed to master the more technical parts (Days 2-4). If you lack this background, it is recommended that you prepare for this course. Here is a list of helpful (but not mandatory) introductory resources to get you started.
+
+Speakers
+
+Keynote Speakers
+
+David Benrimoh
+
+McGill University, Canada
+
+Munmun De Choudhury
+
+Georgia Institute of Technology, USA
+
+Marta Garrido
+
+University of Melbourne, Australia
+
+Mathias Pessiglione
+
+Paris Brain Institute, France
+
+Eric Schulz
+
+Max Planck Institute for Biological Cybernetics, Germany
+
+Sofie Valk
+
+Max Planck Institute for Human Cognitive and Brain Sciences, Germany
+
+Faculty
+
+Woo-Young Ahn
+
+Seoul National University, South Korea
+
+Sophie Bavard
+
+Paris Brain Institute
+
+Katja Brand
+
+ETH Zurich, Switzerland
+
+Michael Breakspear
+
+University of Newcastle, Australia
+
+Madalina-Octavia Buciuman
+
+Ludwig-Maximilians-Universität Munich, Germany
+
+Réka Enz
+
+ETH Zurich, Switzerland
+
+Charlotte Fraza
+
+Donders Institute, Netherlands
+
+Herman Galioulline
+
+ETH Zurich, Switzerland
+
+Prashanti Ganesh
+
+Brown University, USA
+
+Carter Goldman
+
+Laureate Institute for Brain Research, USA
+
+Helene Haker Rössler
+
+University of Zurich, Switzerland
+
+Jakob Heinzle
+
+University of Zurich, Switzerland
+
+Alex Hess
+
+ETH Zurich, Switzerland
+
+Jinwoo Jeong
+
+Seoul National University, South Korea
+
+Alexandra Kalberer
+
+ETH Zurich, Switzerland
+
+Imre Kertesz
+
+ETH Zurich, Switzerland
+
+Dongwon Lee
+
+Seoul National University, South Korea
+
+Nicolas Legrand
+
+Aarhus University, Denmark
+
+Andre Marquand
+
+Donders Institute, Netherlands
+
+Chris Mathys
+
+Aarhus University, Denmark
+
+Christian Ohlendorf
+
+ETH Zurich, Switzerland
+
+Inês Pereira
+
+ETH Zurich, Switzerland
+
+Frederike Petzschner
+
+Brown University, USA
+
+Barbora Rehák Bučková
+
+Radboud University
+
+Lionel Rigoux
+
+Max Planck Institute Cologne, Germany
+
+Marion Rouault
+
+CNRS and Paris Brain Institute, France
+
+Florian Marian Schönleitner
+
+ETH Zurich, Switzerland
+
+Jakob Siemerkus
+
+University of Zurich, Switzerland
+
+Ryan Smith
+
+Laureate Institute for Brain Research, USA
+
+Klaas Enno Stephan
+
+University of Zurich & ETH Zurich, Switzerland
+
+Peter Thestrup Waade
+
+Aarhus University, Denmark
+
+Ashley Tyrer
+
+Aarhus University, Denmark
+
+Lilian Weber
+
+University of Oxford, United Kingdom
+
+Tianqi Zhan
+
+University College London
+
+Ariel Zylberberg
+
+Columbia University, USA
+
+Magdalena del Rio
+
+Brown University
+
+Roland von Känel
+
+University Hospital Zurich, Switzerland
+
+... and more to be confirmed - stay tuned!
+
+The Computational Psychiatry Course does not receive any sponsoring from industry.
+
+Talks
+
+Conceptually, the Main Course is split into several parts. The first day features an introduction to psychiatry and
+psychosomatic medicine. Days 2 - 4 will cover computational methods in detail, and day 5 presents concrete applications
+in a conference-like fashion, featuring talks from internationally renown experts in the field.
+Note that times are referring to Central European Time (CEST) and that this is a preliminary schedule which is subjective to changes.
+
+Mon
+
+7
+
+Mon 7th Sep, 2026
+
+Psychiatry and Psychosomatic Medicine
+
+The 1st day will cover topics in psychiatry providing a conceptual basis for the type of questions that computational psychiatry will need to address.
+
+Tue
+
+8
+
+Tue 8th Sep, 2026
+
+Modeling Basics, Poster Session
+
+The 2nd day will explain basic modeling principles (basic mathematical terminology, step-by-step guide on how to build a model, model fitting and model selection) and will finish with a first introduction to models of perception (psychophysics, Bayesian models of perception). Addtionally, there will be the poster session in the morning.
+
+Wed
+
+9
+
+Wed 9th Sep, 2026
+
+Models of Perception & Action Selection
+
+The 3rd day will continue with reinforcement learning, models of perception (predictive coding), an introduction to the HGF (hierarchical Gaussian filter), action selection (Markov decision processes, active inference, drift-diffusion models) and will end with an introduction to models of metacognition.
+
+Thu
+
+10
+
+Thu 10th Sep, 2026
+
+Machine Learning & Models of Connectivity
+
+The 4th day will include models of connectivity (dynamic causal modeling for fMRI and EEG, biophysical network models) and machine learning (basics and advanced).
+
+Fri
+
+11
+
+Fri 11th Sep, 2026
+
+Application
+
+The 5th day will have a conference-like format and will feature a series of talks on practical applications of computational models to problems from psychiatry.
+
+Tutorials
+
+The practical tutorials on the 6th day will provide 3-hour, small-group, in-depth and hands-on sessions on a specific modelling approach.
+All tutorials are conceptualized as half-day events, some of which are offered twice, in the morning and in the afternoon.
+Please choose two different tutorials for your morning and afternoon session unless you want to hear the same content twice.
+If you sign up, you will receive an installation guide and further information before the course takes place.
+
+All practical sessions will use open-source software packages. Some tutorials require MATLAB which is
+commercially distributed by MathWorks ® . If your tutorial requires MATLAB but you do not have access to a valid license,
+please contact us at cpcourse@biomed.ee.ethz.ch
+
+Participation in the Main Course is a prerequisite to attend the Tutorial sessions. You can only purchase a Tutorial
+ticket after you have signed up for the Main Course.
+
+Sat 12th Sep, 2026
+
+Hierarchical Gaussian filter (HGF)
+
+Programming Language:
+Material:
+
+In this tutorial, we will recap the theory behind the Hierarchical Gaussian Filter (HGF) and introduce the model in an accessible way. We will then discuss practical issues when fitting computational models to behavioral data in general and specific to the HGF. We will work through exercises to learn how to analyze data with the HGF using the HGF Toolbox (in Julia and Python).
+
+Sat 12th Sep, 2026
+
+Active Inference using SPM
+
+Programming Language:
+Material:
+
+In this tutorial, we will review the theory behind active inference and how to implement it within a partially observable Markov decision process (POMDP). We will then do exercises building generative models of common behavioral tasks, learn how to run simulations, and illustrate the useful properties of this modeling framework and when it is and isn't applicable. Finally, we will work through exercises to learn how to fit active inference models to behavioral data and use parameter estimates as individual difference measures in common computational psychiatry contexts. All tutorial exercises will be conducted in MATLAB.
+
+Sat 12th Sep, 2026
+
+Reinforcement Learning using the hBayesDM Package
+
+Programming Language:
+Material:
+
+In this tutorial, participants will learn how to use a Bayesian package called hBayesDM (supporting R and Python) for modeling various reinforcement learning and decision making (RLDM) tasks. A short overview of (hierarchical) Bayesian modeling will be also provided. Participants will also learn important steps and issues to check when reporting modeling results in publications.
+
+Sat 12th Sep, 2026
+
+Drift-diffusion model of decision making
+
+Programming Language:
+Material:
+
+In this tutorial, students will learn the theory and practice behind the drift-diffusion model, as it is usually applied to explain behavior (choice, response time, confidence) in simple decision-making tasks. Participants will implement computational simulations to study the properties of the drift-diffusion model, and fit experimental data using MATLAB code provided by the instructor. We will also discuss some of the limitations of the model and common mistakes made when interpreting the model parameters.
+
+Sat 12th Sep, 2026
+
+Modeling crash-course using the VBA toolbox
+
+Programming Language:
+Material:
+
+Curious about computational modeling but don't know where to start? This hands-on tutorial is the perfect entry point. Guided by a real-life example—the classic delay discounting task—you'll gain practical experience in building, fitting, and validating your own models from scratch. By the end of this session, you'll know how to:
+
+Choose and implement the right model for your research question
+
+Fit models to actual data and interpret the parameter estimates
+
+Use model comparison techniques to test hypotheses
+
+Run simulations and diagnostics to validate your results
+You'll also get an introduction to the powerful VBA-toolbox—a one-stop shop for simulating, estimating, and diagnosing models, with ready-to-use templates like Q-learning and DCM. No prior modeling experience is needed—we'll guide you every step of the way. A basic understanding of MATLAB is however a plus!
+
+Sat 12th Sep, 2026
+
+Machine learning using the PCNtoolkit
+
+Programming Language:
+Material:
+
+Would you like to learn more about modeling individual differences and heterogeneity in psychiatry? In this tutorial, we will abandon the classical patient vs. healthy control framework. You will be guided through how to run an analysis using normative modeling implemented in the PCNtoolkit (using cloud-hosted Python notebooks in Google Colab).
+
+Sat 12th Sep, 2026
+
+Dynamic causal modeling for EEG
+
+Programming Language:
+Material:
+
+This tutorial will examine specific features of EEG data that can be used to optimize a cell and receptor specific model of brain connectivity. EEG data acquired from an event-related (ERP) visual memory study will be examined. The assumptions and parametrizations of the neural mass models will be explained. Students will learn to use the SPM graphical user interface and to write batch code in MATLAB to perform Dynamic Causal Modeling of EEG.
+
+Sat 12th Sep, 2026
+
+Dynamic causal modeling for fMRI
+
+Programming Language:
+Material:
+
+In this tutorial you will learn how to use the SPM software to perform a dynamic causal modeling (DCM) analysis in MATLAB. We will first guide you through all steps of a basic DCM analysis of a single subject: data extraction, model setup, model inversion and, finally, inspection of results. We will then proceed to look at a group of subjects. Here, we will focus on model comparison and inspection of model parameters. We will provide a point-by-point recipe on how to perform the analysis. However, it is of advantage if you have worked with neuroimaging (fMRI) data and MATLAB before.
+
+Sat 12th Sep, 2026
+
+Modeling metacognition using the hMeta-d toolbox
+
+Programming Language:
+Material:
+
+In this tutorial, we will recap the theory underlying the hMeta-d model for quantifying metacognitive efficiency, our ability to monitor and evaluate our own decisions. We will introduce the model in an accessible way, then discuss practical issues when fitting computational models to behavioral data, and go through code examples relevant to computational psychiatry studies using the hMeta-d toolbox (in MATLAB).
+
+Sat 12th Sep, 2026
+
+Regression DCM
+
+Programming Language:
+Material:
+
+In this tutorial, you will learn how to use the regression dynamic causal modeling (rDCM) toolbox to perform effective (directed) connectivity analyses in whole-brain networks. We will provide you with the necessary theoretical background of the rDCM approach and detail practical aspects that are relevant for whole-brain connectivity analyses. After having laid the foundation, a hands-on part will familiarize you with the code and provide in-depth training on how to apply the model to empirical fMRI data. The goal of this tutorial is to familiarize you with the theoretical and practical aspects of rDCM, which will allow you to seamlessly integrate the approach into your own research. We will provide clear instructions on how to perform the analyses. However, experience with the analysis of fMRI data (already some experience with classical DCM for fMRI would be ideal) as well as experience with Julia or MATLAB are beneficial.
+
+Sat 12th Sep, 2026
+
+Machine learning for precision psychiatry with NeuroMiner
+
+Programming Language:
+Material:
+
+This interactive, hands-on workshop introduces participants to machine-learning (ML) approaches within the rapidly growing field of precision psychiatry. Combining theoretical concepts with practical exercises, participants will engage directly with NeuroMiner , a powerful yet accessible tool developed specifically for clinical neuroscience and neuroimaging research. Attendees will learn about core ML concepts relevant to psychiatric research, such as nested cross-validation, the curse of dimensionality, overfitting prevention, external validation, and explainable AI (XAI). Special attention will be given to specific challenges in neuroimaging and psychiatric data analysis, including site-correction and data fusion techniques. The practical session will guide participants step-by-step through the ML pipeline implementation using NeuroMiner, offering valuable hands-on experience in creating robust and reliable predictive models. Workshop participants will also gain insights into model evaluation strategies through engaging and collaborative exercises. Finally, participants will discuss practical, ethical, and regulatory considerations for integrating ML into clinical psychiatry. Participants will be introduced to the TRIPOD-AI guidelines, ensuring high-quality reporting and communication of ML-driven research results.
+
+Poster Session
+
+Info
+
+Join us for an exciting addition to this year's CPC experience! For the first time ever, we are introducing a Poster Session,
+providing a platform for on-site participants to showcase their research, projects, and ideas in a dynamic and interactive environment.
+We are happy to receive all applications which fit into the broader context of Computational Psychiatry.
+
+Deadlines and Details
+
+Due to spatial constrains we can only offer a limited number of poster slots which will be assigned on a first-come-first-served basis.
+If you want to present your poster, please use our registration form by following the link below, and you will receive an acceptance/rejection
+message from us as soon as possible. If we have space to accomodate your poster, please print it yourself in A0 portrait
+format.
+
+Poster submission is not open yet. Please check back later.
+
+Social Activities
+
+An essential part of the CPC is to get together, exchange ideas, meet new people, and make new friends. We believe that vivid interaction
+with your fellows during the week is at least as important as the scientific content. To make the CPC a memorable and fun event, we
+have organized the following social activities:
+
+Speakers and Attendees Reception
+
+While our Main Course talks provide you with plenty of knowledge, there is great value in one-on-one interaction and the direct exchange of ideas. Thus, we have organized a speakers and attendees reception including drinks and snacks at the Dozentenfoyer of ETH together with our speakers and fellow attendees. This is a great chance to get to know each other and ask questions in an informal setting. If you want to join the reception, sign up by purchasing a ticket during the registration process. Please note that due to spatial constraints, places are limited.
+
+Free Walking Tour
+
+Zurich's medieval houses, contorted, narrow lanes and guild and town halls from the Renaissance period offer an attractive backdrop for world-class entertainment. Join us for a guided tour through Zurich's Old Town and get to know the history and culture of the biggest city of Switzerland.
+
+Discord Server
+
+At the beginning of the CPC we will open a dedicates CPC discord server. Stay connected with fellow students, engage in discussions, access resources, and get updates on all the latest happenings. Whether you're seeking study buddies, need assistance, or simply want to unwind with like-minded peers, our Discord community is the place to be.
+
+Fees
+
+Below you can find a list of all available CPC online and on-site ticket types. Note that the registration itself is currently handled
+by Eventzilla, so you will be redirected to the corresponding Eventzilla website where you can proceede with the booking. When purchasing a ticket,
+you agree to our Terms & Conditions .
+
+Main Course Tickets - Zurich
+
+Main Course Tickets - Online
+
+Tutorial Tickets
+
+Currently there are no tickets on sale.
+
+Currently there are no tickets on sale.
+
+Currently there are no tickets on sale.
+
+FAQ
+
+We have collected some frequently asked questions regarding the CPC. Should you encounter any confusions, please take a look below.
+Should your question not be answered in the FAQ, feel free to contact us via email.
+
+Tutorials
+
+Can I participate in the tutorial session only, but not in the main course?
+
+No, participating in the main course is a prerequisite for attending the tutorials.
+
+Can I book tutorials even if I am only participating remotely?
+
+Yes you can! Some tutorials will be offered in a hybrid/online format. Please check the tutorial description above.
+
+I don't have a Matlab license, can I still participate in the tutorials on Saturday?
+
+Yes, you can! We can provide a limited amount of Matlab licenses, so if you don't have one please reach out to us in advance.
+
+Some tutorials have two sessions. Do I have to participate in both?
+
+No, please do not sign up for the same tutorial twice! Some tutorials have both an AM and a PM session. These are the same, i.e. the tutorial is simply offered at two different times.
+
+Posters
+
+Do you provide a poster template?
+
+No we don't, you are free to use your own template, but please make sure that your poster is in A0 portrait format.
+
+Do I have to print my poster myself?
+
+Yes, please print your poster before the poster session! If you are in Zurich, here is one option to print your poster here .
+
+Talks
+
+Will the talks be recorded?
+
+Unfortunately not. We will not record the talks, but we plan to make the slides available after the course (according to the speakers preference).
+
+Can you upload the slides of the talks BEFORE the lecture so we can make notes?
+
+Unfortunately not. We always need a speaker's permission to share their slides and usually we don't know this until the end of the CPC.
+
+Is it possible to know in advance which lectures won't be put online and to which slides we won't have access?
+
+Whether or not we can upload the slides of a presentation depends on the speaker. For most talks, we don't know this information in advance.
+
+Is there a possibility to get a certificate of attendance for the course?
+
+Yes, you will get a certificate of attendance, stating whether you were online or on-site after the course.
+
+Tickets
+
+Do you provide any financial support for participants which cannot affort the CPC?
+
+We do know that the financial situation is very inhomogeneous amongst participants and the overall high costs in Switzerland are not necessarily a good thing in this regard. To meet our philosophy of being an open and accessible course we do offer financial support to participants from low-income countries . We base our decision for whom we can offer financial support on the current residency of the participant because this is an objective criteria ensuring fair and transparent guidelines and at the same time allowing us to make the most out of our limited financial budget. Furthermore, we moved to a hybrid format with considerably lower fees for online tickets.
+
+How does the registration process work? Do I need to apply with my CV?
+
+The CPC is an open and inclusive course for everyone interested in Computational Psychiatry. You do not need to apply with a CV. If you want to participate you can simply select one of the available tickets on Eventzilla and proceed with the checkout.
+
+UZH, ETH and EPFL students
+
+Do I get ECTS credits for the CPC?
+
+Yes, you can get 3 ECTS credits for the CPC. To get the credits, you have to attend the course and pass the exam at the end of the course.
+
+What can we expect from the exam?
+
+The exam will be an oral exam of about 30 min where you will be asked about the concepts and general understanding of the content of the CPC.
+
+I am not from ETH/UZH/EPFL. Can I still take the exam to get ECTS credits?
+
+Unfortunately not. The exam is only for ETH/UZH/EPFL students, all attendees with other affiliations cannot take the exam, but you will get a certificate of attendance.
+
+I am a EPFL student. What do I have to do to get access to the discount code and take the exam?
+
+EPFL students have to officially register at ETH Zurich as special students in order to get a discount code and take the exam. First, register as ETHZ special student. You can find all information on this website . Once you are registered, please send us a valid ETH enrollment certificate. We will then send you a special discound code per mail which you can enter during the checkout process.
+
+CPC Team
+
+Klaas Enno Stephan
+-->
+
+Alexandra Kalberer
+-->
+
+Florian Marian Schönleitner
+-->
+
+Réka Enz
+-->
+
+Heidi Brunner
+-->
+
+Helpers
+
+Samuel William Nehrer
+-->
+
+Dominik Firisz
+-->
+
+Christian Ohlendorf
+-->
+
+Contact: cpcourse@biomed.ee.ethz.ch
+
+© 2026 Translational Neuromodeling Unit, UZH & ETH Zurich
+
+---- links on the page ----
+(no text) -> https://ccs-lab.github.io/team/young-ahn/
+(no text) -> https://x.com/wooyoungahn
+(no text) -> https://www.tnu.ethz.ch/en/team/katja-brand
+(no text) -> https://orcid.org/0000-0003-3974-9396
+(no text) -> https://sng-newy.github.io//people.html
+(no text) -> https://www.tnu.ethz.ch/de/team/admin/heidi-brunner
+(no text) -> https://www.linkedin.com/in/r%C3%A9ka-enz-961a61199/
+(no text) -> https://www.linkedin.com/in/dominik-firisz-69a177339/
+(no text) -> https://www.charfraza.com/
+(no text) -> https://twitter.com/CFraza
+(no text) -> https://www.tnu.ethz.ch/en/team/herman-galioulline-1
+(no text) -> https://scholar.google.com/citations?user=2FBLmGEAAAAJ&hl=en
+(no text) -> https://www.linkedin.com/in/hermangal
+(no text) -> https://www.linkedin.com/in/marta-garrido-23b749288/
+(no text) -> https://x.com/MartaIGarrido
+(no text) -> https://www.linkedin.com/in/carter-goldman-740b02166/
+(no text) -> https://scholar.google.com/citations?user=QY19zoMAAAAJ&hl=en&oi=ao
+(no text) -> https://autismusperspektive.ch/
+(no text) -> https://www.tnu.ethz.ch/de/team/faculty-and-scientific-staff/heinzle
+(no text) -> https://www.tnu.ethz.ch/en/team/doctoral-students/alex-hess
+(no text) -> https://www.linkedin.com/in/alexander-hess-en-de/
+(no text) -> https://scholar.google.com/citations?user=zYgteeUAAAAJ&hl=de
+(no text) -> https://orcid.org/0000-0002-2991-7387
+(no text) -> https://x.com/alex_j_hess
+(no text) -> https://bsky.app/profile/alexjhess.bsky.social
+(no text) -> https://www.tnu.ethz.ch/de/team/alexandra-kalberer
+(no text) -> https://www.tnu.ethz.ch/en/team/imre-kertesz
+(no text) -> https://www.linkedin.com/in/imre-kertesz-21876818a/
+(no text) -> https://pure.au.dk/portal/en/persons/nicolas-marc-simon-legrand(fc00f1e1-1877-4f8f-9f24-08169f4acdc1).html
+(no text) -> https://predictiveclinicalneuroscience.com/
+(no text) -> https://scholar.google.com/citations?user=hOsZZeQAAAAJ&hl=en
+(no text) -> https://chrismathys.com/
+(no text) -> https://www.linkedin.com/in/samuel-william-nehrer-7777b9207/
+(no text) -> https://scholar.google.com/citations?user=x7jA16wAAAAJ&hl=en
+(no text) -> http://inespereira.me/
+(no text) -> https://www.linkedin.com/in/ines-borges-pereira/
+(no text) -> https://scholar.google.com/citations?user=rDUWp_wAAAAJ&hl=en
+(no text) -> https://orcid.org/0000-0002-0783-3342
+(no text) -> https://x.com/nespereira_
+(no text) -> https://fpetzschner.com/lab/
+(no text) -> https://twitter.com/rikepetzschner?lang=de
+(no text) -> https://scholar.google.com/citations?hl=en&user=lR1Rzy8AAAAJ&view_op=list_works&sortby=pubdate
+(no text) -> https://scholar.google.cz/citations?user=vX6ZDqAAAAAJ&hl=en
+(no text) -> https://www.linkedin.com/in/barbora-buckova/?locale=en_US
+(no text) -> https://orcid.org/0000-0001-5619-3946
+(no text) -> https://www.linkedin.com/in/barbora-buckova/
+(no text) -> https://lionel-rigoux.github.io/about/
+(no text) -> https://scholar.google.fr/citations?user=Ec8y4_MAAAAJ&hl=fr
+(no text) -> https://marionrouault.weebly.com/
+(no text) -> https://scholar.google.de/citations?user=8IKm5IYAAAAJ&hl=en
+(no text) -> https://www.linkedin.com/in/florian-sch%C3%B6nleitner-34201210a/
+(no text) -> https://www.researchgate.net/profile/Florian-Schoenleitner
+(no text) -> https://orcid.org/0000-0002-9458-1314
+(no text) -> https://scholar.google.com/citations?user=cdPpsbUAAAAJ&hl=de
+(no text) -> https://www.tnu.ethz.ch/de/team/faculty-and-scientific-staff/siemerkus
+(no text) -> https://www.laureateinstitute.org/ryan-smith.html
+(no text) -> https://www.tnu.ethz.ch/de/team/faculty-and-scientific-staff/stephan#c333
+(no text) -> https://www.au.dk/en/show/person/ptw@cas.au.dk
+(no text) -> https://twitter.com/PTWaade
+(no text) -> https://github.com/PTWaade
+(no text) -> https://pure.au.dk/portal/en/persons/ashley-tyrer(4a7370ca-950a-4085-b255-036fe8282744).html
+(no text) -> https://scholar.google.com/citations?user=by4f3u0AAAAJ&hl=de&oi=ao
+(no text) -> https://orcid.org/0000-0002-6411-8345
+(no text) -> https://www.psych.ox.ac.uk/team/lilian-weber
+(no text) -> https://orcid.org/0000-0001-9727-9623
+(no text) -> https://scholar.google.co.uk/citations?user=kQ6uH4UAAAAJ&hl=en
+(no text) -> https://shadlenlab.zi.columbia.edu/people/ariel-zylberberg
+(no text) -> https://scholar.google.com/citations?user=FpC3lhAAAAAJ&sortby=pubdate
+(no text) -> https://www.researchgate.net/profile/Roland_Von_Kaenel2
+Mastodon -> https://fediscience.org/@CompPsychiatry
+GitHub -> https://github.com/computational-psychiatry-course
+LinkedIn -> https://www.linkedin.com/company/translational-neuromodeling-unit
+Download Course Guide -> https://translationalneuromodeling.org/cpc/doc/CPC26_CourseGuide.pdf
+Translational Neuromodeling Unit (TNU) -> https://www.tnu.ethz.ch/
+low-income countries -> https://translationalneuromodeling.org/cpc/doc/Low_Income_Countries.pdf
+Code of Conduct -> https://translationalneuromodeling.org/cpc/doc/Code_of_Conduct.pdf
+introductory resources -> https://github.com/computational-psychiatry-course/precourse-preparation
+MATLAB -> https://ch.mathworks.com/products/matlab.html
+(no text) -> https://github.com/ilabcode/pyhgf
+(no text) -> https://github.com/spm/spm12
+(no text) -> https://github.com/CCS-Lab/hBayesDM/tree/master
+(no text) -> https://mbb-team.github.io/VBA-toolbox/
+(no text) -> https://github.com/predictive-clinical-neuroscience/PCNtoolkit-demo
+(no text) -> https://github.com/metacoglab/HMeta-d
+(no text) -> https://github.com/ComputationalPsychiatry/RegressionDynamicCausalModeling.jl
+(no text) -> https://neurominer-git.github.io/NeuroMiner_1.2/intro.html
+NeuroMiner -> https://github.com/neurominer-git/NeuroMiner_1.3
+(no text) -> https://discord.com/
+Terms & Conditions -> https://translationalneuromodeling.org/cpc/doc/Terms_and_Conditions.pdf
+here -> https://www.sautercopy.ch/
+all information on this website -> https://ethz.ch/en/studies/non-degree-courses/special-students/special-students-epf-lausanne.html
+© 2026 Translational Neuromodeling Unit, UZH & ETH Zurich -> https://www.tnu.ethz.ch/de/home

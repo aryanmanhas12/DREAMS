@@ -1,0 +1,258 @@
+url: https://camp.iiserpune.ac.in/
+final: https://camp.iiserpune.ac.in/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 4452
+
+-->
+
+CAMP
+
+Home
+Speakers
+Previous CAMP Schools
+FAQs
+Schedule
+Wiki
+Contact Us
+Menu
+
+Computational Approaches to Memory and Plasticity
+We invite Ph.D. students, master’s students, final-year undergraduates, and postdocs worldwide from all backgrounds to CAMP@Pune. At this intensive 15-day course, students will be trained in theoretical and computational modeling of memory and plasticity in the brain, spanning different scales of space, time, and complexity. This year’s flavor of CAMP will be "Building a memory". The course will include lectures, hands-on tutorials, and projects geared towards providing a thorough introduction to the exciting and interdisciplinary field of computational neuroscience. Accommodation and meals will be covered for the participants.
+List of Speakers Schedule
+
+An image from the Allen Mouse Brain Connectivity Atlas, a wiring diagram that traces a mesoscale “connectome,” a brain-wide map of the animal’s neural connections, illustrating short- and long-range connections across the entire mouse brain.
+Copyright © 2026 Allen Institute
+
+The method (smFISH) captures genes that are switched on in neurons and other cells in post-mortem brain tissue from patients with MS.
+Copyright © 2026 Allen Institute
+
+Transgenic mouse lines engineered at the Allen Institute allow researchers to see neurons in new ways. Here, excitatory neurons in the cortex are labeled in green and red.
+Copyright © 2026 Allen Institute
+
+Data visualization shows a 3D abstraction of single cells from the early development of the mouse central nervous system. These data are from a 2 million-cell experiment conducted at the Allen Discovery Center at UW Medicine tracing early mammalian growth at the single-cell level.
+Copyright © 2026 Allen Institute
+
+Mouse neurons by their shape and electrical activity into different morphological and electrophysiological types.
+Copyright © 2026 Allen Institute
+
+Workshop Dates:
+2nd July - 16th July
+2026
+
+Extended Application Deadline:
+7th May
+2026
+
+Location:
+IISER Pune
+India
+
+This year’s CAMP flavour
+Building a memory
+
+Download Poster
+
+From plasticity rules to network dynamics, this workshop focuses on computational frameworks that link molecular signaling to hippocampal function in episodic memory and spatial navigation.
+
+Poster design by Prof. Sudhakar Nadkarni
+
+Speakers
+
+Dr. Abhilasha Joshi
+
+NCBS, India
+
+Dr. Adrienne Fairhall
+
+University of Washington, USA
+
+Dr. Anant Jain
+
+TCG CREST, India
+
+Dr. Arvind Kumar
+
+KTH, Sweden
+
+Dr. Aurnab Ghose
+
+IISER Pune, India
+
+Dr. Balaji Jayaprakash
+
+IISc Bangalore, India
+
+Dr. Collins Assisi
+
+IISER Pune, India
+
+Dr. Giriraj Sahu
+
+IISc Bangalore, India
+
+Dr. Laxmi T. Rao
+
+NIMHANS, Bengaluru, India
+
+Dr. Marianne Fyhn
+
+University of Oslo, Norway
+
+Dr. Michael Hasselmo
+
+Boston University, USA
+
+Dr. Nishikant K. Subhedar
+
+IISER Pune, India
+
+Dr. Raghav Rajan
+
+IISER Pune, India
+
+Dr. Rishikesh Narayanan
+
+IISc Bangalore, India
+
+Dr. Sachin Deshmukh
+
+Shiv Nadar University, India
+
+Dr. Sanjay P. Sane
+
+NCBS, India
+
+Dr. Sarthak Chandra
+
+ICTS-TIFR, India
+
+Dr. Subhasis Ray
+
+TCG CREST, India
+
+Dr. Suhita Nadkarni
+
+IISER Pune, India
+
+Dr. Tomoki Fukai
+
+OIST, Japan
+
+Dr. Torkel Hafting
+
+University of Oslo, Norway
+
+Dr. Upinder Bhalla
+
+NCBS, India
+
+Dr. Vatsala Thirumalai
+
+NCBS, India
+
+Dr. Vidita Vaidya
+
+TIFR Mumbai, India
+
+Previous
+CAMP Schools
+Check out past CAMP workshops
+Previous slide Next slide
+
+2014
+
+2015
+
+2016
+
+2017
+
+2018
+
+2019
+
+2022
+
+2023
+
+2024
+
+2025
+
+Supported By:
+
+Visit Simons Foundation
+
+About IISER Pune
+The Indian Institute of Science Education and Research Pune is one of seven IISERs located across the country. These institutes incorporate cutting-edge research in science and humanities into their teaching programs. We are situated in the city of Pune, which is steeped in history and culture. The city has witnessed the rise and fall of dynasties, the birth of the feminist movement in India, and significant events in the Indian freedom movement. Every nook and cranny of the old city still bears memories of the heroes and villains of history. We are approximately an hour’s drive from the fabled Western Ghats, a biodiversity hotspot, and a UNESCO world heritage site. The ghats will be colored rain-drenched green in July, a perfect time to explore.
+
+Main Building
+Learn More
+
+Campus
+
+LHC
+
+Contact Us
+
+Location
+IISER Pune
+Dr. Homi Bhabha Road,
+Pashan, Pune,
+Maharashtra, India — 411008
+Inquiries
+Email
+For any queries regarding the workshop or registration, reach out to: camp@acads.iiserpune.ac.in
+
+CAMP
+
+© 2026 CAMP, IISER Pune
+
+---- links on the page ----
+CAMP -> https://camp.iiserpune.ac.in/#home
+Home -> https://camp.iiserpune.ac.in/
+Speakers -> https://camp.iiserpune.ac.in/#speakers
+Previous CAMP Schools -> https://camp.iiserpune.ac.in/#prevcamp
+FAQs -> https://camp.iiserpune.ac.in/faq
+Schedule -> https://camp.iiserpune.ac.in/schedule
+Wiki -> https://wiki.campiiser.com/
+Contact Us -> https://camp.iiserpune.ac.in/#contact-us
+Download Poster -> https://camp.iiserpune.ac.in/images/poster.pdf
+Dr. Abhilasha Joshi NCBS, India -> https://www.neuroact.in/
+Dr. Adrienne Fairhall University of Washington, USA -> https://fairhalllab.com/
+Dr. Anant Jain TCG CREST, India -> https://sites.google.com/view/jainplasticitylab/home
+Dr. Arvind Kumar KTH, Sweden -> https://arvkumar.github.io/
+Dr. Aurnab Ghose IISER Pune, India -> https://sites.iiserpune.ac.in/~aurnab/
+Dr. Balaji Jayaprakash IISc Bangalore, India -> https://cns.iisc.ac.in/people/balaji-jayaprakash/
+Dr. Collins Assisi IISER Pune, India -> https://assisilab.github.io/
+Dr. Giriraj Sahu IISc Bangalore, India -> https://sites.google.com/view/gsahulabiisc/
+Dr. Laxmi T. Rao NIMHANS, Bengaluru, India -> https://scholar.google.com/citations?user=kwXDskQAAAAJ&hl=en
+Dr. Marianne Fyhn University of Oslo, Norway -> https://www.mn.uio.no/ibv/english/people/aca/mariafy/index.html
+Dr. Michael Hasselmo Boston University, USA -> https://www.bu.edu/hasselmo/
+Dr. Nishikant K. Subhedar IISER Pune, India -> https://scholar.google.com/citations?user=Dxz7P40AAAAJ&hl=en
+Dr. Raghav Rajan IISER Pune, India -> https://raghavrajan.wixsite.com/rajanlab
+Dr. Rishikesh Narayanan IISc Bangalore, India -> http://mbu.iisc.ac.in/~rngrp/index.htm
+Dr. Sachin Deshmukh Shiv Nadar University, India -> https://snu.edu.in/faculty/sachin-deshmukh/
+Dr. Sanjay P. Sane NCBS, India -> https://www.ncbs.res.in/faculty/sane
+Dr. Sarthak Chandra ICTS-TIFR, India -> https://www.icts.res.in/people/sarthak-chandra
+Dr. Subhasis Ray TCG CREST, India -> https://rayslab.github.io/
+Dr. Suhita Nadkarni IISER Pune, India -> https://sites.google.com/view/computationalneurobiologylab/home
+Dr. Tomoki Fukai OIST, Japan -> https://www.oist.jp/research/research-units/ncbc/tomoki-fukai
+Dr. Torkel Hafting University of Oslo, Norway -> https://www.med.uio.no/imb/english/people/aca/torkelh/
+Dr. Upinder Bhalla NCBS, India -> https://www.ncbs.res.in/faculty/bhalla
+Dr. Vatsala Thirumalai NCBS, India -> https://www.ncbs.res.in/vtlab/home
+Dr. Vidita Vaidya TIFR Mumbai, India -> https://www.hutmentlab.com/
+(no text) -> https://camp.ncbs.res.in/camp2014
+(no text) -> https://camp.ncbs.res.in/camp2015
+(no text) -> https://camp.ncbs.res.in/camp2016
+(no text) -> https://camp.ncbs.res.in/camp2017
+(no text) -> https://camp.ncbs.res.in/camp2018
+(no text) -> https://camp.ncbs.res.in/camp2019
+(no text) -> https://camp.ncbs.res.in/
+(no text) -> https://campiiser.com/2023
+(no text) -> https://campiiser.com/2024
+(no text) -> https://campiiser.com/25
+Visit Simons Foundation -> https://www.simonsfoundation.org/
+Learn More -> https://www.iiserpune.ac.in/

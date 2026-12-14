@@ -1,0 +1,662 @@
+url: https://nie.icmr.org.in/pages/basic-course-in-biomedical-research
+final: https://nie.icmr.org.in/pages/basic-course-in-biomedical-research
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 14275
+
+Notification:
+
+Procurement of Toilet hat (Specimen Collection Pan) under Wastewater study
+
+Hiring of Venue (4 -star Hotel) scheduled from 18.01.2027 to 20.01.2027 in Trivandrum
+
+Procurement of Servers - 02 Nos
+
+ICMR NATIONAL INSTITUTE OF EPIDEMIOLOGY
+
+A-
+A
+A+
+
+menu
+
+Home
+
+About us
+
+keyboard_arrow_down
+
+Division
+
+keyboard_arrow_down
+
+Infectious Disease Epidemiology
+
+Computing and Information Science
+
+Laboratory Sciences
+
+Health Systems Research
+
+Noncommunicable Disease Epidemiology
+
+ICMR School of Public Health
+
+Administration
+
+Our team
+
+Collabration
+
+Former Directors
+
+Research
+
+keyboard_arrow_down
+
+Completed Projects
+
+Ongoing Projects
+
+Online Data Management
+
+keyboard_arrow_down
+
+Congenital Rubella Syndrome
+
+VRDLN
+
+Pneumonia and Meningitis study
+
+REDCap
+
+Research Publications
+
+Institutional Scientific Publication Policy
+
+Reports
+
+Academics
+
+keyboard_arrow_down
+
+Online course
+
+keyboard_arrow_down
+
+NIeCer 101: Health Research Fundamentals
+
+NIeCer 102: Ethics Review of Health Research
+
+NIeCer 103: Scientific Writing In Health Research
+
+NIeCer 104: Introduction To Systematic Reviews For Dental Health Professionals
+
+NIeCer 105: Basic Course in Vector-Borne Diseases for Health Professionals
+
+NIeCer 201: Causal Inference from Observational Studies [CAUSIT]
+
+Basic Course In Biomedical Research
+
+India FETP - MPH
+
+India EIS/NCD FETP
+
+MSc Biostatistics
+
+PhD Program
+
+keyboard_arrow_down
+
+ACSIR - Shortlisted candidates for the interview - Jan 2027 session
+
+University of Madras
+
+Short Term Programs
+
+Internship
+
+Operational Research Course
+
+keyboard_arrow_down
+
+Call for applications
+
+Resources
+
+keyboard_arrow_down
+
+Facilities
+
+keyboard_arrow_down
+
+Library
+
+Data Centre
+
+Auditorium
+
+Laboratories
+
+Canteen
+
+Gym
+
+Accommodation
+
+keyboard_arrow_down
+
+Guest House
+
+Hostel
+
+Notifications
+
+keyboard_arrow_down
+
+Careers
+
+Tenders
+
+Contact Us
+
+Book a Lab Visit
+-->
+
+Academics
+
+Online course
+
+Basic Course In Biomedical Research
+
+A-
+A
+A+
+
+BASIC COURSE IN BIOMEDICAL RESEARCH
+
+An Online Course for Medical Postgraduates and Teachers in Medical Institutions in India
+
+In order to improve the research skills of Indian medical postgraduates (PG) and teachers in medical institutions, the National Medical Commission (NMC, erstwhile Medical Council of India) has mandated a uniform research methodology course. This online course, “Basic Course in Biomedical Research”, will be offered by ICMR National Institute of Epidemiology, Chennai.
+The course will explain the fundamental concepts of research methodology in health. It will be delivered through video lectures and reading materials. Certification will be done based on lecture wise assignments and a final proctored exam.
+
+Enroll Now
+
+About the course
+
+For Whom?
+
+Course duration
+
+Learning mode
+
+Course certificate
+
+For Whom?
+
+1. Medical Postgraduates (MD, MS, MCH, DM) admitted from Academic Year 2019-2020 onwards. Teachers in medical institutions
+2. All DNB& DrNB trainees
+3. Postgraduate Dental Students and Faculty members from the Dental Colleges
+
+Course duration
+
+Self-Paced; enroll and complete the course at any time
+
+Learning mode
+
+Video lectures
+Presen​tation ​slides
+MCQs
+Additional resources
+
+Course certificate
+
+Participants who successfully secure a score of 50% or above in the final proctored exam will be awarded an e-verifiable course completion certificate.
+
+Certificates are available for examinations held from 2019 up to May 2026
+
+1. Archive Portal: https://archive.nptel.ac.in/noc/
+2. NPTEL Main Site: https://nptel.ac.in/
+
+Certificates are available for examinations held from May 2026
+
+3. Beta Portal: https://beta.nptel.ac.in
+
+National Medical Commission Notifications
+
+Clarification regarding eligibility of final year PG students without completing the 'Online course in research methods' for appearing in final medical PG exam 2023 (31 May 2023)
+
+Medical teachers (12 Feb 2020)
+
+Medical postgraduates (11 Dec 2019)
+
+Medical postgraduates (09 July 2019)
+
+NBEMS Notification
+
+National Dental Commission Notification
+
+Clarification regarding eligibility of final year PG students without completing the 'Online course in research methods' for appearing in final medical PG exam 2023 (31 May 2023)
+
+Medical teachers (12 Feb 2020)
+
+Medical postgraduates (11 Dec 2019)
+
+Medical postgraduates (09 July 2019)
+
+NBEMS Notification
+
+National Dental Commission Notification
+
+How to submit assignments in self-paced Basic Course in Biomedical Research online course?
+
+Assignment submission procedure
+
+How to submit assignments in self-paced Basic Course in Biomedical Research online course?
+Watch Now
+
+Course Faculty
+
+Dr Sanjay Mehendale
+
+MD, MPH, FAMS, FIMSA, FACE
+
+Dr Manoj Murhekar
+
+MD
+
+Dr R Ramakrishnan
+
+MSc, PhD, MAE
+
+Dr Prabhdeep Kaur
+
+DNB, MAE
+
+Dr Tarun Bhatnagar
+
+MD, PhD, PGDBE
+
+Dr P Manickam
+
+BSMS, MSc, PhD
+
+Dr P Ganeshkumar
+
+MD
+
+Dr Sirshendu Chaudhuri
+
+MD, DPH
+
+Dr Rizwan S.A
+
+MD
+
+Dr K Jeyashree
+
+MD
+
+Teaching Assistants
+
+Dr Sharan Murali
+
+Scientist - C
+
+Dr Navaneeth S Krishna
+
+Scientist - C
+
+Dr V Saravana Kumar
+
+Scientist - D
+
+Dr N Ramya
+
+Scientist - C
+
+Dr Joshua Chadwick
+
+Scientist - C
+
+Dr S Devika
+
+Scientist - D
+
+Course Process
+
+Enrollment will open throughout the year
+No deadline for enrolment into the course
+No deadline for submission of assignments
+Participants can learn on their own pace and schedule
+Once you secure the cut off scores in assignments (50% in every assignment for 23 lectures), candidates will become eligible for exam registration.
+Candidates can then register for the proctored exam for the next available date
+
+Course Syllabus
+
+Conceptualizing a research study
+
+Introduction to health research
+
+Formulating research question, hypothesis and objectives
+
+Literature review
+
+Learn More
+
+Epidemiological considerations in designing a research study
+
+Measures of disease frequency
+
+Descriptive study designs
+
+Analytical study designs
+
+Experimental study designs
+
+Validity of Epidemiological studies
+
+Qualitative research methods: An overview
+
+Learn More
+
+Biostatistical considerations in designing a research study
+
+Measures of study variable
+
+Sampling methods
+
+Calculating sample size and power
+
+Learn More
+
+Planning a research study
+
+Selection and study population
+
+Study plan and project management
+
+Designing data collection tools
+
+Principles of data collection tools
+
+Data management
+
+Overview of data analysis
+
+Learn More
+
+Ethical issues in a research study
+
+Ethical framework for health research
+
+Conducting clinical trials
+
+Learn More
+
+Writing a research protocol
+
+Preparing a concept paper for research projects
+
+Elements of a protocol for research studies
+
+Publication ethics
+
+Manuscript writing
+
+Grant proposal writing
+
+Learn More
+
+Frequently Asked Questions
+
+Can I enrol for the online course “Basic Course in Biomedical Research (BCBR)”?
+
+You can enrol for the course if you are an medical postgraduate or a teacher in a medical institution, recognized by the National Medical Commission (NMC).
+
+You can enroll for the course if you are a dental postgraduate or a teacher in a dental college, recognized by the Dental Council of India.
+
+Medical Postgraduates
+
+As per the MCI notice dated 9 July 2019, BCBR is mandatory for Medical Postgraduates admitted from July 2019 onwards. Medical Postgraduates include those pursuing MD/MS in a medical college approved by the National Medical Commission (NMC).
+
+Medical Teachers
+
+As per the Gazette of India notification dated 12 February 2020 for ‘Minimum Qualifications for Teachers In Medical Institutions’ approved by the National Medical Commission (NMC), BCBR is mandatory for medical teachers for their promotion.
+
+I’m neither a medical post graduate nor a teacher from a medical college. Can I enroll for BCBR?
+
+No. All other interested candidates including medical undergraduate students, clinical/public health/ laboratory researchers, physicians, research associates, allied health professionals, scientists, statisticians, ethics committee members, project managers and those interested in health research can enroll for the ‘Health Research Fundamentals’ (Please follow ICMR-NIE website for the same - https://nie.gov.in/pages/basic-course-in-biomedical-research This course is also run by the ICMR National Institute of Epidemiology.
+
+Please tell me about the enrolment process
+
+Step 1 – Go to https://onlinecourses.nptel.ac.in/noc22_md01/preview
+
+Step 2 – Click on the tab "JOIN" seen on the right-hand corner
+
+Step 3 – Use your pre-existing Google or Microsoft account to login. (Please use the same email ID till the end of the course. Do not create a new account if you forget the password.)
+Step 4 – Fill “My Profile” and click SAVE.
+
+For further details watch tutorial on “how to enrol” https://www.youtube.com/watch?v=e_jaFbQT2xU
+
+Can I change my profile after the enrolment is over?
+
+Yes. After you sign in, you can click on ‘My Profile’ under which there is an option called ‘EDIT PROFILE’. You may click on it to edit the relevant details. However, you cannot change your email ID.
+
+For further details watch tutorial on “how to sign in, course tour and edit profile” https://www.youtube.com/watch?v=wFcTtwK39DY
+
+How can I retrieve my forgotten login ID and password after enrollment?
+
+Please use your regular Email as login ID. It is always advisable to remember your password. If you forget your password, you can retrieve your login credentials by using "Forgot your password?". However, if you forget the login ID, kindly send us an email or call our office to retrieve your login email ID.
+
+For further details watch tutorial on “how to handle issues on forgot email id and password” https://www.youtube.com/watch?v=sTG1SlAAsHw
+
+How can I access the course and submit the assignments?
+
+Step 1: Sign in to the course page https://onlinecourses.nptel.ac.in/noc22_md01/preview
+
+Step 2: After signing in using your login ID and password, click “Basic course in Biomedical Research” under Course outline in the top left of the course page.
+
+Step 3: In the left panel, all the 25 lectures will be available. Click to open the intended lecture.
+
+Step 4: Below each lecture, find “Quiz: Assignment” for that lecture.
+
+Step 5: Click on the “Quiz: Assignment” which you would like to take. The assignment page will open.
+
+Step 6: Complete the assignment by choosing the appropriate answer.
+
+Step 7: Verify your answers before submitting and click “Submit Answers”.
+
+Step 8: Immediately after submission, you will get the scores.
+
+If you have scored the minimum eligibility of 50%, you can move to the next assignment.
+
+If you have not scored the minimum eligibility of 50%, you can click on the ' Retake Test ' at your convenience. During the retest you will get a new set of 10 MCQs.
+
+You may submit the assignments any number of times until you get the minimum eligibility score of 50%. No restriction to take the retest.
+
+You will not be allowed to resubmit the assignment once the minimum eligibility is met.
+
+There is no negative marking.
+
+For further details watch tutorial on “How to access course materials” https://www.youtube.com/watch?v=GHcy660N-oM and and “how to submit assignments” https://www.youtube.com/watch?v=QNy8pfDyeNs
+
+How will I know my assignment score?
+
+In two ways you can check the assignment scores.
+
+Once you submit the assignment you will get the score for the assignment submitted.
+
+Click on the ‘Progress’ button on your course page, the lecture-wise assignment score will be visible to you.
+
+How can I download the course material?
+
+Please follow the steps to access the course material.
+
+Access course home page from the link: https://onlinecourses.nptel.ac.in/noc21_md05/preview
+
+Login using the e-mail ID that was used to enrol for the course
+
+Click on your user ID on the right side of login page then click on "MY COURSES" tab
+
+Your course page will open, click on "Go to course" tab
+
+On the left panel, click on “Basic Course in Biomedical Research” tab
+
+Click the download link at the bottom of the page. This will take you to a new page where all the course materials including lectures, transcripts, and assignments are available for downloading.
+
+How to ask queries on lectures?
+
+You may follow the steps below for posting queries on “Basic Course in Biomedical Research”
+
+After accessing the course materials
+
+If you have any queries/comments to be addressed after accessing the course material you can post them in the discussion forum.
+
+The discussion forum can be accessed by clicking on “Ask a Question” tab in the menu bar of the “Basic Course in Biomedical Research” home page, followed by selecting the appropriate lecture from the pre-existing discussion threads.
+
+You can then type your query/comment in “click here to reply”. Once you have finished typing, click on “post” to get a response from Faculty/Teaching assistants.
+
+Please post any queries that you have only in the discussion threads assigned for that particular lecture [for e.g., if you have a query related to lecture 22; you need to find a thread named: “Queries/comments for lecture 22. Elements of a protocol for research studies” and post your queries therein. This will help our Faculty/Teaching assistants in noticing immediately and addressing the queries expeditiously]
+
+Once you post a query, our Teaching Assistants will respond to you.
+
+Please confine your questions to the lectures. It is beyond our scope to respond to any other queries.
+For further details watch tutorial on “how to ask queries on lecture” https://youtu.be/RB8n-Xhzo0c
+
+How to contact the BCBR team for non-academic queries?
+
+Email ID: noc22-md01@nptel.iitm.ac.in (All technical queries)
+
+Please tell me about the exam registration process
+
+The registration for the certification exam will be open only to those learners who enrol for the course and secure more than or equal to 50% in every assignment for 23 lectures. A registration fee of 1000 INR should be paid to appear for the proctored exam. However, 50% of this fee will be waived for candidates belong to the SC/ST category, and persons with more than 40% disability. All exam related information will be posted in the announcements section of the course page.
+
+-->
+
+E-Office
+
+E-Mail
+
+SFACTS
+
+Queries
+
+Queries related to NIE Administration :
+
+044-26136257
+
+Queries on Academic/Training activities :
+
+044-26136420
+
+FAX :
+
+26820464 / 26820355
+
+Quick Contacts
+
+ICMR - National Institute of Epidemiology,
+
+R-127, Second Main Road,
+
+Tamil Nadu Housing Board,,
+
+Ayapakkam, Chennai 600 077.
+
+Send Us Email:
+
+director.nie@icmr.gov.in
+
+© 2025 ICMR, All Rights Reserved. Designed by
+Amrithaa.com
+
+Back To Top
+
+-->
+
+---- links on the page ----
+Procurement of Toilet hat (Specimen Collection Pan) under Wastewater study -> https://nie.icmr.org.in/storage/app/public/2577/GeM-Bidding-Published-document.pdf
+Hiring of Venue (4 -star Hotel) scheduled from 18.01.2027 to 20.01.2027 in Trivandrum -> https://nie.icmr.org.in/storage/app/public/2580/Hotel-Hiring.pdf
+Procurement of Servers - 02 Nos -> https://nie.icmr.org.in/storage/app/public/2581/Server.pdf
+(no text) -> https://nie.icmr.org.in/
+About us -> https://nie.icmr.org.in/pages/about-us
+Division -> https://nie.icmr.org.in/pages/division
+Infectious Disease Epidemiology -> https://nie.icmr.org.in/pages/infectious-disease-epidemiology
+Computing and Information Science -> https://nie.icmr.org.in/pages/computing-and-information-science
+Laboratory Sciences -> https://nie.icmr.org.in/pages/laboratory-sciences
+Health Systems Research -> https://nie.icmr.org.in/pages/health-systems-research
+Noncommunicable Disease Epidemiology -> https://nie.icmr.org.in/pages/noncommunicable-disease-epidemiology
+ICMR School of Public Health -> https://nie.icmr.org.in/pages/icmr-school-of-public-health
+Administration -> https://nie.icmr.org.in/pages/administration
+Our team -> https://nie.icmr.org.in/pages/our-team
+Collabration -> https://nie.icmr.org.in/pages/collabration
+Former Directors -> https://nie.icmr.org.in/pages/former-directors
+Research -> https://nie.icmr.org.in/pages/research
+Completed Projects -> https://nie.icmr.org.in/pages/completed-projects
+Ongoing Projects -> https://nie.icmr.org.in/pages/ongoing-projects
+Online Data Management -> https://nie.icmr.org.in/pages/online-data-management
+Congenital Rubella Syndrome -> http://112.133.207.124:82/rubella/
+VRDLN -> https://vrdln.in/
+Pneumonia and Meningitis study -> https://iese.in/redcap/
+REDCap -> https://icmrnie.in/Redcap/
+Research Publications -> https://nie.icmr.org.in/pages/research-publications
+Institutional Scientific Publication Policy -> https://nie.icmr.org.in/pages/institutional-scientific-publication-policy
+Reports -> https://nie.icmr.org.in/pages/reports
+Academics -> https://nie.icmr.org.in/pages/academics
+Online course -> https://nie.icmr.org.in/pages/online-course
+NIeCer 101: Health Research Fundamentals -> https://nie.icmr.org.in/pages/niecer-101-health-research-fundamentals
+NIeCer 102: Ethics Review of Health Research -> https://onlinecourses.swayam2.ac.in/e-learning/preview/aic22_ge22
+NIeCer 103: Scientific Writing In Health Research -> https://onlinecourses.swayam2.ac.in/aic22_ge21/preview
+NIeCer 104: Introduction To Systematic Reviews For Dental Health Professionals -> https://onlinecourses.swayam2.ac.in/aic22_ge25/preview
+NIeCer 105: Basic Course in Vector-Borne Diseases for Health Professionals -> https://onlinecourses.swayam2.ac.in/aic24_ge39/preview
+NIeCer 201: Causal Inference from Observational Studies [CAUSIT] -> https://onlinecourses.swayam2.ac.in/aic25_ge13/preview
+Basic Course In Biomedical Research -> https://nie.icmr.org.in/pages/basic-course-in-biomedical-research
+India FETP - MPH -> https://nie.icmr.org.in/pages/india-fetp-mph
+India EIS/NCD FETP -> https://nie.icmr.org.in/pages/india-eisncd-fetp
+MSc Biostatistics -> https://nie.icmr.org.in/pages/msc-biostatistics
+PhD Program -> https://nie.icmr.org.in/pages/phd-program
+ACSIR - Shortlisted candidates for the interview - Jan 2027 session -> https://acsir.emli.in/ACSIRAdmissionPortal/online-admission/administrator/online-admission/upload_file/Shortlisting%20Template%20(Jan%20-2027%20Session)-updated-2_2026-12-11%2015:53:16.pdf
+University of Madras -> https://nie.icmr.org.in/pages/university-of-madras
+Short Term Programs -> https://nie.icmr.org.in/pages/short-term-programs
+Internship -> https://nie.icmr.org.in/pages/internship
+Operational Research Course -> https://nie.icmr.org.in/pages/operational-research-course
+Call for applications -> https://nie.gov.in/storage/app/public/2461/Call-for-applications_TN-State-OR-course-2026-27.pdf
+Resources -> https://nie.icmr.org.in/pages/resources
+Facilities -> https://nie.icmr.org.in/pages/facilities
+Library -> https://nie.icmr.org.in/pages/library
+Data Centre -> https://nie.icmr.org.in/pages/data-centre
+Auditorium -> https://nie.icmr.org.in/pages/auditorium
+Laboratories -> https://nie.icmr.org.in/pages/laboratories
+Canteen -> https://nie.icmr.org.in/pages/canteen
+Gym -> https://nie.icmr.org.in/pages/gym
+Accommodation -> https://nie.icmr.org.in/pages/accommodation
+Guest House -> https://nie.icmr.org.in/pages/guest-house
+Hostel -> https://nie.icmr.org.in/pages/hostel
+Notifications -> https://nie.icmr.org.in/pages/notifications
+Careers -> https://nie.icmr.org.in/pages/careers
+Tenders -> https://nie.icmr.org.in/pages/tenders
+Contact Us -> https://nie.icmr.org.in/contact-us
+Book a Lab Visit -> https://nie.icmr.org.in/pages/tests-book-visit.html
+Enroll Now -> https://onlinecourses.nptel.ac.in/noc22_md01/preview
+https://archive.nptel.ac.in/noc/ -> https://archive.nptel.ac.in/noc/
+https://nptel.ac.in/ -> https://nptel.ac.in/
+https://beta.nptel.ac.in -> https://beta.nptel.ac.in/
+(no text) -> https://www.youtube.com/watch?v=QNy8pfDyeNs
+https://nie.gov.in/pages/basic-course-in-biomedical-research -> https://nie.gov.in/pages/basic-course-in-biomedical-research
+https://www.youtube.com/watch?v=e_jaFbQT2xU -> https://www.youtube.com/watch?v=e_jaFbQT2xU
+https://www.youtube.com/watch?v=wFcTtwK39DY -> https://www.youtube.com/watch?v=wFcTtwK39DY
+https://www.youtube.com/watch?v=sTG1SlAAsHw -> https://www.youtube.com/watch?v=sTG1SlAAsHw
+https://www.youtube.com/watch?v=GHcy660N-oM -> https://www.youtube.com/watch?v=GHcy660N-oM
+https://onlinecourses.nptel.ac.in/noc21_md05/preview -> https://onlinecourses.nptel.ac.in/noc21_md05/preview
+https://youtu.be/RB8n-Xhzo0c -> https://youtu.be/RB8n-Xhzo0c
+(no text) -> https://www.facebook.com/ICMROrganisation
+(no text) -> https://x.com/icmr_nie
+(no text) -> https://youtube.com/@icmr_nie
+(no text) -> https://www.instagram.com/icmr_nie
+(no text) -> https://www.linkedin.com/school/3945668
+E-Office -> https://parichay.nic.in/pnv1/assets/login?sid=eOfficeICMR
+E-Mail -> https://accounts.mgovcloud.in/signin?servicename=VirtualOffice&serviceurl=https%3A%2F%2Fmail.mgovcloud.in%2F
+SFACTS -> http://192.168.10.30/SFACTS
+Amrithaa.com -> http://amrithaa.com/

@@ -1,0 +1,262 @@
+url: https://www.neuroscience.uzh.ch/en.html
+final: https://www.neuroscience.uzh.ch/en.html
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 2939
+
+Skip navigation
+
+Header
+
+Search
+
+Open/Close Navigation
+
+Neuroscience Center Zurich
+
+Quicklinks
+
+Home
+
+Contact
+
+Search
+
+Main navigation
+
+About us
+
+Zurück
+
+About us
+About us
+
+Menü schliessen
+
+Research Groups
+
+Zurück
+
+Research Groups
+Research Groups
+
+Menü schliessen
+
+Master Studies
+
+Zurück
+
+Master Studies
+Master Studies
+
+Menü schliessen
+
+PhD Program
+
+Zurück
+
+PhD Program
+PhD Program
+
+Menü schliessen
+
+News and Events
+
+Zurück
+
+News and Events
+News and Events
+
+Menü schliessen
+
+ZNZ Annual Symposium
+
+Zurück
+
+ZNZ Annual Symposium
+ZNZ Annual Symposium
+
+Menü schliessen
+
+Careers
+
+Zurück
+
+Careers
+Careers
+
+Menü schliessen
+
+BrainFair
+
+Zurück
+
+BrainFair
+BrainFair
+
+Menü schliessen
+
+Links
+
+Zurück
+
+Links
+Links
+
+Menü schliessen
+
+More
+
+Menü schliessen
+
+Show previous Image
+
+Show next image
+
+More
+
+Grid containing content elements
+
+A Network of Competence
+
+More about A Network of Competence
+
+The ZNZ is a joint competence center of ETH Zurich and the University of Zurich creating synergies between neuroscientists in research and education. Our network includes research groups from the UZH, ETH and the University Hospitals in Zurich. More...
+
+Research Groups
+
+More about Research Groups
+
+Our 150 basic, clinical and applied research groups cover the entire spectrum of neuroscience from molecular and cellular processes, over physiology and diseases of the nervous system, to computational modeling, medical technology and psychology. More...
+
+Announcements
+
+Nature Methods paper from the Razansky group
+
+11 December 2026
+
+Two ERC consolidator grants for ZNZ members
+
+11 December 2026
+
+New ZNZ Leadership
+
+27 November 2026
+
+Conversation on Brain Research
+
+3 November 2026
+
+News Archive
+
+ZNZ Newsletter - November 2026
+
+Annual Symposium
+
+More about Annual Symposium
+
+The Symposium 2027 will take place on Thursday, 16 September. It highlights the broad spectrum of neuroscience in Zurich. The entire ZNZ community and any other interested researchers are welcome. More...
+
+Doctoral Training
+
+More about Doctoral Training
+
+The ZNZ International PhD Program in Neuroscience provides training in modern neuroscience. The interdisciplinary program is designed for students with different backgrounds interested in pursuing a professional career in neuroscience. More...
+
+Selected Publications
+
+Wollscheid : Steiner et al. J. Am. Chem. Soc. 2026 Dec 9
+
+Galovic : Ferreira-Atuesta et al. Sci. Transl. Med. 2026 Dec 2
+
+Sommer : Micheli et al. Nat Commun. 2026 Oct 20
+
+Wegener : Hänsel et al. J Neurol. 2026 Oct 15
+
+Freund : Zipser et al. Lancet Neurol. 2026 Oct 13
+
+Grimm : Wögenstein et al. Sci Adv. 2026 Oct 9
+
+De tailed list of publications on www.znznews.ch
+
+About us
+
+Research Groups
+
+Master Studies
+
+PhD Program
+
+News and Events
+
+ZNZ Annual Symposium
+
+Careers
+
+BrainFair
+
+Links
+
+Footer
+
+Contact
+
+Zentrum für Neurowissenschaften (ZNZ)
+
+Neuroscience Center Zurich
+
+Y55 J04/J06
+
+Winterthurerstrasse 190
+
+8057 Zürich
+
+Switzerland
+
+info@neuroscience.uzh.ch
+
+Follow us
+
+Instagram
+
+Additional links
+
+© 2023 Universität Zürich
+
+Contact
+
+Data Protection Statement
+
+---- links on the page ----
+Logo of the University of Zurich, to homepage -> https://www.uzh.ch/en
+(no text) -> https://ethz.ch/en.html
+Search -> https://www.neuroscience.uzh.ch/en/search.html
+Neuroscience Center Zurich -> https://www.neuroscience.uzh.ch/en.html
+Contact -> https://www.neuroscience.uzh.ch/en/contact.html
+About us About us -> https://www.neuroscience.uzh.ch/en/about.html
+Research Groups Research Groups -> https://www.neuroscience.uzh.ch/en/research.html
+Master Studies Master Studies -> https://www.neuroscience.uzh.ch/en/Master-Studies.html
+PhD Program PhD Program -> https://www.neuroscience.uzh.ch/en/education.html
+News and Events News and Events -> https://www.neuroscience.uzh.ch/en/news.html
+ZNZ Annual Symposium ZNZ Annual Symposium -> https://www.neuroscience.uzh.ch/en/symposium.html
+Careers Careers -> https://www.neuroscience.uzh.ch/en/job_market.html
+BrainFair -> https://www.neuroscience.uzh.ch/en/brainfair.html
+Links Links -> https://www.neuroscience.uzh.ch/en/links.html
+Nature Methods paper from the Razansky group -> https://www.news.uzh.ch/de/articles/news/2026/blutfluss-eventkameras.html
+Two ERC consolidator grants for ZNZ members -> https://www.news.uzh.ch/en/articles/news/2026/erc-consolidator-grants.html
+New ZNZ Leadership -> https://www.neuroscience.uzh.ch/dam/jcr:2f1f0d91-6817-4a4a-8439-7812e9b9b7a8/ZNZ_Leadership_Announcement_Nov26.pdf
+Conversation on Brain Research -> https://www.news.uzh.ch/en/articles/news/2026/brain-basic-research.html
+News Archive -> https://www.neuroscience.uzh.ch/en/newsarchive.html
+ZNZ Newsletter - November 2026 -> https://znznews.ch/
+Steiner et al. J. Am. Chem. Soc. 2026 Dec 9 -> https://pubs.acs.org/jacsat/article/148/48/52032/5477647/Antibody-Guided-Photocatalytic-Cross-Linking
+Ferreira-Atuesta et al. Sci. Transl. Med. 2026 Dec 2 -> https://www.science.org/doi/10.1126/scitranslmed.aeh1371?referrer=https%3A%2F%2Fwww.google.com%2F
+Micheli et al. Nat Commun. 2026 Oct 20 -> https://www.nature.com/articles/s41467-026-78778-1
+Hänsel et al. J Neurol. 2026 Oct 15 -> https://pubmed.ncbi.nlm.nih.gov/42878871/
+Zipser et al. Lancet Neurol. 2026 Oct 13 -> https://pubmed.ncbi.nlm.nih.gov/42869062/
+Wögenstein et al. Sci Adv. 2026 Oct 9 -> https://pubmed.ncbi.nlm.nih.gov/42842674/
+www.znznews.ch -> https://znznews.ch/category/publications/
+Instagram -> https://www.instagram.com/neurosciencecenterzurich
+Logo of the University of Zurich, to homepage -> https://www.uzh.ch/en.html
+Data Protection Statement -> https://www.uzh.ch/en/privacy.html
+[%=content%] -> https://www.neuroscience.uzh.ch/[%=href%]

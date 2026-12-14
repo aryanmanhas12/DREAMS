@@ -1,0 +1,124 @@
+url: https://www.ebi.ac.uk/training/
+final: https://www.ebi.ac.uk/training/
+status: 200
+source: reader
+read: 2026-12-14T15:00:11.519Z
+chars: 3162
+
+EMBL-EBI
+About us
+Training
+Research
+Services
+EMBL-EBI home
+LoginRegister
+EMBL-EBI Training
+Delivering world-class training in data-driven life sciences.
+Search our courses, webinars and online tutorials
+Featured courses
+LIVE WEBINAR
+Who’s there? Reading microbial communities through DNA barcodes with MGnify
+
+Open | 16 December 2026 | Online
+VIRTUAL COURSE
+Single-cell RNA-seq analysis with Python
+
+Applications close: 10 January 2027 | 12 – 16 April 2027 | Online
+COURSE AT EMBL-EBI
+Introduction to metabolomics analysis
+
+Applications close: 31 January 2027 | 17 – 21 May 2027 | European Bioinformatics Institute, United Kingdom
+Live training
+
+View opportunities to join us, either virtually or in person, to learn with other scientists from around the world.
+
+On-demand training
+
+Dive straight into learning through our online tutorials and library of recorded webinars anytime, anywhere.
+
+Support for trainers
+
+Looking for bioinformatics training inspiration? Find out how we support trainers and educators in bioinformatics.
+
+Competency Hub
+
+Visit the Competency Hub to browse competencies, career profiles and training resources to advance your career. Find professional standards in nine areas of computational biology and life sciences.
+
+Meet our trainers
+
+Get to know the trainers behind EMBL-EBI training.
+
+Our partnerships
+
+We work with others around the world to build competence and capacity in the data-driven life sciences.
+
+The Training team
+
+Learn more about the people coordinating EMBL-EBI’s external training activities.
+
+Bring the training to you
+
+Find out how we can work with you to deliver a course tailored to the needs of your institute.
+
+About our training
+
+Discover more about our approach to developing, delivering, and supporting bioinformatics training.
+
+EMBL-EBI services training
+
+Browse live and on-demand training content from our extensive catalogue focussing on different EMBL-EBI services.
+
+News from across EMBL
+Explore EMBL’s events programme
+Sign up for EMBL topic newsletters
+Read the EMBL-EBI training blog
+Need help?
+Help and support
+Terms and conditions
+Follow us
+
+EMBL-EBI Training is part of the ELIXIR infrastructure
+
+The EMBL-EBI Training Programme contributes to the ELIXIR Training Platform
+
+EMBL-EBI is the home for big data in biology.
+
+We help scientists exploit complex information to make discoveries that benefit humankind.
+
+SERVICES
+Data resources and tools
+Data submission
+Support and feedback
+Licensing
+Long-term data preservation
+RESEARCH
+Publications
+Research groups
+Postdocs and PhDs
+TRAINING
+Live training
+On-demand training
+Support for trainers
+Contact organisers
+INDUSTRY
+Members Area
+Contact Industry team
+ABOUT
+FAQ
+Contact us
+Events
+Jobs
+News
+People and groups
+Intranet for staff
+
+EMBL-EBI, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, UK.
+Tel: +44 (0)1223 49 44 44
+Full contact details
+
+Copyright © EMBL 2026
+EMBL-EBI is part of the European Molecular Biology Laboratory
+Terms of use
+
+This website requires cookies, and the limited processing of your personal data in order to function. By using the site you are agreeing to this as outlined in our Privacy Notice and Terms of Use.
+I agree, dismiss this banner

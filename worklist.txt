@@ -1,0 +1,528 @@
+Dreams Counsellor recheck for 2026-12   (191 programmes; data-meta says last reviewed 2026-11)
+Sweep of 2026-12-14: 174 pages read · 46 unchanged since verified, nothing to do · 12 changed · 0 dead · 17 unreadable · 4 not yet baselined · 50 with nothing to track (--all lists them)
+
+LINKS — 0
+  The official URL answers 404 or 410. Find the programme's new page and set url= with tools/set.js.
+  nothing here
+
+CHANGED — 12
+  The page's dates, money or eligibility lines moved since the entry was verified. Read the diff; fix the entry if it matters, then stamp it (or stamp --accept if the change is irrelevant).
+  T1 champalimaud-indp            International Neuroscience Doctoral Programme  open now   never checked  · PAGE CHANGED
+       One call a year. The call for 2027 entry opened on 16 November and closes on 30 December 2026
+         + The application period for the 2027 Neuroscience PhD Programme (INDP) will open on 16 November and close on 30 December 2026 . To know more about the…
+         + The applications for the 2027Cancer PhD Programme (ICDP) will open in January 2027 . To know more about the ICDP, please follow this link .
+       https://fchampalimaud.org/champalimaud-research/education   assets/data-world.js:460
+  T1 gks-korea                    Global Korea Scholarship                       opens soon never checked  · PAGE CHANGED
+       Embassy track applications open ~February; university track ~March
+         + PIKO and Hanpass Open the Office Doors at K-Career Connect 2026
+       https://www.studyinkorea.go.kr/   assets/data-world.js:628
+  T1 epfl-summer                  Summer Research Program, School of Life Scien… next cycle checked 2026-10  · PAGE CHANGED
+       The call for summer 2027 closed on 15 November 2026, and results reach applicants by the second week of December. The programme runs from 5 July to 2…
+         - 2027 applications are open
+         - 2027 application deadline: November 15, 2026
+         - Apply here by November 15, 2026
+         + The SRP application portal for summer 2027 is closed!
+         + The application for the 2027 SRP is closed.
+       https://www.epfl.ch/schools/sv/education/summer-research-program/   assets/data-abroad.js:58
+  T1 gates-cambridge              Gates Cambridge Scholarship                    open now   checked 2026-11  · PAGE CHANGED
+       Entry 2027/28. The funding deadline is your course's, so check the course directory: the 8 December 2026 deadline has passed, and courses with the We…
+         + Please try to apply at least few days in advance of the deadline if you can. Applications submitted very close to the deadline are more likely to exp…
+       https://www.gatescambridge.org/apply/how-to-apply/   assets/data-funding.js:154
+  T1 harvard-mph45                MPH-45 (one-year MPH): Global Health, Health … next cycle checked 2026-11  · PAGE CHANGED
+       Apply through SOPHAS. The one deadline for 2027 entry, 1 December 2026, has passed; decisions come in late February or early March, and the next cycl…
+         + Applications are open for our exceptional DrPH and master’s programs—in person, online, and hybrid.
+       https://hsph.harvard.edu/admissions/applying-to-a-degree-program/program-eligibility-requirements/   assets/data-study.js:208
+  T2 kcl-ioppn                    MSc Mental Health Studies / Neuroscience / Ps… open now   never checked  · PAGE CHANGED
+       Opens Oct · rolling admissions, apply by Mar
+         + The programme will continue until 2031, with PhD students set to benefit from the collaboration…
+       https://www.kcl.ac.uk/ioppn   assets/data-study.js:100
+  T2 lshtm-gmh                    MSc Global Mental Health                       open now   never checked  · PAGE CHANGED
+       Rolling until the course fills. LSHTM's last date for 2027/28 is 25 July 2027 for anyone needing a Student visa; apply by January to line up with sch…
+         - At LSHTM, we bring together students passionate about global health. Join us at our in-person open evening on 18 November to explore our courses and …
+         + At LSHTM, we bring together students passionate about global health. Join us online for our Virtual Open Days on 22- 26 February 2027 to explore our …
+         + 2027-28 LSHTM Next Generation Scholars (closes 2 March 2027)
+         + Commonwealth Scholarship Commission (CSC). The application deadline is 16:00 (GMT) on 8 December 2026, then an application to Kings for the programme…
+         + Applications are now open and should be made through the King's College London online application system.
+       https://www.lshtm.ac.uk/study/courses/masters-degrees/global-mental-health   assets/data-study.js:33
+  T2 usmle                        USMLE → US Residency (Match)                   open now   never checked  · PAGE CHANGED
+       For the 2027 Match: ERAS applications go to programmes from 2 September 2026 and are reviewed from 23 September; interviews run October to January; r…
+         + Holiday Closing Notice: In observance of the holiday season in the United States, our office will be closed Thursday, December 24 through Friday, Jan…
+       https://www.ecfmg.org/   assets/data-frontiers.js:205
+  T2 health-data-science          MSc Health Data Science / Biostatistics        open now   checked 2026-10  · PAGE CHANGED
+       US programmes mostly close in December. LSHTM's MSc opens for 2027/28 in early November and takes applications until 25 July 2027 from anyone needing…
+         - At LSHTM, we bring together students passionate about global health. Join us at our in-person open evening on 18 November to explore our courses and …
+         - Applications for this programme are currently closed. Register your interest to be notified when applications open for 2026/27 (early November).
+         - A standard non-refundable application fee of £50 applies to all Master’s degree programmes and is payable upon application submission. The applicatio…
+         + At LSHTM, we bring together students passionate about global health. Join us online for our Virtual Open Days on 22- 26 February 2027 to explore our …
+         + 2027-28 NIHR Predoctoral Award (closes 19 January 2027)
+         + 2027-28 LSHTM Next Generation Scholars (closes 2 March 2027)
+         + Applications for this programme are now open for 2027/28 entry.
+         + A standard non-refundable application fee of £75 applies to all master’s, postgraduate diploma and postgraduate certificate programmes and is payable…
+       https://www.lshtm.ac.uk/study/courses/masters-degrees/health-data-science   assets/data-expansion.js:134
+  T3 nus-sph                      MPH / MSc — Saw Swee Hock School of Public He… open now   never checked  · PAGE CHANGED
+       For August 2027 entry the school takes applications from 1 August to 15 December 2026. Some programmes close sooner (12 and 15 November 2026 both app…
+         - Applications are open from 1 Aug to 15 Nov 2026
+         - NNS 2025 Survey Results: Ways to reduce our sodium intake
+         + Application Deadline: 18 February 2027
+         + Applications are now closed! Thank you so much for your interest
+       https://sph.nus.edu.sg/   assets/data-study.js:708
+  T3 toronto-mph                  MPH / MSc — Dalla Lana School of Public Health open now   never checked  · PAGE CHANGED
+       Opens Sept · deadline Dec–Jan
+         - 2026 Future Student Information Sessions and Events
+         + Application deadlines are fast approaching for 2027 enrolment in Public Health Sciences and Institute of Health Policy, Management and Evaluation pro…
+       https://www.dlsph.utoronto.ca/   assets/data-study.js:687
+  T3 ijms-wcmsr                   IJMS World Conference of Medical Student Rese… next cycle checked 2026-10  · PAGE CHANGED
+       The 6th World Conference of Medical Student Research is online on 10–11 July 2027. Abstracts open on 15 March 2027 and close on 10 May 2027, US Easte…
+         - Six student-led sessions from a feasible question to a confident WCMSR presentation. Begins 28 November 2026.
+         - Showcase your organization, product, service, program, or opportunity to an international audience of medical students, researchers, educators, and h…
+         - The International Journal of Medical Students (IJMS) is pleased to invite you to the 2026 World Conference of Medical Student Research (WCMSR), takin…
+         - WCMSR 2026 brings together medical students, trainees, and early-career researchers from institutions across the world for two days of scientific exc…
+         - On behalf of the International Journal of Medical Students (IJMS), we are pleased to announce the research selected for presentation at the World Con…
+         - This year, WCMSR received nearly 200 submissions from medical students and young researchers...
+         + WCMSR recognizes scientific quality, presentation performance, and outstanding contributions through several award categories. An abstract must be pu…
+         + The Most-Viewed Presentation Award recognizes the eligible presentation with the most views in the official conference recording.
+       https://ijms.info/IJMS/Conference/welcome   assets/data-india-events.js:300
+
+ACT NOW — 42  (19 done)
+  Tier 1–2, the badge says open or opening soon, and nobody has verified it recently. Read the official page.
+  T1 germany-phd-mpi              PhD / IMPRS Doctoral Programmes                open now   checked 2026-09
+       Each school sets its own call; many run one or two a year, often closing October to January
+       https://www.mpg.de/en/imprs   assets/data-study.js:396
+  T1 cam-mphil                    MPhil Population Health Sciences / Basic & Tr… open now   checked 2026-10
+       ! "8 December 2026" has already passed this month, but the window also names 25 March 2027: say the first date has passed, and keep this month while the later round is open
+       Open since 9 September 2026. For Gates Cambridge and every other Cambridge award, both courses share one funding deadline: 8 December 2026. The later…
+       https://www.postgraduate.study.cam.ac.uk/courses   assets/data-study.js:163
+  T1 felix                        Felix Scholarship                              open now   checked 2026-10  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Considered with your course application: apply by your course's December or January deadline. The 1 December 2026 deadlines for many Oxford science c…
+       https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/felix-scholarships   assets/data-funding.js:233
+  T2 ai-health-programmes         AI and digital health research programmes      open now   never checked
+       Rolling; internship calls mostly Sept–Jan for the following summer
+       https://wellcome.org/research-funding   assets/data-equity-plus.js:68
+  T2 biochem-msc-uk               MSc Biochemistry / Molecular & Cellular Bioch… open now   never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Opens Oct · rolling through to June
+       https://www.findamasters.com/masters-degrees/biochemistry/   assets/data-expansion.js:92
+  T2 cajal                        Cajal Advanced Neuroscience Training Programme open now   never checked
+       Each course has its own call, about 4–6 months before it runs. In December 2026 the page listed the 30 March to 16 April 2027 course taking applicati…
+       https://cajal-training.org/   assets/data-expansion.js:270
+  T2 columbia-mailman             MPH — Sociomedical Sciences / Epidemiology     open now   never checked
+       ! "1 December" has already passed this month; if it was the close, drop this month from deadlineMonths
+       Preferred deadline 1 December; MPH applications are then taken on a rolling basis to 15 January (the 2026 cycle’s dates)
+       https://www.publichealth.columbia.edu/academics   assets/data-study.js:280
+  T2 conf-neuro                   Neuroscience conferences with trainee travel … open now   never checked
+       Abstract deadlines usually 5–7 months before the meeting
+       https://ibro.org/grants/   assets/data-research.js:371
+  T2 dual-degrees                 Dual and combined degrees: MD-MPH, MPH-MBA, M… open now   never checked
+       Follows the host institution's main cycle
+       https://publichealth.jhu.edu/academics/dual-degree-programs   assets/data-expansion.js:156
+  T2 genomic-medicine-msc         MSc Genomic Medicine                           open now   never checked
+       Opens Oct · closes Mar–Jul
+       https://www.genomicseducation.hee.nhs.uk/   assets/data-expansion.js:113
+  T2 iisc-programs                IISc Summer Research & PHCCO Computational On… open now   never checked
+       PHCCO applications Jan–Feb · summer fellowship Dec–Feb
+       https://iisc.ac.in/   assets/data-research.js:121
+  T2 india-phd                    PhD in Biomedical Sciences — funded Indian ro… open now   never checked
+       Entrance rounds in Dec–Feb and May–Jul; DBT-BET and CSIR-NET are the gateways
+       https://nimhans.ac.in/   assets/data-study.js:774
+  T2 jn-tata                      J.N. Tata Endowment for Higher Education       open now   never checked
+       The last round closed on 15 March 2026. The next usually opens in December or January and closes in mid-March; dates are posted on the endowment's si…
+       https://jntataendowment.org/loan-scholarship-process/   assets/data-funding.js:262
+  T2 karolinska-msc               MSc Global Health / Public Health Sciences / … open now   never checked
+       One national round for autumn 2027: 16 October 2026 to 15 January 2027 on universityadmissions.se; documents by 1 February, results 1 April
+       https://education.ki.se/   assets/data-study.js:545
+  T2 lshtm-mph                    MSc Public Health                              open now   never checked
+       Rolling until courses fill. LSHTM's last date for 2027/28 is 25 July 2027 for anyone needing a Student visa, but scholarship deadlines fall far earli…
+       https://www.lshtm.ac.uk/study/courses/masters-degrees   assets/data-study.js:10
+  T2 nordic-global-health         Nordic global health and epidemiology routes   open now   never checked
+       Doctoral vacancies advertised year-round; masters close ~December–March
+       https://www.uib.no/en/cih   assets/data-world.js:683
+  T2 society-conferences-india    National society conferences that run student… open now   never checked
+       Abstract deadlines usually fall 3–5 months before the meeting; most national meetings sit between November and March. ANCIPS 2027 meets in Madurai, 7…
+       https://www.indianpsychiatricsociety.org/   assets/data-india-events.js:111
+  T2 stipendium-hungaricum        Stipendium Hungaricum                          open now   never checked
+       The call for the 2027/28 academic year is up on the page. Rounds usually close on 15 January; confirm this year's date in the call before you start. …
+       https://stipendiumhungaricum.hu/   assets/data-funding.js:540
+  T2 takemi-harvard               Takemi Program in International Health         open now   never checked
+       Applications for 2027–28 close on 31 December 2026 at midnight US Eastern time; decisions are made in mid-February and candidates hear by March
+       https://www.hsph.harvard.edu/takemi-program/   assets/data-abroad.js:289
+  T2 tigp-academia-sinica         Taiwan International Graduate Program          open now   never checked
+       One main round for each autumn intake: the 2026 round closed on 1 February 2026, so expect the 2027 round to close around 1 February 2027
+       https://tigp.sinica.edu.tw/   assets/data-world.js:516
+  T2 yale-mph                     MPH — Social & Behavioral Sciences / Chronic … open now   never checked
+       Opens in September; the deadline for fall 2027 entry is 15 December 2026
+       https://ysph.yale.edu/admissions-financial-aid/   assets/data-study.js:258
+  T2 daad-epos                    DAAD EPOS — Development-Related Postgraduate … open now   checked 2026-09
+       Each course sets its own date. For 2027 starts most close between 1 October and 15 December 2026; Heidelberg's International Health closes 15 October…
+       https://www.daad.in/en/find-funding/scholarship-database/   assets/data-funding.js:97
+  T2 tdr-implementation-research  TDR Implementation Research Leadership Fellow… open now   checked 2026-09
+       The 2026/27 call opened 17 Dec 2025 and closed 30 Jan 2026. The next round has not been posted; a similar timing would mean drafting over December 20…
+       https://tdr.who.int/docs/librariesprovider10/calls-for-applications/ir-leadership-fellowship-call-for-applications-december-2026.pdf   assets/data-2026.js:115
+  T2 goettingen-neuro             MSc/PhD Neurosciences, Göttingen (an Internat… open now   checked 2026-10  · page not yet baselined
+       Applications are open from 20 September 2026 to 15 January 2027 (midnight CET), with letters of recommendation due by 18 January. Online interviews f…
+       https://www.uni-goettingen.de/en/665828.html   assets/data-abroad.js:157
+  T2 jncasr-srfp                  JNCASR Summer Research Fellowship              open now   checked 2026-10
+       The 2026 round closed on 31 January 2026 and the 2027 call is expected around December. The page also lists GRIP, a longer internship open to final-y…
+       https://www.jncasr.ac.in/academics   assets/data-research.js:57
+  T2 prs-lamp                     LAMP Fellowship: a year as research aide to a… open now   checked 2026-10
+       Applications open in December, with an online test in January and interviews after it; results by the end of March. The 2026-27 round is closed
+       https://prsindia.org/lamp   assets/data-india-exposure.js:51
+  T1 fulbright                    Fulbright-Nehru Master's Fellowship            opens soon never checked
+       Announced each February on usief.org.in. Recent master's rounds have closed between mid-May and 1 July, roughly 15 months before you would start
+       https://www.usief.org.in/fulbright-fellowships/   assets/data-funding.js:70
+  T1 gsoc                         Google Summer of Code with INCF and neuroscie… opens soon never checked
+       2027: the accepted organisations are published on 18 February. Contributor applications run from 15 March to 30 March 2027 (18:00 UTC), with the week…
+       https://summerofcode.withgoogle.com/   assets/data-expansion.js:312
+  T1 india-alliance               DBT/Wellcome Trust India Alliance Fellowships  opens soon never checked
+       Fellowship rounds open early in the year. In 2026 Round 1 ran from February to May: Early Career Fellowships in basic science 2 February to 16 March,…
+       https://www.indiaalliance.org/apply   assets/data-funding.js:664
+  T1 turkiye-burslari             Türkiye Bursları (Türkiye Scholarships)        opens soon never checked
+       One annual round on tbbs.turkiyeburslari.gov.tr. The 2026 round ran from 10 January to 20 February; expect similar dates in 2027
+       https://turkiyeburslari.gov.tr/   assets/data-2026.js:25
+  T1 icgeb-falaschi               ICGEB PhD: the New Delhi programme and the Ar… opens soon checked 2026-09
+       New Delhi PhD: yearly call, the 2026 one closed 30 May with interviews 22–24 June. Falaschi: the next round opens January 2027 and closes 31 March 20…
+       https://www.icgeb.org/fellowship/   assets/data-2026.js:143
+  T2 actrec-tmc                   ACTREC / Tata Memorial Centre — short-term tr… opens soon never checked
+       Training requests accepted through the year · JRF and PhD calls advertised on the site
+       https://actrec.gov.in/life-sciences   assets/data-india-funding.js:306
+  T2 dbt-jrf                      DBT-JRF (Biotechnology Eligibility Test) & IC… opens soon never checked  · page unreadable
+       ! page unreadable (ENOTFOUND): check it in a browser
+       DBT-BET around Feb–Apr · ICMR-JRF around Mar–Jul
+       https://dbtindia.gov.in/   assets/data-india-funding.js:42
+  T2 ev4gh                        Emerging Voices for Global Health (EV4GH)      opens soon never checked  · page unreadable
+       ! page unreadable (ERR_TLS_CERT_ALTNAME_INVALID): check it in a browser
+       Runs with the Global Symposium on Health Systems Research; the 2026 round closed 20 March
+       https://www.ev4gh.net/   assets/data-2026.js:199
+  T2 iiser-summer                 IISER summer research programmes and winter s… opens soon never checked
+       Each IISER sets its own dates. IISER Pune’s summer programme took applications from 2 to 20 February in 2026; watch each institute’s announcements pa…
+       https://www.iiserpune.ac.in/announcements   assets/data-india-events.js:52
+  T2 inlaks                       Inlaks Shivdasani Foundation Scholarship       opens soon never checked
+       Opens ~Jan · closes end-March
+       https://inlaksfoundation.org/opportunities/scholarship/   assets/data-funding.js:309
+  T2 isglobal-msc                 MSc Global Health                              opens soon never checked
+       Applications open ~January, close ~June
+       https://www.isglobal.org/en/education   assets/data-world.js:356
+  T2 mahidol-tropmed              Diploma and MSc in Tropical Medicine           opens soon never checked  · page unreadable
+       ! page unreadable (timeout): check it in a browser
+       Main intake applications close around March–May
+       https://www.tm.mahidol.ac.th/eng/   assets/data-world.js:381
+  T2 narotam                      Narotam Sekhsaria Scholarship                  opens soon never checked
+       Opens Jan · closes late March/April
+       https://www.nsfoundation.co.in/   assets/data-funding.js:335
+  T2 sib-biodesign                School of International Biodesign — iFellowsh… opens soon never checked
+       Applications accepted twice a year
+       https://schoolofbiodesign.in/index.php/fellowship/   assets/data-fields-2026.js:263
+  T2 wits-uct-global              HIV, tuberculosis and health-systems research  opens soon never checked
+       Rolling, with most funded posts advertised January–April
+       https://www.wits.ac.za/health/   assets/data-world.js:573
+  T2 pmrf                         Prime Minister's Research Fellowship (PMRF)    opens soon checked 2026-09
+       Two selection cycles a year (May and December); granting institutes call for nominations around July–August and January–February
+       https://pmrf.in/documents/PMRF-Overall-guideline-document_-19-January-2026.pdf   assets/data-india-funding.js:15
+
+STALE — 3  (7 done)
+  The window describes a round that is over. Rewrite it to the next round, or set nocall=true.
+  T2 iisc-mbbs-mph-internship     IISc MBBS/MPH Research Internship: a paid mon… next cycle checked 2026-10  · page not yet baselined
+       ! every date in the window has passed (latest: 10 April 2026)
+       The 2026 round closed on 10 April 2026, with selections by mid-May. The 2027 dates are not out yet; if the cycle repeats, the call comes around March
+       https://org.iisc.ac.in/mbbs-mph-internship_homepage/   assets/data-india-exposure.js:161
+  T3 iarc-summer-school           IARC Summer School in cancer epidemiology and… open now   checked 2026-09  · page unreadable
+       ! every date in the window has passed (latest: November 2026)
+       Runs every two years. The 2025 call ran from 6 November 2024 to 6 January 2025, so the 2027 call is due around November 2026; it had not been posted …
+       https://learning.iarc.fr/   assets/data-abroad.js:520
+  T3 germany-approbation          German Approbation → Facharzt Training         rolling    checked 2026-10
+       ! every date in the window has passed (latest: 1 November 2026)
+       Rolling, with no annual cycle. A new federal law changes the recognition route from 1 November 2026
+       https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/berufsanerkennung-heilberufe-bundestag-26-03-26   assets/data-frontiers.js:255
+
+NO CALL — 7  (5 done)
+  Marked noOpenCall. If a call has reopened, set real months and nocall=false.
+  T1 tdr-clinical-leadership      TDR Clinical Research Leadership Fellowship    no call    checked 2026-09
+       Calls ran once or twice a year from 2023. The last closed on 30 March 2025 and none had been posted at the last check, in September 2026. Watch TDR's…
+       https://tdr.who.int/home/our-work/strengthening-research-capacity   assets/data-2026.js:87
+  T2 cpigh-policy                 Global Health Policy Fellows Programme         no call    checked 2026-09
+       The Center's page says the application process is currently closed and gives no next date (checked September 2026)
+       https://centerforpolicyimpact.org/about/fellows-program/   assets/data-abroad.js:233
+  T2 azim-premji-hef              Azim Premji Health Equity Fellowship: a paid … no call    checked 2026-10  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Both 2026 calls are closed: the MBBS call on 15 March 2026 (selection February to March, results 10 April, start late May) and the postgraduate call …
+       https://azimpremjifoundation.org/what-we-do/health/azim-premji-health-equity-fellowship-for-mbbs-doctors/   assets/data-india-exposure.js:23
+  T3 who-youth-council            WHO Youth Council — and why you cannot join i… no call    checked 2026-09
+       Organisations only. The call for the 2026-2028 term ran 12 to 30 June 2026, so the next is not expected before 2028
+       https://www.who.int/initiatives/who-youth-engagement/who-youth-council   assets/data-abroad.js:422
+  T3 gdhs-symposium               Digital Health Scientific Symposium at the Gl… no call    checked 2026-10
+       Abstract submissions for 2026 have closed. The call is posted on the summit's symposium page ahead of each November meeting
+       https://www.globalsummit.health/scientific_symposium26   assets/data-india-events.js:389
+  T4 un-young-leaders             UN Young Leaders for the SDGs                  no call    checked 2026-09
+       Biennial. The 2025 call closed 18 April 2025 and the cohort was named on 24 October 2025; no new call is open
+       https://www.un.org/youthaffairs/en/engage/young-leaders-sdgs   assets/data-abroad.js:546
+  T4 australia-awards             Australia Awards Scholarship for India (Maste… no call    checked 2026-10
+       Closed at last check, with no reopening date announced; the India page says future rounds will be posted there
+       https://australiaawardsindia.org/opportunities/   assets/data-funding.js:464
+
+OLDEST — 65
+  Not verified since 2026-06 or never, and the page has not confirmed it. Highest tier first; work down as time allows.
+  T1 dhr-fellowship-abroad        DHR Short-Term and Long-Term Fellowship Abroad next cycle never checked
+       Annual call, opened 22 April with a 30 June close in the 2026-27 cycle, then extended
+       https://schemes.dhr.gov.in/hrd   assets/data-fields-2026.js:235
+  T1 guarantee-abroad             How to guarantee one funded trip abroad befor… rolling    never checked
+       Begin any time — the sequence is what matters, not the month
+       https://schemes.dhr.gov.in/   assets/data-abroad.js:126
+  T1 icmr-intl-fellowship         ICMR International Fellowship for Indian Biom… next cycle never checked
+       Annual call through the DHR portal, alongside the other HRD schemes
+       https://www.icmr.gov.in/icmr-international-fellowship-programme-for-indian-biomedical-scientists   assets/data-india-events.js:219
+  T1 jhu-mph                      Master of Public Health                        next cycle never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Applications for the 2027 cohort opened on 1 September 2026, and the deadline for that cohort and for funding, including the Bloomberg Fellows route,…
+       https://publichealth.jhu.edu/academics   assets/data-study.js:236
+  T1 nimhans-training             NIMHANS — short courses, observerships and th… rolling    never checked
+       Digital Academy runs continuously · observership and short course applications are reviewed through the year
+       https://nimhans.ac.in/   assets/data-india-events.js:24
+  T1 nos-st                       National Overseas Scholarship for Scheduled T… next cycle never checked
+       Typically opens Mar–Jun
+       https://tribal.nic.in/   assets/data-frontiers.js:395
+  T1 open-data                    Public datasets you can analyse from anywhere… rolling    never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Always open
+       https://www.ukbiobank.ac.uk/enable-your-research   assets/data-expansion.js:382
+  T1 present-first-paper          Your first presentation. The ladder from jour… rolling    never checked
+       Rolling — your own department's sessions run every month
+       https://www.icmr.gov.in/   assets/data-india-events.js:82
+  T1 rhodes-india                 Rhodes Scholarship — India                     next cycle never checked
+       India round opened 1 June and closed 23 July, 23:59 IST — 53 days, and the earliest major deadline of the year
+       https://www.rhodeshouse.ox.ac.uk/scholarships/   assets/data-funding.js:181
+  T1 swiss-neuro                  MSc / PhD Neuroscience — Neuroscience Center … next cycle never checked
+       Two calls a year through the Life Science Zurich Graduate School, deadlines 1 May and 1 November; or write to a ZNZ group leader directly at any time
+       https://www.neuroscience.uzh.ch/en.html   assets/data-study.js:611
+  T1 travel-grants-gov            Government travel grants — ICMR, CSIR and ANR… rolling    never checked
+       File 60–90 days before the conference. ANRF/SERB will not accept it outside that window at all
+       https://www.icmr.gov.in/international-travel-by-non-icmr-scientists   assets/data-abroad.js:92
+  T1 uk-acf                       Academic Clinical Fellowship (ACF) & Academic… next cycle never checked  · page unreadable
+       ! page unreadable (405): check it in a browser
+       One national round on Oriel: 1 to 29 October 2026 for posts starting in August 2027. Interviews run from 9 November to 15 January and first offers go…
+       https://www.nihr.ac.uk/career-development/   assets/data-expansion.js:68
+  T1 wellcome-connecting          Wellcome Connecting Science courses & Advance… rolling    never checked
+       Rolling calls throughout the year, usually 4–6 months ahead
+       https://coursesandconferences.wellcomeconnectingscience.org/our-events/   assets/data-expansion.js:249
+  T1 wellcome-emcr                Wellcome Early-Career and Career Development … rolling    never checked
+       Distinct calls with fixed closing dates; check the scheme page each quarter
+       https://wellcome.org/research-funding   assets/data-funding.js:690
+  T2 cshl-courses                 Cold Spring Harbor Advanced Courses & Meetings rolling    never checked
+       Applications 3–5 months ahead of each course
+       https://meetings.cshl.edu/courseshome.aspx   assets/data-expansion.js:291
+  T2 dth-lab                      DTH-Lab Fellowship — digital health governance next cycle never checked
+       Applications have opened in the spring, with an April close in the last cycle
+       https://www.dthlab.org/research-fellows   assets/data-abroad.js:263
+  T2 embl-embo                    EMBL & EMBO Courses, Workshops and Fellowships rolling    never checked
+       Rolling, per course
+       https://www.embl.org/about/info/course-and-conference-office/   assets/data-research.js:322
+  T2 gulf-research                Gulf research institutions — KAUST, Weill Cor… rolling    never checked
+       KAUST's visiting programme takes applications all year: you apply to one of its 100-odd listed projects and choose your own start and end dates. Degr…
+       https://www.kaust.edu.sa/en/study   assets/data-india-funding.js:142
+  T2 icddrb                       icddr,b research fellowships, internships and… rolling    never checked
+       Courses run through the year; fellowship and internship calls are posted as they open
+       https://www.icddrb.org/knowledge-sharing/education-and-training/internship   assets/data-2026.js:173
+  T2 icmr-sts                     ICMR Short Term Studentship (STS)              next cycle never checked
+       Opens in spring · advertised close 30 May, extended to 10 June (5 pm) in the 2026 cycle
+       https://www.icmr.gov.in/short-term-studentship-sts   assets/data-research.js:10
+  T2 ictp                         ICTP Programmes, Schools and Diploma           rolling    never checked
+       Rolling calls throughout the year
+       https://www.ictp.it/   assets/data-research.js:251
+  T2 inspire                      INSPIRE Fellowship & Faculty Scheme            next cycle never checked
+       Doctoral calls usually mid-year; faculty calls announced periodically
+       https://online-inspire.gov.in/   assets/data-india-funding.js:67
+  T2 japan-mext                   MEXT-funded Masters / PhD in Medical Sciences  next cycle never checked
+       Embassy recommendation opens ~Apr–May each year
+       https://www.studyinjapan.go.jp/en/   assets/data-study.js:729
+  T2 lmic-partnerships            Global health field research in low- and midd… rolling    never checked
+       Rolling recruitment
+       https://www.msf.org/   assets/data-india-funding.js:163
+  T2 mext                         MEXT Japanese Government Scholarship           next cycle never checked
+       Embassy recommendation opens Apr–May
+       https://www.studyinjapan.go.jp/en/planning/scholarship/   assets/data-funding.js:518
+  T2 msf-india-internship         MSF India Internship Programme                 rolling    never checked
+       Rolling applications, no fixed cycle
+       https://msfsouthasia.org/msf-internship-programme/   assets/data-newroutes.js:134
+  T2 ncbs-inStem                  NCBS / inStem Research Internships             next cycle never checked
+       The winter internship call runs to mid-November (15 November in the last cycle) for a two-month stay from early January, with ₹10,000 a month and hou…
+       https://www.ncbs.res.in/   assets/data-research.js:100
+  T2 un-mgcy                      UN Major Group for Children and Youth — indiv… rolling    never checked
+       Open continuously · register whenever you are ready
+       https://www.unmgcy.org/get-involved   assets/data-abroad.js:395
+  T2 us-electives                 US clinical electives, observerships and exte… rolling    never checked
+       Apply 6–12 months ahead; VSLO opens in the spring
+       https://students-residents.aamc.org/visiting-student-learning-opportunities/visiting-student-learning-opportunities   assets/data-india-funding.js:116
+  T3 baltics                      Baltic state scholarships — Lithuania, Estoni… opens soon never checked
+       Applications typically Feb–May
+       https://studyin.lt/scholarships/   assets/data-expansion.js:198
+  T3 campus-research-culture      Research societies, scientific days and campu… open now   never checked
+       Through the academic year, concentrated between August and March
+       https://www.iisc.ac.in/events/   assets/data-india-events.js:140
+  T3 ccmb-medsrt                  CSIR-CCMB Medical Student Research Training (… next cycle never checked  · page not yet baselined
+       Applications Oct–Nov
+       https://www.ccmb.res.in/   assets/data-research.js:79
+  T3 conf-india                   Indian research conferences worth presenting … rolling    never checked
+       Abstract deadlines 2–4 months ahead
+       https://www.aiims.edu/   assets/data-research.js:414
+  T3 csc-china                    Chinese Government Scholarship                 open now   never checked
+       Applications generally close between January and April depending on the route
+       https://www.campuschina.org/   assets/data-world.js:656
+  T3 csc-gks-taiwan               China CSC · Korea GKS · Taiwan MOE Scholarshi… open now   never checked
+       CSC Dec–Apr · GKS Feb–Mar (embassy track) · Taiwan MOE Feb–Mar
+       https://www.campuschina.org/   assets/data-funding.js:584
+  T3 czech-charles                Charles University — Václav Havel Scholarship… open now   never checked
+       Applications typically Dec–Apr
+       https://cuni.cz/UKEN-1.html   assets/data-expansion.js:177
+  T3 disability-support           Disability, first-generation and single-paren… opens soon never checked
+       Mostly aligned to the main admissions cycle
+       https://scholarships.gov.in/   assets/data-equity-plus.js:40
+  T3 edin-msc                     MSc Global Health / Epidemiology (on-campus &… open now   never checked
+       Opens Sept · rolling to Jun
+       https://study.ed.ac.uk/postgraduate   assets/data-study.js:142
+  T3 erasmus-traineeship          Erasmus+ Traineeships & short-term research m… rolling    never checked
+       Rolling — depends entirely on the host institution
+       https://erasmus-plus.ec.europa.eu/opportunities/individuals/students   assets/data-expansion.js:361
+  T3 free-stack                   The free skill stack: Python, statistics, epi… rolling    never checked
+       Always open
+       https://www.ebi.ac.uk/training/   assets/data-research.js:460
+  T3 health-hackathons            Health-tech hackathons — MIT Hacking Medicine… rolling    never checked
+       Regional hackathons run through the year; GrandHack in Boston is usually March
+       https://hackingmedicine.mit.edu/   assets/data-newroutes.js:160
+  T3 imperial-msc                 MSc Public Health / Epidemiology / Human Mole… open now   never checked
+       Opens Oct · closes Mar–Jul
+       https://www.imperial.ac.uk/study/courses   assets/data-study.js:185
+  T3 india-mph                    MPH / MSc — domestic routes worth taking seri… opens soon never checked
+       Entrance exams Feb–Jun
+       https://phfi.org/   assets/data-study.js:753
+  T3 india-pg                     NEET-PG / INI-CET → MD Psychiatry at a resear… next cycle never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       NEET-PG usually mid-year · INI-CET twice yearly
+       https://natboard.edu.in/   assets/data-frontiers.js:340
+  T3 ireland-msc                  MSc Global Health / Public Health              open now   never checked
+       Rolling from Nov to Jun
+       https://www.tcd.ie/courses/postgraduate/   assets/data-study.js:632
+  T3 maastricht-euro              Europubhealth+ — Erasmus Mundus European Publ… open now   never checked
+       Opens Oct–Nov · scholarship deadline usually Jan
+       https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en   assets/data-study.js:589
+  T3 medengage                    MedEngage Research Grant & IAP Research Grant  open now   never checked
+       MedEngage Nov–Dec · IAP around August
+       https://med-engage.com/   assets/data-research.js:142
+  T3 minority-schemes             Minority, OBC and EWS overseas and research s… opens soon never checked
+       Varies by scheme; most run Feb–Jun
+       https://scholarships.gov.in/   assets/data-frontiers.js:416
+  T3 nihes-msc                    MSc Clinical Epidemiology / Health Sciences (… opens soon never checked
+       Rolling with intake rounds; summer programme each August
+       https://www.erasmusmc.nl/en/graduate-school/nihes   assets/data-study.js:568
+  T3 openwho                      OpenWHO and the WHO Academy — free courses wi… rolling    never checked
+       Open permanently · no deadline and no cohort to miss
+       https://openwho.org/   assets/data-abroad.js:209
+  T3 otago-nz-pubhealth           Postgraduate public health and preventive med… next cycle never checked
+       Two intakes, February and July; scholarship rounds close earlier
+       https://www.otago.ac.nz/courses/   assets/data-world.js:599
+  T3 research-method              Research methods: systematic reviews, GCP, st… rolling    never checked
+       Always open
+       https://www.cochrane.org/learn   assets/data-research.js:483
+  T3 smart-india-hackathon        Smart India Hackathon. The healthcare problem… next cycle never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       College SPOC registration closes around end-July; internal hackathons follow, finale later in the year
+       https://www.sih.gov.in/   assets/data-india-events.js:274
+  T3 state-schemes                State government overseas scholarships         opens soon never checked
+       State-specific, mostly Feb–Aug
+       https://scholarships.gov.in/   assets/data-india-funding.js:88
+  T3 summer-schools-global        University summer schools with full scholarsh… open now   never checked
+       Applications open Nov–Feb; scholarship deadlines are earlier than general ones
+       https://www.utrechtsummerschool.nl/   assets/data-equity-plus.js:94
+  T3 ucl-msc                      MSc Global Health & Development / Clinical Ne… open now   never checked
+       Opens Oct · closes Mar–Jun by programme
+       https://www.ucl.ac.uk/study/prospective-students/graduate   assets/data-study.js:121
+  T3 ukmla                        UKMLA / PLAB → UK Training                     rolling    never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Rolling; specialty training applications open Nov
+       https://www.gmc-uk.org/registration-and-licensing   assets/data-frontiers.js:233
+  T3 un-online-volunteer          UN Online Volunteering                         rolling    never checked
+       Assignments are posted continuously on the volunteering platform
+       https://app.unv.org/   assets/data-abroad.js:356
+  T4 ifmsa-score                  IFMSA Research (SCORE) & Clinical (SCOPE) Exc… opens soon never checked
+       Exchange application rounds mostly Jan–Apr for summer placements
+       https://ifmsa.org/student-exchange-program/   assets/data-research.js:299
+  T4 india-science-festival       India Science Festival and the IISF science-c… open now   never checked
+       India Science Festival runs in January at IISER Pune · IISF has run in October most years since 2015
+       https://www.indiasciencefest.org/   assets/data-india-events.js:326
+  T4 language                     Language preparation: German, French, Japanese rolling    never checked  · page unreadable
+       ! page unreadable (403): check it in a browser
+       Rolling intakes
+       https://www.goethe.de/ins/in/en/index.html   assets/data-research.js:506
+  T4 loan-route                   The education loan route, honestly assessed    rolling    never checked
+       Apply once you hold an admission offer
+       https://sbi.bank.in/web/personal-banking/loans/education-loans   assets/data-frontiers.js:437
+  T4 lsmu-lithuania               English-taught masters and doctoral programmes next cycle never checked
+       Main intake closes around May–July for September
+       https://lsmu.lt/en/   assets/data-world.js:406
+  T4 networks                     Student research networks and societies        rolling    never checked
+       Open year-round
+       https://ifmsa.org/   assets/data-research.js:528
+  T4 poland-english-med           English-taught postgraduate programmes         next cycle never checked
+       Rolling through spring and summer for a September start
+       https://en.uj.edu.pl/en_GB/admissions   assets/data-world.js:432
+
+LINKS WITH NOTHING TO TRACK — 50  (the page states no date, amount or eligibility: point url= at the page that does)
+  T1 dhr-fellowship-abroad        https://schemes.dhr.gov.in/hrd
+  T1 fulbright                    https://www.usief.org.in/fulbright-fellowships/
+  T1 gsoc                         https://summerofcode.withgoogle.com/
+  T1 india-alliance               https://www.indiaalliance.org/apply
+  T1 nimhans-training             https://nimhans.ac.in/
+  T1 swiss-neuro                  https://www.neuroscience.uzh.ch/en.html
+  T1 wellcome-connecting          https://coursesandconferences.wellcomeconnectingscience.org/our-events/
+  T1 tdr-clinical-leadership      https://tdr.who.int/home/our-work/strengthening-research-capacity
+  T1 erasmus-mundus               https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en
+  T2 columbia-mailman             https://www.publichealth.columbia.edu/academics
+  T2 conf-neuro                   https://ibro.org/grants/
+  T2 cshl-courses                 https://meetings.cshl.edu/courseshome.aspx
+  T2 dual-degrees                 https://publichealth.jhu.edu/academics/dual-degree-programs
+  T2 embl-embo                    https://www.embl.org/about/info/course-and-conference-office/
+  T2 gulf-research                https://www.kaust.edu.sa/en/study
+  T2 icddrb                       https://www.icddrb.org/knowledge-sharing/education-and-training/internship
+  T2 iisc-programs                https://iisc.ac.in/
+  T2 iiser-summer                 https://www.iiserpune.ac.in/announcements
+  T2 india-phd                    https://nimhans.ac.in/
+  T2 japan-mext                   https://www.studyinjapan.go.jp/en/
+  T2 lshtm-mph                    https://www.lshtm.ac.uk/study/courses/masters-degrees
+  T2 mext                         https://www.studyinjapan.go.jp/en/planning/scholarship/
+  T2 narotam                      https://www.nsfoundation.co.in/
+  T2 ncbs-inStem                  https://www.ncbs.res.in/
+  T2 nordic-global-health         https://www.uib.no/en/cih
+  T2 sib-biodesign                https://schoolofbiodesign.in/index.php/fellowship/
+  T2 tigp-academia-sinica         https://tigp.sinica.edu.tw/
+  T2 us-electives                 https://students-residents.aamc.org/visiting-student-learning-opportunities/visiting-student-learning-opportunities
+  T2 cpigh-policy                 https://centerforpolicyimpact.org/about/fellows-program/
+  T2 oist-internship              https://www.oist.jp/research-internship-program
+  T2 unv-international            https://app.unv.org/
+  T2 jncasr-srfp                  https://www.jncasr.ac.in/academics
+  T2 prs-lamp                     https://prsindia.org/lamp
+  T3 ccmb-medsrt                  https://www.ccmb.res.in/
+  T3 edin-msc                     https://study.ed.ac.uk/postgraduate
+  T3 erasmus-traineeship          https://erasmus-plus.ec.europa.eu/opportunities/individuals/students
+  T3 health-hackathons            https://hackingmedicine.mit.edu/
+  T3 ireland-msc                  https://www.tcd.ie/courses/postgraduate/
+  T3 maastricht-euro              https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en
+  T3 otago-nz-pubhealth           https://www.otago.ac.nz/courses/
+  T3 research-method              https://www.cochrane.org/learn
+  T3 summer-schools-global        https://www.utrechtsummerschool.nl/
+  T3 un-online-volunteer          https://app.unv.org/
+  T3 germany-drmed                https://promotion.charite.de/en/doctoral_procedure/regulations_2017/requirements/
+  T3 gdhs-symposium               https://www.globalsummit.health/scientific_symposium26
+  T3 germany-approbation          https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/berufsanerkennung-heilberufe-bundestag-26-03-26
+  T4 lsmu-lithuania               https://lsmu.lt/en/
+  T4 poland-english-med           https://en.uj.edu.pl/en_GB/admissions
+  T4 australia-awards             https://australiaawardsindia.org/opportunities/
+  T4 rural-hospital-electives     https://sewarural.org/volunteering-opportunities/
+
+UNREADABLE BY THE SWEEP — 3  (bot walls and geo-blocks: these need a browser when they come up)
+  T1 nos-sc                       https://nosmsje.gov.in/
+  T2 ias-srfp                     https://web-japps.ias.ac.in/srfp/
+  T3 jhu-summer-institute         https://publichealth.jhu.edu/academics/graduate-summer-institute-of-epidemiology-and-biostatistics
+
+Fix:     node tools/set.js <id> window="…" months=1,2 [url=… money=… nocall=true] --stamp
+Verified: node tools/stamp.js champalimaud-indp gks-korea epfl-summer gates-cambridge harvard-mph45 …    (irrelevant page change: --accept)
+Then:    node tools/refresh.js && node tools/verify.js && tools/ship.sh
+
+checklist written to sweep/worklist.md

@@ -1,0 +1,86 @@
+url: https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/
+final: https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 2917
+
+Skip to main content
+
+Home >
+Funding Opportunities >
+Hong Kong PhD Fellowship Scheme
+
+Hong Kong PhD Fellowship Scheme
+
+ALERT
+
+Open for application now! Please refer to call circular.
+
+IMPORTANT DATES
+
+Overview
+
+Call Circular
+
+How to Apply
+
+Funded Research
+
+Website
+
+Contact Us
+
+What Is It?
+
+Established in 2009 by the Research Grants Council (RGC), the Hong Kong PhD Fellowship Scheme (HKPFS) aims to attract the world’s best and brightest minds to pursue their PhD programmes in Hong Kong universities.
+
+What Makes It Special?
+
+400 PhD Fellowships will be granted in the 2027/28 academic year 1 . In the 2026/27 academic year, each awardee is entitled to an annual stipend of HK$344,400 (approximately US$44,150) and annual conference and research-related travel allowances of HK$14,400 (approximately US$1,840) for a period of up to three years. Awardees requiring more than three years to complete their PhD degree, additional support may be provided by the chosen universities.
+
+1
+
+The academic year usually begins in September for Hong Kong universities
+
+Who Is Eligible?
+
+Applicants from all over, seeking admission as a new full-time PhD student in a Hong Kong university, are eligible and invited to apply. Applicants must be able to demonstrate outstanding academic performance, exceptional research ability/potential, acute communication and interpersonal skills, and excellent leadership abilities.
+
+Assessment Criteria
+
+Shortlisted applicants, depending on their areas of studies, are subject to assessment by either one of the two HKPFS selection panels: (i) Sciences, Medicine, Engineering, and Technology; or (ii) Humanities, Social Sciences, and Business Studies.
+
+Academic excellence is the prime consideration but the Selection Panels will also take into account:
+
+academic excellence;
+
+research ability and potential;
+
+communication and interpersonal skills; and
+
+leadership abilities.
+
+Application Procedures
+
+Applicants may choose a maximum of two programmes within one or two universities for PhD study. Applications for PhD admission must be submitted to relevant university(ies) directly for the selected programme(s). Applicants are obliged to fully comply with the admission requirements of their selected universities and programmes. The HKPFS 2027/28 calls for applications from 1 September 2026 to 1 December 2026 (12:00 noon, Hong Kong Time) . Details on application procedures will be available at http://www.rgc.edu.hk/hkphd .
+
+For information and admission requirements of individual universities, please visit https://cerg1.ugc.edu.hk/hkpfs/institutions.html .
+
+Individual universities will conduct interviews with applicants as part of the assessment for selection. Candidates not selected for the HKPFS award may be accepted by the universities concerned for regular PhD admission and offered postgraduate studentship by universities. For enquiries, please contact respective universities.
+
+FAQ
+
+IMPORTANT DATES
+
+---- links on the page ----
+Home -> https://www.ugc.edu.hk/eng/rgc/
+Funding Opportunities -> https://www.ugc.edu.hk/eng/rgc/funding_opport/
+Overview -> https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/index.html
+Call Circular -> https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/call_letter.html
+How to Apply -> https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/how_to_apply.html
+Funded Research -> https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/funded_research.html
+Website -> https://cerg1.ugc.edu.hk/hkpfs/index.html
+Contact Us -> https://www.ugc.edu.hk/eng/rgc/funding_opport/hkpfs/contact.html
+http://www.rgc.edu.hk/hkphd -> http://www.rgc.edu.hk/hkphd
+https://cerg1.ugc.edu.hk/hkpfs/institutions.html -> https://cerg1.ugc.edu.hk/hkpfs/institutions.html

@@ -1,0 +1,385 @@
+url: https://www.lshtm.ac.uk/study/courses/masters-degrees/health-data-science
+final: https://www.lshtm.ac.uk/study/courses/masters-degrees/health-data-science
+status: 403
+source: reader
+read: 2026-12-14T15:00:11.519Z
+chars: 21282
+
+This website uses cookies
+
+We use cookies to analyse our traffic and improve user experience. Some are classified as strictly necessary because they help to ensure functionality of the site, whilst others are optional and require your consent.
+
+Show details
+Accept all
+Customise
+Reject all
+Skip to content
+London School of Hygiene & Tropical Medicine
+Switch to low bandwidth version Dismiss
+Menu
+Search
+Breadcrumb
+Home Study with us Courses Master's degrees Health Data Science
+Overview
+Why this course?
+Structure
+Fees & funding
+Entry requirements
+How to apply
+Careers
+Health Data Science
+
+(MSc)
+
+Course type:
+
+Master's Degree
+
+Mode of study:
+
+Full-time
+
+Part-time
+
+Split-study
+
+Delivery mode:
+
+In-person
+
+Location:
+
+London
+
+Admissions:
+
+Open
+
+Start date:
+
+September 2027
+
+Course duration:
+
+1 year (FT)
+
+2 years (PT)
+
+#1 in the UK - public health (Shanghai Ranking 2026)
+
+Share
+Overview
+Virtual Open Days
+
+At LSHTM, we bring together students passionate about global health. Join us online for our Virtual Open Days on 22- 26 February 2027 to explore our courses and community.
+
+Book your place
+
+The amount of health data available today is vast. That information has huge potential to improve health around the world, but only if it’s properly managed, analysed, and communicated. Study MSc Health Data Science at LSHTM to combine your passion for healthcare with your technical knowledge – and help identify new ways to prevent, treat, and cure disease.
+
+Over one year (full time) or two years (part time or split study), you’ll develop the specialist skills you need to become a successful and in-demand health data scientist. Immerse yourself in an inspiring environment where world leaders in subjects like machine learning, electronic health records and epidemiology are pushing boundaries.
+
+What you will learn
+Discover how mathematics, statistics, programming, epidemiology, and informatics converge to power innovation in public health.
+Develop strong computational and data management skills, mastering tools and methods used at the forefront of digital health research.
+Apply machine learning and data science techniques to analyse complex health data, generate insights, and tackle real-world challenges such as disease prediction, prevention, and health system optimisation.
+Examine data quality, accessibility, bias, and ethics, and learn how to build responsible and transparent AI systems for health.
+Build professional and collaborative skills that enable you to use advanced analytics and AI for social good and meaningful public health impact.
+
+LSHTM’s international portfolio of research and our Medical Research Council Units in The Gambia and Uganda provide a unique opportunity to learn about the challenges of global health and the emerging role of health data science in both high- and low-income countries.
+
+Our data science partners can provide the setting for your own research project and give you experience of what employers are looking for. As part of their MSc our students have conducted research with healthcare consultancies, pharmaceutical companies, tech companies, SMEs, government agencies, and clinical audit providers. These include IQVIA, GSK, Pfizer, The World Food Programme, The UK Office for National Statistics. and the Royal College of Surgeons.
+
+We’re one of only six UK institutions delivering this master’s for Health Data Research UK (the UK’s national institute for health data science). That means we have demonstrated scientific excellence and a commitment to building a health data science community.
+
+Who is it for?
+
+Perhaps you’re a computer science graduate thinking about moving into a health-related area. Maybe you’re a scientific medical professional needing strong data skills to get to the next stage of your career. Or you could be a medical student wanting to use this degree for intercalated study.
+
+The course is suitable for a wide range of graduates and professionals with mathematical, programming or medical expertise. It’s ideal for anyone looking to learn and apply the skills to manage, analyse and interpret large amounts of electronic health information.
+
+Support and partnerships
+
+This programme is supported by Health Data Research UK – the national institute for health data science.
+
+The programme will be delivered with the support of a number of partners, drawn from across the health data science landscape, including international healthcare consultancies (IQVIA, Panalgo), pharmaceutical companies (GSK), multinational technology companies (Microsoft Research), governmental agencies (National Institute for Health Protection), and national clinical audit providers (Royal College of Surgeons – Clinical Effectiveness Unit, Intensive Care National Audit & Research Centre and Deloitte).
+
+These partners will help ensure that our programme fits the needs of prospective employers, both within academia and in industry. They will help us offer students on this programme hands-on experience with data arising from the whole health spectrum, from the molecular to the population.
+
+Duration
+
+One year full-time; part-time or split-study over two years. Ways to study explained.
+
+Intercalating study
+
+Find out about intercalating this programme.
+
+Health Data Science
+
+Watch Programme Directors Keith Tomlin and Damien Tully talk about the programme.
+
+Watch on YouTube
+Kevin Kester Joseph
+Student | Full-time
+India
+Health Data Science
+Contact
+Kevin
+Namitha Pasunuru
+Student | Intercalating
+United Kingdom, India
+Health Data Science
+Contact
+Namitha
+Why this course?
+
+Do you want to use data and technology to tackle the biggest health challenges of our time?
+
+Public health is entering a new era, one defined by electronic health records, machine learning, genomics, and the intelligent use of vast health datasets. The ability to analyse and act on complex information is reshaping how we understand, prevent, and treat disease.
+
+This course prepares you to be at the forefront of that transformation. By combining statistics, programming, informatics, and epidemiology, you’ll learn to bridge disciplines, lead interdisciplinary teams, and help shape the future of data-driven public health, making a genuine impact on people’s lives worldwide.
+
+Health Data Science at LSHTM
+
+LSHTM is a world leader in the use of health data for research, with expertise in the creation, linkage and analysis of a wide range of data sources, encompassing data on environmental and social factors as well as ‘omic data, both human and pathogen. In addition, LSHTM has global reach and a large international network of partnerships enabling data science collaborations worldwide.
+
+Our electronic health records (EHR) work encompasses pharmacoepidemiology, phenotyping, vaccine effectiveness/safety, health policy assessment, and infectious disease surveillance. We have expertise in using national audits for quality improvement and developing NHS performance indicators. Our work is underpinned by an internationally recognised group of biostatistical methodologists.
+
+Our expertise in pandemic preparedness, outbreak response and infectious disease modelling is also world-leading, and has played an important role in the UK and international response to epidemics including COVID-19, Zika and Ebola. We routinely use methods and approaches taught in this course to analyse epidemiological and clinical data, forecast outbreak trajectories and model the effects of different intervention strategies.
+
+Is this the right programme for me?
+
+Medical Statistics, Epidemiology, and Health Data Science are closely related disciplines. We offer Master's degrees in each of these disciplines. Here are some of the differences in emphasis between them:
+
+MSc Health Data Science
+explores a range of machine learning techniques
+has a greater focus on computational data skills, including programming and tools for data management
+has a greater focus on professional skills training (e.g. teamwork, project management, presentation skills)
+MSc Medical Statistics
+has a greater focus on the theoretical underpinnings of the statistical methods studied
+explores study design, for both clinical trials and observational studies
+includes a more in-depth exploration of certain statistical methods (e.g. models for hierarchical data)
+MSc Epidemiology
+has a greater focus on developing the research question
+includes an in-depth exploration of study design, protocol development and conducting appropriate statistical analyses
+emphasises the ability to critically appraise studies and interpret results
+offers the opportunity to learn about concepts and techniques specific to the study of infectious diseases
+Farzaneh Farhoush, UK
+
+"LSHTM provides the perfect combination of programming, statistics and epidemiology. The course is also supported by Health Data Research UK".
+
+Structure
+
+The below structure outlines the proposed modules for this programme. Programme and module specifications provide full details about the aims and objectives of each module, what you will study and how the module is assessed.
+
+View programme specification
+View module specifications
+Structure of the year
+Term 1
+Term 2
+Term 3: Project report
+Teaching methods
+
+As well as traditional lectures followed by problem-based practical sessions, with or without computers, teaching will include:
+
+Flipped classroom approaches where students are provided with materials to read/watch independently, followed by formative assessment in class to assess understanding (e.g. via Moodle-based multiple choice questions), allowing contact time to focus on practical problem-based learning.
+
+Interactive lectorials, alternating lecture-based and hands-on practical sessions.
+
+Panel discussions and workshops, to stimulate debate particularly for current live controversies such as the ethics of algorithms.
+
+Teamwork, particularly in the team-based module and the hackathon.
+
+Opportunities to develop and practice professional skills, including a range of student-led presentations, modules which require student teams to interact with a client (someone who is not a data scientist working outside of the LSHTM who wishes to “employ” our students to address a particular research question).
+Changes to the programme
+
+LSHTM will seek to deliver this programme in accordance with the description set out on this programme page. However, there may be situations in which it is desirable or necessary for LSHTM to make changes in course provision, either before or after registration. For further information, please see our page on changes to courses.
+
+STUDENT BLOG
+Lior's honest review of studying MSc Health Data Science at LSHTM
+Monday 24 August 2026
+Fees & funding
+Fees 2027/28
+Home Full-time £15,220
+Part-time £7,610
+EU/Overseas Full-time £32,950
+Part-time £16,475
+Funding
+2027-28 NIHR Predoctoral Award (closes 19 January 2027)
+2027-28 LSHTM Next Generation Scholars (closes 2 March 2027)
+
+Sources of funding:
+
+Scholarships opportunities
+Student loans
+Finances and funding FAQs
+Entry requirements
+
+In order to be admitted to an LSHTM master's degree programme, an applicant must:
+
+hold either a first degree at Second Class Honours (2:2) standard in a relevant discipline, or a degree in medicine recognised by the UK General Medical Council (GMC) for the purposes of practising medicine in the UK, or another degree of equivalent standard awarded by an overseas institution recognised by UK ENIC or the GMC.
+
+or
+
+hold a professional qualification appropriate to the programme of study to be followed obtained by written examinations and judged by LSHTM to be equivalent to a Second Class Honours (2:2) degree or above.
+
+or
+
+have relevant professional experience or training which is judged by LSHTM to be equivalent to a Second Class Honours (2:2) degree or above.
+
+If you have not previously studied in the UK, you can check our guide to international equivalent qualifications for our master's degrees.
+
+Applicants to the MSc Health Data Science are expected to have a solid foundation in mathematics. Specifically, a prior understanding of probability and statistics, calculus, linear algebra including logarithms and exponents is required. This should have been gained to undergraduate level, either as a mathematics/statistics degree or as a substantive element of other science-based undergraduate programmes. Moreover, although not a prerequisite, familiarity with programming logic and prior experience in computer programming would be beneficial. In place of a degree, significant relevant professional experience (2-3 years) in health data science or a related field involving substantial quantitative methods may be accepted.
+
+After submitting an application, the Programme Director will email a pre-entry assessment to evaluate the applicants quantitative and programming knowledge. This assessment must be completed to move further in the application process. The 60-90 minute online assessment will review the applicant's knowledge in probability and statistics, linear algebra, functions, calculus, combinatorics and programming/programming logic (prior exposure to writing programming syntax is essential). View the previous pre-entry assessment as an example.
+
+Applicants who do not meet the minimum entry requirement, but who have relevant professional experience may still be eligible for admission. Qualifications and experience will be assessed from the application.
+
+Postgraduate Taught Admissions Policy
+Admissions FAQs
+English language requirements
+
+If English is not your first language, you will need to meet these requirements: Band B.
+
+Some applicants may be exempt if they have previously studied in English or meet other specified criteria. Please see our English language requirements for details.
+
+It is possible to apply without English language test results however the results of a test may be listed as a condition of an offer of admission.
+
+Intercalating students
+
+This option is available for in-person MSc programmes. You will need the equivalent of a bachelor's degree to undertake a master's degree. This will usually require you to have a BSc degree or have completed the first three years of your medical degree. More information on intercalating a Master's at LSHTM.
+
+Access and widening participation
+
+At LSHTM we are committed to ensuring that excellent students feel encouraged to apply for a course of study with us. We have introduced an innovative contextual admissions system that is designed to support those students who have faced the greatest barriers to their learning. More information on widening participation at LSHTM.
+
+How to apply
+
+Applications for this programme are now open for 2027/28 entry.
+
+Applications should be made online and will only be considered once you have provided all required information and supporting documentation.
+
+Please also read LSHTM's Admissions policies (pdf) prior to submitting your application.
+
+You can apply for up to two master's programmes. Make sure to list them by order of preference as consideration will be given to your top choice first.
+
+Please ensure you pay careful attention to the content of your personal statement, as we do not invite applicants to interview for this programme, so the clarity and relevance of the information you can provide is of considerable importance to us. We would like to know your experiences in the relevant field(s), your reasons for applying to our programme, what you hope to gain from the training we offer, and how you intend to use the knowledge and skills you acquired to further your career and contribute to improving health.
+
+Application fee
+
+A standard non-refundable application fee of £75 applies to all master’s, postgraduate diploma and postgraduate certificate programmes and is payable upon application submission. The application fee also applies to PG Diplomas and PG Certificates where appropriate. Income generated from the application fee is shared between scholarships and the student hardship funds.
+
+Application deadline
+
+All applicants are encouraged to apply as early as possible to ensure availability of a place and a timely decision on their application. This is particularly important for applicants with sponsorship deadlines.
+
+Closing dates for all taught face-to-face MSc, PG Diploma and PG Certificate applications for entry in the 2027/28 academic year is:
+
+Sunday 25 July 2027 at 23:59 UK time for all students requiring a Student visa
+Tuesday 31 August 2027 at 23:59 UK time for all UK, Irish and non-Student visa students.
+
+Applicants will be required to meet the conditions of their offer and provide all necessary documents by the date of their Offer of Admission.
+
+Tuition fee deposit
+
+All applicants must respond to their offer of admission within 28 days or their place will be released and the offer automatically declined. The deposit is deductible from tuition fees upon full registration with LSHTM. Applicants in receipt of a full scholarship will not be required to pay the deposit.
+
+Home students: £500 non-refundable deposit, payable within 28 days of the offer date
+Overseas students: £2,000 non-refundable deposit
+Offers made before 31 January 2027: deposit due by 1 March 2027
+Offers made from 1 February 2027 onwards: deposit due within 28 days of the offer date.
+Do you need a visa?
+
+Please visit our Visa & Immigration pages for advice and guidance.
+
+Important notice for nationals/citizens of Afghanistan, Cameroon, Myanmar or Sudan: If you require a UK student visa, the government has introduced a “visa brake”. As a result, LSHTM is currently unable to sponsor student visas for applicants from these countries.
+
+Careers
+
+Graduates from this programme enter a diverse range of positions in public health, research, NGOs, health programmes, health services, government, policy and planning.
+
+Employability
+
+On average, 90% of our master's graduates from the 2019/20-2022/23 cohorts were in employment or undertaking further studies 15 months after graduation (Graduate Outcomes Surveys, 2020-2023).
+
+Careers at LSHTM
+
+In this video, LSHTM students share why they chose public health and reflect on their studies, student experience and future career goals.
+
+Watch video
+Employers and job titles examples for this programme
+
+As a top-ranked institution for public health, our graduates' knowledge, skills and qualities are in demand in the field. Our graduates go on to various roles with a wide range of employers. Below you will find just a few of the positions and organisations that our graduates from this programme have entered:
+
+Example job titles:
+Example organisations:
+LSHTM Alumni
+
+LSHTM’s alumni community includes over 35,000 graduates across more than 190 countries. It offers a lifelong connection to LSHTM and to each other.
+
+We are proud of our global alumni network, which includes many notable members, such as:
+
+Tedros Adhanom, the Director-General of the World Health Organization (WHO), who completed his MSc in Immunology of Infectious Diseases
+Karina Rando, the Minister of Public Health in Uruguay, studied MSc Public Health
+Christopher Whitty, Chief Medical Officer for England and Chief Medical Adviser to UK Government, studied MSc Epidemiology.
+Vanessa Bradford Kerry, founder of the non-profit Seed Global Health, director of the Program in Global Public Policy and Social Change at Harvard Medical School, and Special Envoy for Climate Change and Health for the World Health Organization (WHO), studied the MSc in Health Policy, Planning and Financing
+Dhihram Tenrisau, Data Consultant & Public Health Intelligence Analyst at WHO Southeast Asia Regional Office
+
+"The MSc at LSHTM broadened my perspective beyond coding and analysis, giving me a deeper understanding of the data ecosystem and strengthening my critical thinking skills. The programme also equipped me to analyse and integrate diverse data types,...
+
+Want to learn more about our graduates' careers? Take a look at our infographics on our Graduate Careers & Destinations page.
+
+Career support - the LSHTM Careers Service provide a range of services from 1-1 appointments to events and workshops.
+Alumni blogs - did you know LSHTM has over 35,500 alumni in more than 190 countries.
+International alumni chapters - find an LSHTM network of alumni near you from our over 30 chapters.
+Apply now
+Discover more
+MSC
+Medical Statistics
+
+A quantitative programme covering statistical methods for health research, clinical studies and population health.
+
+SHORT COURSE
+Introductory Course in Epidemiology & Medical Statistics (London)
+
+An introductory course in London covering the core principles of epidemiology and medical statistics.
+
+MSC/PG DIP/PG CERT
+Epidemiology
+
+A quantitative programme investigating the distribution, causes and prevention of disease in populations available in-person or by distance learning.
+
+Apply now
+
+Programme director
+Stephane Hue
+Contact us
+More information
+Back to Top
+Visit our Facebook page
+
+Visit our Bluesky page
+
+Visit our LinkedIn page
+
+Visit our YouTube channel
+
+Visit our Instagram page
+
+Listen to our Spotify show
+Improving health worldwide
+
+London School of Hygiene & Tropical Medicine
+
+Keppel Street
+London
+WC1E 7HT
+
++44 (0)20 7636 8636
+
+Anti-slavery and human trafficking statement Jobs Support us Contact us
+Accessibility Freedom of information Cookies Privacy notices
+
+© 2026 London School of Hygiene & Tropical Medicine. All rights reserved.
+
+2 results showing

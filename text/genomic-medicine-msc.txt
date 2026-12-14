@@ -1,0 +1,321 @@
+url: https://www.genomicseducation.hee.nhs.uk/
+final: https://www.genomicseducation.hee.nhs.uk/
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 5978
+
+0 Shopping Cart £ 0.00 -->
+
+Home
+
+Education
+
+View all
+
+Bitesize genomics
+
+Clinical resources
+
+Core concepts
+
+Image library
+
+Online courses
+
+Podcasts
+
+Taught courses
+
+Teaching resources
+
+Videos
+
+Genomics glossary
+
+Genomics in healthcare
+
+Genomics in my practice
+
+Genomic Medicine Service
+
+Clinical Pathway Initiative
+
+Competency frameworks
+
+Taking a family history
+
+Rare disease education hub
+
+Cancer genomics
+
+Careers in genomics
+
+Document library
+
+GeNotes
+
+GTAC
+
+Blog
+
+News & Events
+
+News
+
+Events
+
+#GenomicsConversation
+
+About us
+
+Our remit
+
+Our work
+
+Newsletter
+
+Contact us
+
+Search
+
+Menu
+
+Delivering genomics education, training and experience for the healthcare workforce
+NHS England Genomics Education Programme
+
+experience for the healthcare workforce
+Delivering genomics education, training and
+NHS England Genomics Education Programme
+
+Learn about the impact of genomics
+
+Try our educational opportunities for health professionals. Get started below, or browse our full collection .
+
+Link to: Genomics in Pharmacy
+
+FEATURED PROFESSION
+
+Genomics in Pharmacy
+
+Find out how genomics is being applied in paediatric healthcare for the benefit of patients and families
+
+Link to: What is a rare disease?
+
+BITESIZE LEARNING
+
+What is a rare disease?
+
+Sometimes hooves equals zebras, not horses
+
+Link to: Genomics in the NHS: A Clinician's Guide to Genomic Testing for Cancer (Solid Tumours)
+
+SHORT COURSE
+
+A Clinician’s Guide to Genomic Testing for Cancer (Solid Tumours)
+
+Explore the landscape of genomic testing in the NHS through the patient pathway for cancer
+
+Subscribe
+
+Join thousands of genomics community champions! Sign up to our free monthly newsletter and find out about forthcoming courses, funding opportunities, great educational resources, and the latest news and events from the genomics community.
+
+Subscribe
+
+Link to: Genomics glossary
+
+Definition of the day
+Personalised medicine
+Medicine targeted towards an individual or group of individuals, which uses knowledge of genetic, environmental and lifestyle factors to determine suitable methods of prevention, diagnosis and treatment of disease.
+
+Latest from our blog
+
+Healthy baby hope for those affected by mitochondrial disease 26th August 2025 / by Louise Summerling
+Seven women with a high chance of passing on genetic variants that cause mitochondrial disease have given birth to eight children with no sign of the condition, following pioneering IVF treatment
+
+View more from our blog
+
+Upcoming events
+
+View all events
+
+2,400+
+
+We have funded more than 2,400 NHS staff on our Master’s programme
+
+1,000,000+
+
+Our online education has been viewed more than a million times
+
+1,300,000
+
+We work to embed genomics knowledge and skills across the NHS workforce
+
+Link to: #GenomicsConversation 2021: Genomics in Midwifery Practice
+2 , 700 +
+
+We have funded more than 2,700 NHS staff on our Master’s framework
+
+1 , 000 , 000 +
+
+Our online education has been viewed more than a million times
+
+1 , 300 , 000
+
+We are working to embed genomics in training for all NHS staff in England
+
+Latest news
+
+Dermatology joins GeNotes as 12th specialty 8th September 2025 / by Aine Kelly
+New dermatology collection covers a wide range of clinical scenarios, underpinned by extended opportunities for learning
+
+HEIs invited to bid for genomics pedagogy opportunity 27th August 2025 / by Aine Kelly
+
+New tender opens to train bioinformaticians in Python 13th June 2025 / by Aine Kelly
+
+View more news
+
+Featured videos
+
+Professor Neil Rajan on how genomics is improving outcomes for patients with a skin condition
+
+Debbie and Emma share their experiences of having the BRCA1 pathogenic variant in their family
+
+View all videos
+
+Careers in the NHS
+
+Sirisha Hesketh and colleagues discuss the role bioinformaticians play in the NHS
+
+View more films on our careers page
+
+Developing people
+
+for health and
+
+healthcare
+
+Quick LInks
+
+Genomics glossary
+
+Document library
+
+Using our content
+
+Contact us
+
+Connect With Us
+
+© Copyright HEE Genomics Education Programme
+
+Accessibility
+
+HEE Privacy Policy
+
+Scroll to top
+
+This site uses cookies. By continuing to browse the site, you are agreeing to our use of cookies.
+
+OK Learn more
+
+Cookie and Privacy Settings
+
+How we use cookies
+
+We may request cookies to be set on your device. We use cookies to let us know when you visit our websites, how you interact with us, to enrich your user experience, and to customize your relationship with our website.
+
+Click on the different category headings to find out more. You can also change some of your preferences. Note that blocking some types of cookies may impact your experience on our websites and the services we are able to offer.
+
+Essential Website Cookies
+
+These cookies are strictly necessary to provide you with services available through our website and to use some of its features.
+
+Because these cookies are strictly necessary to deliver the website, you cannot refuse them without impacting how our site functions. You can block or delete them by changing your browser settings and force blocking all cookies on this website.
+
+Google Analytics Cookies
+
+These cookies collect information that is used either in aggregate form to help us understand how our website is being used or how effective our marketing campaigns are, or to help us customize our website and application for you in order to enhance your experience.
+
+If you do not want that we track your visist to our site you can disable tracking in your browser here:
+Click to enable/disable google analytics tracking.
+
+Other external services
+
+We also use different external services like Google Webfonts, Google Maps and external Video providers. Since these providers may collect personal data like your IP address we allow you to block them here. Please be aware that this might heavily reduce the functionality and appearance of our site. Changes will take effect once you reload the page.
+
+Google Webfont Settings:
+
+Click to enable/disable google webfonts.
+
+Google Map Settings:
+
+Click to enable/disable google maps.
+
+Vimeo and Youtube video embeds:
+
+Click to enable/disable video embeds.
+
+---- links on the page ----
+{{{ data._highlightResult.post_title.value }}} {{{ data._snippetResult['content'].value }}} -> https://www.genomicseducation.hee.nhs.uk/%7B%7B%20data.permalink%20%7D%7D
+{{{ data._highlightResult.display_name.value }}} -> https://www.genomicseducation.hee.nhs.uk/%7B%7B%20data.posts_url%20%7D%7D
+0 Shopping Cart -> https://www.genomicseducation.hee.nhs.uk/basket/
+(no text) -> https://www.genomicseducation.hee.nhs.uk/
+(no text) -> https://hee.nhs.uk/
+Education -> https://www.genomicseducation.hee.nhs.uk/education/
+Bitesize genomics -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&product_cat=bitesize-genomics
+Clinical resources -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&product_cat=clinical-resources
+Core concepts -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&paged=1&product_cat=core-concepts
+Image library -> https://www.genomicseducation.hee.nhs.uk/image-library/
+Online courses -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&paged=1&product_cat=online-courses
+Podcasts -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&paged=1&product_cat=podcasts
+Taught courses -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&paged=1&product_cat=taught-courses
+Teaching resources -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&product_cat=teaching-resources
+Videos -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&paged=1&product_cat=videos
+Genomics glossary -> https://www.genomicseducation.hee.nhs.uk/glossary/
+Genomics in healthcare -> https://www.genomicseducation.hee.nhs.uk/genomics-in-healthcare/
+Genomic Medicine Service -> https://www.genomicseducation.hee.nhs.uk/supporting-the-nhs-genomic-medicine-service/
+Clinical Pathway Initiative -> https://www.genomicseducation.hee.nhs.uk/the-clinical-pathway-initiative/clinical-pathway-initiative-established-pathways/
+Competency frameworks -> https://www.genomicseducation.hee.nhs.uk/competency-frameworks/
+Taking a family history -> https://www.genomicseducation.hee.nhs.uk/taking-and-drawing-a-family-history/
+Rare disease education hub -> https://www.genomicseducation.hee.nhs.uk/rare-disease-education-hub/
+Cancer genomics -> https://www.genomicseducation.hee.nhs.uk/cancer-genomics/
+Careers in genomics -> https://www.genomicseducation.hee.nhs.uk/careers/
+Document library -> https://www.genomicseducation.hee.nhs.uk/documents/
+GeNotes -> https://www.genomicseducation.hee.nhs.uk/genotes/
+GTAC -> https://www.genomicseducation.hee.nhs.uk/about-us/gtac/
+Blog -> https://www.genomicseducation.hee.nhs.uk/blog/
+News & Events -> https://www.genomicseducation.hee.nhs.uk/news-events/
+News -> https://www.genomicseducation.hee.nhs.uk/news-articles/
+Events -> https://www.genomicseducation.hee.nhs.uk/events/
+#GenomicsConversation -> https://www.genomicseducation.hee.nhs.uk/about-us/the-genomics-conversation/
+About us -> https://www.genomicseducation.hee.nhs.uk/about-us/
+Our work -> https://www.genomicseducation.hee.nhs.uk/about-us/#ourwork
+Newsletter -> https://www.genomicseducation.hee.nhs.uk/join-our-community/
+Contact us -> https://www.genomicseducation.hee.nhs.uk/about-us/#contactus
+Search -> https://www.genomicseducation.hee.nhs.uk/?s=
+(no text) -> https://www.genomicseducation.hee.nhs.uk/about-us/the-genomics-conversation/#2024
+Link to: Genomics in Pharmacy -> https://www.genomicseducation.hee.nhs.uk/genomics-in-healthcare/genomics-in-pharmacy/
+Link to: What is a rare disease? -> https://www.genomicseducation.hee.nhs.uk/education/core-concepts/what-is-rare-disease/
+Link to: Genomics in the NHS: A Clinician's Guide to Genomic Testing for Cancer (Solid Tumours) -> https://www.genomicseducation.hee.nhs.uk/education/online-courses/genomics-in-the-nhs-a-clinicians-guide-to-genomic-testing-for-cancer-solid-tumours/
+Definition of the day Personalised medicine Medicine targeted towards an individual or group of individuals, which uses  -> https://www.genomicseducation.hee.nhs.uk/glossary/personalised-medicine/
+(no text) -> https://www.genomicseducation.hee.nhs.uk/blog/healthy-baby-hope-for-those-affected-by-mitochondrial-disease/
+Louise Summerling -> https://www.genomicseducation.hee.nhs.uk/blog/author/louise-summerlinghee-nhs-uk/
+genomics -> https://www.genomicseducation.hee.nhs.uk/glossary/genomics/
+Link to: #GenomicsConversation 2021: Genomics in Midwifery Practice -> https://www.genomicseducation.hee.nhs.uk/education/podcasts/genomics-in-midwifery/
+(no text) -> https://www.genomicseducation.hee.nhs.uk/news/dermatology-joins-genotes-as-12th-specialty/
+Aine Kelly -> https://www.genomicseducation.hee.nhs.uk/blog/author/aine-kellyhee-nhs-uk/
+(no text) -> https://www.genomicseducation.hee.nhs.uk/news/heis-invited-to-bid-for-genomics-pedagogy-opportunity/
+(no text) -> https://www.genomicseducation.hee.nhs.uk/news/new-tender-opens-to-train-bioinformaticians-in-python/
+(no text) -> https://vimeo.com/954340055
+(no text) -> https://vimeo.com/786894433
+View all videos -> https://www.genomicseducation.hee.nhs.uk/education/?swoof=1&product_cat=videos&paged=1
+(no text) -> https://vimeo.com/281775392
+Using our content -> https://www.genomicseducation.hee.nhs.uk/using-our-content/
+(no text) -> https://twitter.com/genomicsedu
+(no text) -> https://www.facebook.com/genomicsedu/
+(no text) -> https://www.linkedin.com/company/hee-genomics-education-programme
+(no text) -> https://www.youtube.com/user/GeneticsEducation
+(no text) -> https://vimeo.com/genomicsed/
+Accessibility -> https://www.genomicseducation.hee.nhs.uk/accessibility/
+HEE Privacy Policy -> https://hee.nhs.uk/about/privacy-notice

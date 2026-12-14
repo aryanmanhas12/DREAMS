@@ -1,0 +1,440 @@
+url: https://en.uj.edu.pl/en_GB/admissions
+final: https://en.uj.edu.pl/en-GB/admissions
+status: 200
+source: html
+read: 2026-12-14T15:00:11.519Z
+chars: 3014
+
+Skip to Content
+
+high contrast version
+
+A
+
+A
+
+A
+
+log in
+
+pl
+
+menu
+
+University
+
+Overview
+
+Governance
+
+Faculties and other units
+
+JU Development Strategies
+
+Projects and initiatives
+
+History
+
+Media
+
+JU awards
+
+Medical College
+
+JU in rankings
+
+Studying
+
+Study at JU
+
+Student services
+
+Academic calendar
+
+Lifelong learning
+
+Welcome to JU
+
+Glossary
+
+USOSweb
+
+Around Poland in Polish
+
+Staff
+
+Office of Human Resources
+
+International Visitors' Office
+
+Employment
+
+Staff benefits
+
+Research
+
+Doctoral Schools
+
+Małopolska Centre of Biotechnology
+
+Jagiellonian Center of Innovation
+
+Jagiellonian Centre for Experimental Therapeutics
+
+SOLARIS synchrotron
+
+Research Support Centre
+
+Centre for Brain Research
+
+Cooperation
+
+Cooperation networks
+
+Cooperation agreements
+
+Center for International Cooperation
+
+Centre for Technology Transfer CITTRU
+
+Copernicus Center
+
+School of Polish Language and Culture
+
+Admissions - Jagiellonian University
+
+Hidden
+
+University
+
+Studying
+
+Staff
+
+Research
+
+Cooperation
+
+News
+
+Events calendar
+
+Worth your while
+
+Studying in Kraków
+
+JU Research
+
+A Different View
+
+Site editors
+
+Safety and security at JU
+
+Gender Equality Plan
+
+Site editors
+
+Safety and security at JU
+
+Gender Equality Plan
+
+Jagiellonian University
+
+ul. Gołębia 24, 31-007 Kraków
+coordinates:
+50.060931, 19.932782
+
+© 2010-2026 Jagiellonian University in Kraków,
+JU Website
+
+Privacy Policy
+Cookie settings
+
+Accessibility statement
+
+Menu
+
+University
+
+Overview
+
+Governance
+
+Rector
+
+Vice-Rectors
+
+Rector's Proxies
+
+Deans
+
+Senate
+
+Chancellor
+
+Bursar
+
+University Council
+
+Research Discipline Councils
+
+Faculties and other units
+
+Faculties
+
+Medical College
+
+Administration
+
+University-wide units
+
+Libraries and archives
+
+Museums
+
+Hotels, guesthouses and dormitories
+
+JU Development Strategies
+
+Projects and initiatives
+
+Excellence Initiative - Research University
+
+DURABLE
+
+History
+
+Media
+
+Alma Mater
+
+Newsletter
+
+JU Press
+
+JU Spokesperson
+
+JU awards
+
+Honorary Doctorate
+
+Honorary Professorship
+
+Merentibus Medal
+
+Jagiellonian Laurel
+
+Hugo Kołłątaj Award
+
+Pro Arte Docendi
+
+Oświęcim Award for Human Rigths
+
+Plus Ratio Quam Vis Medal
+
+Persons of Merit
+
+Doctorate renewal
+
+Pro Auxilio Optimo
+
+Medical College
+
+JU in rankings
+
+Studying
+
+Study at JU
+
+Student services
+
+Careers Service
+
+Disability Support Service
+
+Distance Learning
+
+Student Government
+
+Student Safety
+
+JU Scholarship Funds
+
+Academic calendar
+
+Lifelong learning
+
+Centre for Academic Outreach
+
+Jagiellonian University of the Third Age
+
+Welcome to JU
+
+Glossary
+
+USOSweb
+
+Around Poland in Polish
+
+Staff
+
+Office of Human Resources
+
+JU Office of Human Resources
+
+JU MC Office of Human Resources
+
+International Visitors' Office
+
+Employment
+
+Staff benefits
+
+Staff Benefits Office
+
+Employee Capital Plans
+
+Research
+
+Doctoral Schools
+
+Małopolska Centre of Biotechnology
+
+Jagiellonian Center of Innovation
+
+Jagiellonian Centre for Experimental Therapeutics
+
+SOLARIS synchrotron
+
+Research Support Centre
+
+Office for Research
+
+Centre for Brain Research
+
+Cooperation
+
+Cooperation networks
+
+Cooperation agreements
+
+Center for International Cooperation
+
+Centre for Technology Transfer CITTRU
+
+Copernicus Center
+
+School of Polish Language and Culture
+
+---- links on the page ----
+log in -> https://en.uj.edu.pl/en/c/portal/login?p_l_id=122080&redirect=/en-GB/admissions
+pl -> https://www.uj.edu.pl/pl
+(no text) -> https://en.uj.edu.pl/en_GB
+University -> https://en.uj.edu.pl/en/about-university
+Overview -> https://en.uj.edu.pl/en/about-university/overview
+Governance -> https://en.uj.edu.pl/en/about-university/governance
+Faculties and other units -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units
+JU Development Strategies -> https://en.uj.edu.pl/en/about-university/development-strategy
+Projects and initiatives -> https://en.uj.edu.pl/en/about-university/projects-and-initiatives
+History -> https://en.uj.edu.pl/en/about-university/history
+Media -> https://en.uj.edu.pl/en/about-university/media
+JU awards -> https://en.uj.edu.pl/en/about-university/ju-awards
+Medical College -> https://cm-uj.krakow.pl/home-page/
+JU in rankings -> https://en.uj.edu.pl/en/about-university/ju-in-rankings
+Studying -> https://en.uj.edu.pl/en/studying
+Study at JU -> https://studia.uj.edu.pl/en_GB/
+Student services -> https://en.uj.edu.pl/en/studying/student-services
+Academic calendar -> https://internationalstudents.uj.edu.pl/en_GB/studenci/kalendarz-akademicki
+Lifelong learning -> https://en.uj.edu.pl/en/studying/lifelong-learning
+Welcome to JU -> https://welcome.uj.edu.pl/en_GB/
+Glossary -> https://en.uj.edu.pl/en/studying/glossary
+USOSweb -> https://www.usosweb.uj.edu.pl/kontroler.php?_action=actionx:news/default%28%29&lang=2
+Around Poland in Polish -> https://en.uj.edu.pl/en/studying/around-poland-in-polish
+Staff -> https://en.uj.edu.pl/en/staff
+Office of Human Resources -> https://en.uj.edu.pl/en/staff/office-of-human-resources
+International Visitors' Office -> http://www.international.iro.uj.edu.pl/
+Employment -> https://en.uj.edu.pl/en/staff/employment
+Staff benefits -> https://en.uj.edu.pl/en/staff/staff-benefits
+Research -> https://en.uj.edu.pl/en/research
+Doctoral Schools -> https://phd.uj.edu.pl/en_GB/
+Małopolska Centre of Biotechnology -> https://mcb.uj.edu.pl/en_GB/
+Jagiellonian Center of Innovation -> https://www.jagiellonskiecentruminnowacji.pl/en/
+Jagiellonian Centre for Experimental Therapeutics -> http://jcet.eu/new_en/
+SOLARIS synchrotron -> https://synchrotron.uj.edu.pl/en_GB/
+Research Support Centre -> https://en.uj.edu.pl/en/research/centre
+Centre for Brain Research -> https://cbm.uj.edu.pl/
+Cooperation -> https://en.uj.edu.pl/en/international-cooperation
+Cooperation networks -> https://en.uj.edu.pl/en/international-cooperation/networks
+Cooperation agreements -> https://dwm.uj.edu.pl/en_GB/wymiana-bilateralna
+Center for International Cooperation -> https://cwm.uj.edu.pl/en_GB/start
+Centre for Technology Transfer CITTRU -> https://www.sciencemarket.pl/?lang=en
+Copernicus Center -> https://ckbi.uj.edu.pl/pl
+School of Polish Language and Culture -> https://plschool.uj.edu.pl/en_GB/
+(no text) -> https://en.uj.edu.pl/
+News -> https://en.uj.edu.pl/en/news
+Events calendar -> https://en.uj.edu.pl/en/events-calendar
+Worth your while -> https://en.uj.edu.pl/en/worth-your-while
+Studying in Kraków -> https://en.uj.edu.pl/en/studying-in-krakow
+JU Research -> https://en.uj.edu.pl/en/ju-research
+A Different View -> https://en.uj.edu.pl/en/a-different-view
+Site editors -> https://en.uj.edu.pl/en/site-editors
+Safety and security at JU -> https://emergency.uj.edu.pl/en_GB/
+Gender Equality Plan -> https://rowni.uj.edu.pl/en_GB/
+Jagiellonian University -> https://en.uj.edu.pl/en/start
+50.060931, 19.932782 -> https://www.google.pl/maps/place/50%C2%B003
+(no text) -> https://id.uj.edu.pl/
+(no text) -> https://www.una-europa.eu/
+(no text) -> https://international.iro.uj.edu.pl/en_GB/hr-excellence-in-research
+Privacy Policy -> https://portal.uj.edu.pl/polityka-prywatnosci
+Accessibility statement -> https://wcag.uj.edu.pl/en_GB/lista/-/journal_content/com_liferay_journal_content_web_portlet_JournalContentPortlet_INSTANCE_DuU7E3djxFwe/16167284/56823763
+Rector -> https://en.uj.edu.pl/en/about-university/governance/rector
+Vice-Rectors -> https://en.uj.edu.pl/en/about-university/governance/vice-rectors
+Rector's Proxies -> https://en.uj.edu.pl/en/about-university/governance/rector-s-proxies
+Deans -> https://en.uj.edu.pl/en/about-university/governance/deans
+Senate -> https://en.uj.edu.pl/en/about-university/governance/senate
+Chancellor -> https://en.uj.edu.pl/en/about-university/governance/chancellor
+Bursar -> https://en.uj.edu.pl/en/about-university/governance/bursar
+University Council -> https://en.uj.edu.pl/en/about-university/governance/university-council
+Research Discipline Councils -> https://cwn.uj.edu.pl/en_GB/dyscypliny-naukowe/rady-dyscyplin-na-uj/rady
+Faculties -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units/faculties
+Administration -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units/administration
+University-wide units -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units/university-wide-units
+Libraries and archives -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units/libraries
+Museums -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units/museums
+Hotels, guesthouses and dormitories -> https://en.uj.edu.pl/en/about-university/faculties-and-other-units/hotels
+Excellence Initiative - Research University -> https://id.uj.edu.pl/en_GB/start
+DURABLE -> https://en.uj.edu.pl/en/about-university/projects-and-investments/durable
+Alma Mater -> http://www.almamater.uj.edu.pl/
+Newsletter -> https://en.uj.edu.pl/en/about-university/media/newsletter
+JU Press -> http://www.wuj.pl/page,art,artid,2602,strona,About_Us.html
+JU Spokesperson -> https://en.uj.edu.pl/en/about-university/media/ju-spokesperson
+Honorary Doctorate -> https://en.uj.edu.pl/en/about-university/ju-awards/honorary-doctorate
+Honorary Professorship -> https://en.uj.edu.pl/en/about-university/ju-awards/honorary-professorship
+Merentibus Medal -> https://en.uj.edu.pl/en/about-university/ju-awards/merentibus
+Jagiellonian Laurel -> https://en.uj.edu.pl/en/about-university/ju-awards/jagiellonian-laurel
+Hugo Kołłątaj Award -> https://en.uj.edu.pl/en/about-university/ju-awards/kollataj
+Pro Arte Docendi -> https://en.uj.edu.pl/en/about-university/ju-awards/pro-arte
+Oświęcim Award for Human Rigths -> https://en.uj.edu.pl/en/about-university/ju-awards/oswiecim
+Plus Ratio Quam Vis Medal -> https://en.uj.edu.pl/en/about-university/ju-awards/plus-ratio
+Persons of Merit -> https://en.uj.edu.pl/en/about-university/ju-awards/persons-of-merit
+Doctorate renewal -> https://en.uj.edu.pl/en/about-university/ju-awards/doctorate-renewal
+Pro Auxilio Optimo -> https://en.uj.edu.pl/en/about-university/ju-awards/pro-auxilio-optimo
+Careers Service -> https://en.uj.edu.pl/en/studying/student-services/careers-service
+Disability Support Service -> http://www.don.uj.edu.pl/en_GB/bon/o-biurze
+Distance Learning -> https://en.uj.edu.pl/en/studying/student-services/distance-learning
+Student Government -> https://en.uj.edu.pl/en/studying/student-services/government
+Student Safety -> https://en.uj.edu.pl/en/studying/student-services/safety
+JU Scholarship Funds -> https://en.uj.edu.pl/en/studying/student-services/funds
+Centre for Academic Outreach -> http://www.wszechnica.uj.pl/en/
+Jagiellonian University of the Third Age -> https://en.uj.edu.pl/en/studying/lifelong-learning/juta
+JU Office of Human Resources -> https://en.uj.edu.pl/en/staff/office-of-human-resources/ju
+JU MC Office of Human Resources -> https://en.uj.edu.pl/en/staff/office-of-human-resources/jumc
+Staff Benefits Office -> https://en.uj.edu.pl/en/staff/staff-benefits/office
+Employee Capital Plans -> https://en.uj.edu.pl/en/staff/staff-benefits/employee-capital-plans
+Office for Research -> https://en.uj.edu.pl/en/research/office/ju
+(no text) -> https://international.iro.uj.edu.pl/
+(no text) -> https://coara.eu/
+(no text) -> https://en.uj.edu.pl/en_GB/about-university/projects-and-initiatives
+(no text) -> https://hrs4r.uj.edu.pl/
+(no text) -> https://www.uj.edu.pl/uniwersytet/projekty-inwestycje
