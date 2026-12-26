@@ -263,16 +263,20 @@ window.DB.study = [
     stages: ["grad", "pg"], funding: "partial",
     money: "≈ $65,000 · Yale gives need- and merit-based aid to internationals",
     duration: "2 years (advanced-standing 1 year for physicians)",
-    window: "Opens in September; the deadline for fall 2027 entry is 15 December 2026",
+    window: "The deadline for fall 2027 entry was 15 December 2026. Applications for fall 2028 should open in September 2027",
     deadlineMonths: [9, 10, 11, 12],
     closes: "2026-12-15",
     url: "https://ysph.yale.edu/admissions-financial-aid/",
     why: "Yale offers advanced standing to applicants who already hold a medical degree, compressing the MPH to one year. Its Social & Behavioral Sciences track is where mental health, stigma and health behaviour actually live.",
-    reqs: ["MBBS qualifies for advanced standing consideration", "TOEFL 100", "GRE optional"],
+    reqs: [
+      "MBBS qualifies for advanced standing consideration",
+      "TOEFL 100",
+      "GRE waived; a short quantitative statement takes its place"
+    ],
     steps: [
       "Explicitly request advanced-standing consideration in your application. It is not automatic.",
-      "Apply through SOPHAS by the January deadline.",
-      "Yale's funding for internationals is real but need-blind admission is not — apply for aid at the same time, never after."
+      "Apply through SOPHAS by the programme's deadline, which was 15 December for fall 2027 entry.",
+      "Yale's funding for internationals is real but need-blind admission is not. Apply for aid at the same time, never after."
     ],
     indiaSpecific: false, competitiveness: "high", workExp: 0
   },
@@ -715,6 +719,7 @@ window.DB.study = [
     duration: "1 year full-time",
     window: "For August 2027 entry the school takes applications from 1 August to 15 December 2026. Some programmes close sooner (12 and 15 November 2026 both appear on its page), so check your course's own date",
     deadlineMonths: [8, 9, 10, 11, 12],
+    closes: "2026-12-15",
     url: "https://sph.nus.edu.sg/",
     why: "A top-ten global university three and a half hours from Delhi, in a country where the food, climate and Indian community make the transition close to frictionless. If cold weather or distance from family is a real constraint for you, Singapore solves both without lowering the ceiling.",
     reqs: ["MBBS with good standing", "IELTS 6.5 / TOEFL 90", "Some tracks prefer clinical experience"],

@@ -7,6 +7,7 @@
    and only the pages that moved need a human.
 
    fetchPage(url)  → { status, final, src, blocked, chars, title, text, links, error }
+   isGone(title, text) → true when the page itself says it is not there
    signals(text)   → the signal lines, in page order
    diff(a, b)      → { added, removed } between two signal lists
 
@@ -45,6 +46,20 @@ function linksOf(html, base) {
     if (out.length >= 400) break;
   }
   return out;
+}
+
+/* A page that says it is not there. Many sites serve their own "not found"
+   page with status 200, or behind a bot wall that answers 403, so judging by
+   status alone reported "0 dead" in December 2026 while four official links
+   (JHU, AAMC, icddr,b, OIST) opened a page saying "not found". A long line
+   counts only on a short page, because a real page may mention a broken link
+   somewhere; a line that is nothing but the phrase counts on any page. */
+const GONE = /\bpage (?:not (?:found|available)|(?:is |was |has been |you[^.]{0,60} (?:is |has been |was )?)(?:not available|no longer|removed|not found|deleted)|(?:is |was )?no longer (?:available|exists?))|\bpage you[^.]{0,60}(?:can(?:'|’)?t be found|cannot be found|could not be found|does(?: not|n(?:'|’)t) exist|has been removed|is no longer|no longer exists)|\brequested page (?:can(?:'|’)?t|cannot|could not) be found|\b404\s*[-–—:]?\s*(?:error|not found|page not found|file or directory not found)|\berror\s*404\b|\bseite (?:wurde )?nicht gefunden|\bpage introuvable/i;
+function isGone(title, text) {
+  if (GONE.test(title || "") || /^\s*404\b|\bnot found\b/i.test(title || "")) return true;
+  const t = String(text || ""), size = t.replace(/\s+/g, " ").length;
+  return t.split("\n").map((l) => l.replace(/\s+/g, " ").trim())
+    .some((l) => l && GONE.test(l) && (l.length <= 60 || (l.length <= 320 && size < 4000)));
 }
 
 async function get(url, headers, ms) {
@@ -142,4 +157,4 @@ function diff(before, after) {
   };
 }
 
-module.exports = { fetchPage, viaReader, signals, diff, norm, hasDates, htmlToText, linksOf };
+module.exports = { fetchPage, viaReader, isGone, signals, diff, norm, hasDates, htmlToText, linksOf };

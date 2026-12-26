@@ -15,7 +15,7 @@
    skipList mentions as often as the entry itself. */
 
 const { load, urgencyFor, tierOf, locate, entrySpan } = require("./lib/data");
-const { latestSweep, loadSnapshots, makeState } = require("./lib/sweep");
+const { latestSweep, loadSnapshots, makeState, pagesFor, usable } = require("./lib/sweep");
 
 const args = process.argv.slice(2);
 const full = args.includes("--full");
@@ -55,12 +55,14 @@ for (const i of hits.slice(0, 12)) {
     if (imp) console.log(`    impact: ${imp.odds || ""}${imp.note ? " — " + imp.note.slice(0, 140) + (imp.note.length > 140 ? "…" : "") : ""}`);
     const ps = pageState(i);
     if (ps.page) {
-      const tag = { dead: "LINK DEAD", unreadable: "unreadable by the sweep", changed: "CHANGED since verified", same: "unchanged since verified", new: "no baseline yet" }[ps.state];
+      const since = ps.base && ps.base.verified ? `since it was verified in ${ps.base.verified}` : "since its baseline (never verified)";
+      const tag = { dead: ps.page.gone ? "LINK DEAD: the page says not found" : "LINK DEAD", unreadable: "unreadable by the sweep", changed: `CHANGED ${since}`, same: `unchanged ${since}`, new: "no baseline yet" }[ps.state];
       console.log(`    page (sweep ${sweep.when.slice(0, 10)}): ${ps.page.status} ${tag}`);
+      pagesFor(sweep, i).extra.forEach((x) => console.log(`      also read (tools/reads.txt): ${x.url}  ${usable(x) ? (x.lines || []).length + " lines" : "unreadable"}`));
       if (ps.state === "changed") {
         ps.diff.removed.forEach((l) => console.log(`      - ${l.slice(0, 160)}`));
         ps.diff.added.forEach((l) => console.log(`      + ${l.slice(0, 160)}`));
-      } else (ps.page.lines || []).slice(0, full ? 40 : 8).forEach((l) => console.log(`      · ${l.slice(0, 160)}`));
+      } else (ps.lines || []).slice(0, full ? 40 : 8).forEach((l) => console.log(`      · ${l.slice(0, 160)}`));
     }
   }
   if (full) {

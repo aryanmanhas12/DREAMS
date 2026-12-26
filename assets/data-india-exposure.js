@@ -56,8 +56,9 @@ window.DB.funding.push(
     stages: ["intern", "grad"], funding: "stipend",
     money: "₹23,000 a month for the length of the fellowship",
     duration: "About ten months: a month of training from mid-June, then work with your MP from the Monsoon session to the end of the following Budget session",
-    window: "Applications open in December, with an online test in January and interviews after it; results by the end of March. The 2026-27 round is closed",
-    deadlineMonths: [12, 1],
+    window: "The 2027–28 round closed on 19 December 2026. Its online test is on Sunday 3 January 2027, with interviews after it. The next applications should open in December 2027",
+    deadlineMonths: [12],
+    closes: "2026-12-19",
     url: "https://prsindia.org/lamp",
     checked: "2026-10",
     why: "A year on the other side of health policy: the questions, debates and bills that decide what a district hospital gets. LAMP Fellows work full time for one MP, researching parliamentary questions, debates and private members' bills, and spend the gaps between sessions in workshops with policy experts and on field visits. For a doctor heading towards public health or health policy, it is first-hand evidence of how decisions are made.",
@@ -65,12 +66,12 @@ window.DB.funding.push(
       "25 years of age or below",
       "At least a bachelor's degree in any discipline, so a finished MBBS counts",
       "Indian citizens only",
-      "Two essays with the application: a statement of purpose and an analysis of one policy issue"
+      "Two essays of up to 500 words and four short answers of up to 100 words, in your own words: PRS rejects answers written with AI"
     ],
     steps: [
       "Check your age against the limit of 25 first. A doctor who started MBBS at 18 finishes internship at about 23 or 24, so the window is short.",
       "Draft the policy essay on a health issue you know from the wards, such as drug pricing or the shortage of specialists in district hospitals.",
-      "Apply when the form opens in December, and prepare for the January online test by reading PRS's own bill summaries.",
+      "Apply when the form opens in December. The last round took applications until the 19th and held its online test on the first Sunday of January. Prepare by reading PRS's own bill summaries.",
       "Treat it as a deliberate year out before PG: the fellowship is full time and you cannot hold other academic or professional work alongside it."
     ],
     zeroCost: false, indiaSpecific: true, competitiveness: "high", workExp: 0
@@ -166,7 +167,7 @@ window.DB.research.push(
     stages: ["clin"], funding: "stipend",
     money: "₹35,000 consolidated for the internship. IISc does not provide a hostel room, so budget for your own stay in Bengaluru",
     duration: "4 to 8 weeks, taken once between mid-May and December, timed with your IISc supervisor",
-    window: "The 2026 round closed on 10 April 2026, with selections by mid-May. The 2027 dates are not out yet; if the cycle repeats, the call comes around March",
+    window: "The 2026 round closed on 10 April, with selections by mid-May. The 2027 call was not on the page in December 2026; if the cycle repeats, it comes around March",
     deadlineMonths: [3, 4],
     url: "https://org.iisc.ac.in/mbbs-mph-internship_homepage/",
     checked: "2026-10",

@@ -12,7 +12,8 @@
    with what it said when the entry was last verified (tools/snapshots.json).
    A page that has not moved needs no work, so the list is only:
 
-     LINKS       the official URL is dead (404 or 410)
+     LINKS       the official URL is dead (404, 410, or a page that says
+                 "not found" while answering 200)
      CHANGED     the page's dates, money or eligibility lines moved: the diff
                  is printed, so most can be judged without opening the page
      ACT NOW     tier 1-2, badge open or opening soon, and not verified
@@ -59,9 +60,10 @@ const snaps = loadSnapshots();
 const pageState = makeState(fresh ? sweep : null, snaps);
 const st = (i) => pageState(i).state;
 // A page with no deadline, money or eligibility lines (usually a homepage)
-// proves nothing by staying the same, so it never counts as verified.
-const informative = (i) => ((snaps[i.id] || {}).lines || []).length > 0;
-const unchangedVerified = (i) => st(i) === "same" && !!(snaps[i.id] || {}).verified && informative(i);
+// proves nothing by staying the same, so it never counts as verified; the
+// pages tools/reads.txt lists for the entry count along with its own.
+const unchangedVerified = (i) => !!pageState(i).confirmed;
+const nothingToTrack = (i) => ["same", "new", "changed"].includes(st(i)) && !(pageState(i).lines || []).length;
 const done = (i) => (!!i.checked && i.checked >= lastMonth) || unchangedVerified(i);
 
 /* ── dates written in window text ──
@@ -131,6 +133,30 @@ const passedNote = (i) => {
     : `"${p}" has already passed this month; if it was the close, drop this month from deadlineMonths`;
 };
 
+/* A window that names ONE dated closing day still ahead can carry it as
+   closes=, which shuts the badge on that day instead of at the end of the
+   month: the Chevening and Knight-Hennessy failure, fixed at the source. Only
+   the clause the date sits in is read ("interviews 20–21 January" after
+   "closes 15 November," is not a close), and the day must fall in the last
+   month of an open run, which is what urgency() requires of closes. */
+function closesHint(i) {
+  if (i.closes || i.noOpenCall || !(i.deadlineMonths || []).length) return null;
+  const hits = [];
+  const re = new RegExp(`\\b(\\d{1,2})(?:st|nd|rd|th)?\\s+${MRE}\\.?,?\\s+(\\d{4})\\b`, "gi");
+  for (const m of String(i.window || "").matchAll(re)) {
+    const d = new Date(+m[3], mon(m[2]), +m[1]);
+    if (d < today) continue;
+    const clause = String(i.window).slice(Math.max(0, m.index - 48), m.index).split(/[.;,(]/).pop();
+    if (/\b(from|between|opens?|opened|starts?|started|runs?|begins?)\s+$/i.test(clause)) continue;
+    if (/\b(close[sd]?|closing|deadline|due|until|by|ends?|last date|to)\b/i.test(clause)) hits.push({ d, s: m[0].trim() });
+  }
+  if (hits.length !== 1) return null;
+  const { d, s } = hits[0], mo = d.getMonth() + 1, dm = i.deadlineMonths;
+  if (!dm.includes(mo) || dm.includes((mo % 12) + 1)) return null;
+  const iso = `${d.getFullYear()}-${String(mo).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+  return `the window names one closing day, ${s}: if that is the official last day, add closes=${iso} so the badge shuts on it`;
+}
+
 /* ── the lists ── */
 const byTierThenAge = (a, b) => tier(a) - tier(b) || String(a.checked || "").localeCompare(String(b.checked || "")) || a.id.localeCompare(b.id);
 const listed = new Set();
@@ -158,7 +184,7 @@ const say = (s = "") => lines.push(s);
 const cut = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
 const pageNote = (i) => {
   const p = pageState(i);
-  if (p.state === "dead") return `${p.page.status} at ${p.page.url}`;
+  if (p.state === "dead") return `${p.page.gone && p.page.status !== 404 ? `answers ${p.page.status} but the page says "not found"` : p.page.status} at ${p.page.url}`;
   if (p.state === "unreadable") return `page unreadable (${p.page.status || p.page.error || "?"}): check it in a browser`;
   return null;
 };
@@ -172,6 +198,8 @@ const row = (i, note) => {
   const ps = st(i);
   say(`  T${tier(i)} ${i.id.padEnd(28)} ${cut(i.name, 46).padEnd(46)} ${LABEL[urgency(i)].padEnd(10)} ${i.checked ? "checked " + i.checked : "never checked"}${ps !== "none" && ps !== "same" ? "  · " + PAGE[ps] : ""}`);
   if (note) say(`       ! ${note}`);
+  const hint = ["open", "soon"].includes(urgency(i)) && closesHint(i);
+  if (hint) say(`       ! ${hint}`);
   say(`       ${cut(String(i.window || "-"), 150)}`);
   diffLines(i).forEach((l) => say(`         ${l}`));
   say(`       ${i.url}   ${at.file}:${at.line}`);
@@ -197,18 +225,18 @@ else {
   // earlier month (or two weeks old) has not seen this month's calls open.
   if (sweepAge > 14 || sweep.when.slice(0, 7) !== thisMonth)
     say(`! This sweep is ${sweepAge} days old (${sweep.when.slice(0, 10)}), from before this month's calls opened. A publish to main that touches data or tools starts a fresh one; making main the repository's default branch also turns on the 1st-and-15th schedule.`);
-  say(`Sweep of ${sweep.when.slice(0, 10)}: ${items.length - count("unreadable") - count("none")} pages read · ${items.filter(unchangedVerified).length} unchanged since verified, nothing to do · ${count("changed")} changed · ${count("dead")} dead · ${count("unreadable")} unreadable · ${count("new")} not yet baselined · ${items.filter((i) => ["same", "new", "changed"].includes(st(i)) && !(pageState(i).page.lines || []).length).length} with nothing to track (--all lists them)`);
+  say(`Sweep of ${sweep.when.slice(0, 10)}: ${items.length - count("unreadable") - count("none")} pages read · ${items.filter(unchangedVerified).length} unchanged since verified, nothing to do · ${count("changed")} changed · ${count("dead")} dead · ${count("unreadable")} unreadable · ${count("new")} not yet baselined · ${items.filter(nothingToTrack).length} with nothing to track (--all lists them)`);
 }
 
-section("LINKS", "The official URL answers 404 or 410. Find the programme's new page and set url= with tools/set.js.", dead);
+section("LINKS", "The official URL answers 404 or 410, or opens a page that says it is not there. Find the programme's new page and set url= with tools/set.js.", dead);
 section("CHANGED", "The page's dates, money or eligibility lines moved since the entry was verified. Read the diff; fix the entry if it matters, then stamp it (or stamp --accept if the change is irrelevant).", changed);
 section("ACT NOW", "Tier 1–2, the badge says open or opening soon, and nobody has verified it recently. Read the official page.", actNow, actNowAll.filter(done).length + " done");
 section("STALE", "The window describes a round that is over. Rewrite it to the next round, or set nocall=true.", stale, staleAll.filter(done).length + " done");
 section("NO CALL", "Marked noOpenCall. If a call has reopened, set real months and nocall=false.", noCall, noCallAll.filter(done).length + " done");
 section("OLDEST", `Not verified since ${sixAgo} or never, and the page has not confirmed it. Highest tier first; work down as time allows.`, old);
-const vague = fresh ? items.filter((i) => ["same", "new", "changed"].includes(st(i)) && !(pageState(i).page.lines || []).length) : [];
+const vague = fresh ? items.filter(nothingToTrack) : [];
 if (fresh && showAll) {
-  say(""); say(`LINKS WITH NOTHING TO TRACK — ${vague.length}  (the page states no date, amount or eligibility: point url= at the page that does)`);
+  say(""); say(`LINKS WITH NOTHING TO TRACK — ${vague.length}  (the page states no date, amount or eligibility: point url= at the page that does, or list that page in tools/reads.txt)`);
   vague.sort(byTierThenAge).forEach((i) => say(`  T${tier(i)} ${i.id.padEnd(28)} ${i.url}`));
   const unread = items.filter((i) => st(i) === "unreadable" && !listed.has(i.id));
   say(""); say(`UNREADABLE BY THE SWEEP — ${unread.length}  (bot walls and geo-blocks: these need a browser when they come up)`);

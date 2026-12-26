@@ -157,7 +157,7 @@ window.DB.funding = [
     type: "scholarship", country: "UK", city: "Cambridge",
     fields: ["pubhealth", "global", "neuro", "genomics", "compbio"],
     stages: ["grad", "pg"], funding: "full",
-    money: "The University fee, a maintenance allowance of £23,152 a year at the 2026-27 rate, visa and health-surcharge costs, £750 to £4,000 for conferences and courses, and a child allowance. Nothing for a partner",
+    money: "The University fee, a maintenance allowance of £23,152 a year at the 2026-27 rate, visa and health-surcharge costs, £750 to £5,000 for conferences and courses, and a child allowance of up to £12,793 for one child or £18,244 for two or more. Nothing for a partner",
     duration: "Full length of an MPhil or PhD",
     window: "Entry 2027/28. The funding deadline is your course's, so check the course directory: the 8 December 2026 deadline has passed, and courses with the Wednesday 6 January 2027 deadline (11:59pm UK time) are still open. Everyone hears by 8 March whether they go forward; panels meet on 22–23 March and offers go out by early April 2027",
     deadlineMonths: [9, 10, 11, 12, 1],
@@ -337,18 +337,24 @@ window.DB.funding = [
     org: "Narotam Sekhsaria Foundation",
     type: "scholarship", country: "Any", city: "Any",
     fields: ["pubhealth", "global", "neuro", "biochem", "psych"],
-    stages: ["grad", "pg"], funding: "partial",
-    money: "Interest-free loan of up to ₹20 lakh, repayable over 5 years after you start earning",
-    duration: "Postgraduate study abroad, any discipline",
-    window: "Opens Jan · closes late March/April",
-    deadlineMonths: [1, 2, 3, 4],
-    url: "https://www.nsfoundation.co.in/",
-    why: "The largest interest-free loan scholarship open to Indians in any discipline, medicine included. Selection is by a genuinely rigorous interview rather than by marks alone, which favours people with an actual story.",
-    reqs: ["Indian citizen under 30", "First-class graduate degree", "Applying to a postgraduate course abroad"],
+    stages: ["intern", "grad", "pg"], funding: "partial",
+    money: "Interest-free loan; repayment starts one year after the course ends. ₹500 application fee, non-refundable. The application page does not state the amount, so ask before you budget around it",
+    duration: "Postgraduate study in India or abroad, any discipline",
+    window: "Opens on 4 January and closes on 15 March 2027, for courses starting from fall 2027. Interviews run between April and June, and scholars attend an orientation in Mumbai in July",
+    deadlineMonths: [1, 2, 3],
+    closes: "2027-03-15",
+    url: "https://pg.nsfoundation.co.in/application-process/",
+    why: "An interest-free loan scholarship open to Indians in any discipline, medicine included, for postgraduate study in India or abroad. Selection ends in an interview rather than resting on marks alone, which favours people with an actual story.",
+    reqs: [
+      "Indian national living in India",
+      "Under 30 on 31 January 2027",
+      "A degree, or in the final year of one",
+      "Postgraduate study in India or abroad starting from fall 2027"
+    ],
     steps: [
-      "Apply in January; interviews happen in Mumbai around May.",
+      "Apply between 4 January and 15 March 2027. The first stage asks for no documents, so there is no reason to leave it to the last week.",
       "The interview panel probes whether you have thought your plan through. Come with specifics.",
-      "This stacks with partial university funding. Most awardees combine several sources."
+      "Ask the foundation how the loan combines with partial university funding before you rely on both."
     ],
     indiaSpecific: true, competitiveness: "medium", workExp: 0
   },

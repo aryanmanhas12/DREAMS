@@ -84,7 +84,7 @@ window.DB.impact = {
   "karolinska-msc":    { t: 2, odds: "~20 %", effort: "20 hrs", note: "The institution that awards the Nobel Prize in Medicine. One national deadline in mid-January and no late round at all." },
   "usmle":             { t: 2, odds: "~55 % IMG match rate overall; higher in psychiatry", effort: "2–3 years and ₹4–6 lakh", note: "The best-paid clinical route out of India, and US psychiatry residency includes protected research time." },
   "jn-tata":           { t: 2, odds: "~15 %", effort: "15 hrs plus an interview", note: "Interest-free, over a century old, open to medicine, and you do not need an admission offer to apply." },
-  "narotam":           { t: 2, odds: "~10 %", effort: "20 hrs plus interview", note: "The largest interest-free loan scholarship open to Indians in any discipline." },
+  "narotam":           { t: 2, odds: "~10 %", effort: "20 hrs plus interview", note: "An interest-free loan open to Indians in any discipline, for study in India or abroad. Repayment starts a year after the course ends." },
   "kc-mahindra":       { t: 2, odds: "~15 %", effort: "15 hrs plus interview", note: "Open to medicine, unlike Inlaks, and stacks freely with partial university funding." },
   "inlaks":            { t: 2, odds: "~3 %", effort: "25 hrs", note: "Enormous money, but read the exclusions first — medicine is excluded and the boundary with social-science public health is where applications live or die." },
   "conf-neuro":        { t: 2, odds: "Abstract acceptance is high; travel awards moderate", effort: "20 hrs on the abstract", note: "IBRO funds neuroscientists from low- and middle-income countries specifically, and the schemes are chronically under-applied." },

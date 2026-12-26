@@ -23,7 +23,6 @@ turkiye-burslari https://turkiyeburslari.gov.tr/calendar
 gks-korea https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3
 gks-korea https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab4
 tdr-clinical-leadership https://tdr.who.int/home/our-work/strengthening-research-capacity/clinical-research-and-development-fellowship
-tdr-clinical-leadership https://tdr.who.int/home/calls
 stipendium-hungaricum https://stipendiumhungaricum.hu/apply/
 takemi-harvard https://hsph.harvard.edu/fellowship-special-program/takemi/apply-to-the-program/
 yale-mph https://ysph.yale.edu/admissions-financial-aid/master-in-public-health-admissions/apply-to-yale-school-of-public-health/
@@ -34,3 +33,9 @@ tigp-academia-sinica https://tigp.sinica.edu.tw/pages/3096
 jncasr-srfp https://www.jncasr.ac.in/fandeprogrammes
 prs-lamp https://prsindia.org/lamp/how-to-apply
 lshtm-mph https://www.lshtm.ac.uk/study/courses/masters-degrees/public-health
+iarc-summer-school https://training.iarc.who.int/summer-school-in-lyon-calls
+iarc-summer-school https://training.iarc.who.int/faq/iarc-summer-school-faq
+germany-approbation https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/berufsanerkennung-heilberufe.html
+erasmus-mundus https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships
+erasmus-mundus https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/erasmus-mundus-joint-masters-scholarships
+ista-phd https://ista.ac.at/de/ausbildung/graduate-school/

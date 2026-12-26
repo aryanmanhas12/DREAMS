@@ -11,8 +11,11 @@
    tools/reads.txt lists extra pages to read on the same run, one
    "<id> <url>" per line: the timeline, admissions or funding page behind a
    hub link, which is where the dates usually are. They are saved as
-   text/<id>~1.txt and so on, and their signal lines go in latest.json under
-   "extra".
+   text/<id>~1.txt and so on, their signal lines go in latest.json under
+   "extra", and the recheck compares them along with the entry's own page.
+
+   A page that says "not found" is recorded as gone whatever its status, and
+   counted as a dead link.
 
    You rarely run this by hand. .github/workflows/recheck.yml runs it on the
    1st and 15th of every month and pushes the result to the `recheck` branch,
@@ -29,7 +32,7 @@ const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
 const { load } = require("./lib/data");
-const { fetchPage, viaReader, signals } = require("./lib/page");
+const { fetchPage, viaReader, isGone, signals } = require("./lib/page");
 
 const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(n); return i === -1 ? null : args[i + 1]; };
@@ -107,9 +110,13 @@ async function sweep(outDir, only, keepText) {
   for (const i of list) {
     const p = pages[i.id];
     const lines = signals(p.text);
+    // The wall's own title ("Just a moment...") says nothing about the page
+    // the reader then fetched behind it.
+    const title = p.blocked && p.src === "reader" ? "" : p.title;
     const rec = {
-      url: i.url, status: p.status, final: p.final, src: p.src, chars: p.chars, title: p.title,
-      error: p.error || undefined, readable: p.chars >= 400 && !(p.blocked && p.src === "html"), lines
+      url: i.url, status: p.status, final: p.final, src: p.src, chars: p.chars, title,
+      error: p.error || undefined, readable: p.chars >= 400 && !(p.blocked && p.src === "html"),
+      gone: isGone(title, p.text) || undefined, lines
     };
     if (i.extra) out.extra[i.id] = { label: i.label, ...rec };
     else out.pages[i.id] = rec;
@@ -118,10 +125,14 @@ async function sweep(outDir, only, keepText) {
   fs.writeFileSync(path.join(outDir, "latest.json"), JSON.stringify(out, null, 1) + "\n");
 
   const v = Object.values(out.pages), x = Object.values(out.extra);
-  const dead = v.filter((p) => p.status === 404 || p.status === 410).length;
+  const dead = v.filter((p) => p.status === 404 || p.status === 410 || p.gone).length;
   console.log(`✓ swept ${v.length} official pages in ${Math.round((Date.now() - t0) / 1000)}s: ${v.filter((p) => p.readable).length} readable, ` +
     `${v.filter((p) => !p.readable).length} unreadable, ${dead} dead → ${path.join(outDir, "latest.json")}`);
-  if (x.length) console.log(`✓ and ${x.length} extra pages from tools/reads.txt: ${x.filter((p) => p.readable).length} readable`);
+  if (x.length) {
+    console.log(`✓ and ${x.length} extra pages from tools/reads.txt: ${x.filter((p) => p.readable && !p.gone).length} readable`);
+    Object.entries(out.extra).filter(([, p]) => p.gone || p.status === 404 || p.status === 410 || !p.readable)
+      .forEach(([id, p]) => console.log(`  ! ${id}: ${p.gone ? "page says not found" : p.error || p.status} at ${p.url}`));
+  }
   if (keepText) console.log(`✓ full text of each page in ${path.join(outDir, "text")}/`);
 }
 

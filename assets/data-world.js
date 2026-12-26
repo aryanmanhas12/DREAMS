@@ -463,23 +463,23 @@ window.DB.research.push(
     type: "phd", country: "Portugal", city: "Lisbon",
     fields: ["neuro", "compbio", "psych"],
     stages: ["grad", "pg"], funding: "full",
-    money: "Full stipend, no tuition, plus a first year of rotations before you commit to a laboratory",
-    duration: "4–5 years",
-    window: "One call a year. The call for 2027 entry opened on 16 November and closes on 30 December 2026",
+    money: "€1,518.13 a month in the first year and €1,707.51 a month after it (2026 rates). Tuition, a €1,400 laptop allowance, insurance and one trip home a year are covered, and the first year is spent on rotations before you commit to a laboratory",
+    duration: "Up to 5.5 years",
+    window: "The call for 2027 entry runs from 16 November to 30 December 2026. Interviews are in February, results come in March and the programme starts in September 2027",
     deadlineMonths: [11, 12],
     closes: "2026-12-30",
-    url: "https://fchampalimaud.org/champalimaud-research/education",
+    url: "https://fchampalimaud.org/champalimaud-research/education/indp",
     why: "One of the best-funded neuroscience institutes in Europe, built deliberately as an international programme, teaching in English, on the Lisbon waterfront. The structure is the thing worth noticing: a year of rotations before you choose a laboratory, which means you are not gambling five years on a supervisor you met once over a video call. A medical degree is a real advantage in this pool rather than an oddity.",
     reqs: [
-      "A degree in medicine, biology, engineering, physics, psychology or mathematics. The programme deliberately recruits across all of them",
+      "A Master's degree, or a degree of four years or more. Medicine is named among the backgrounds they take",
       "No neuroscience background required; they train it",
       "English; no Portuguese needed",
       "Strong quantitative ability matters more than laboratory experience"
     ],
     steps: [
       "Apply in the single annual cycle. There is no rolling admission and missing it costs a year.",
-      "The interview weekend is in person and expenses are usually covered. Ask, rather than assuming you must pay to attend.",
-      "Write the application around a scientific question you find genuinely interesting, not around your CV. This programme selects for curiosity and explicitly says so.",
+      "Ask how the February interviews are held and who pays for travel before you book anything.",
+      "Write the application around a scientific question you find genuinely interesting rather than around your CV. This programme selects for curiosity and explicitly says so.",
       "An MBBS with any exposure to neurology or psychiatry is a distinctive profile here. Say plainly what clinical observation made you want to understand the brain."
     ],
     zeroCost: true, indiaSpecific: false, competitiveness: "high", workExp: 0
@@ -495,6 +495,7 @@ window.DB.research.push(
     duration: "4–5 years, with rotations in the first year",
     window: "The portal for the 2027 intake opens in late October 2026 and closes on 8 January 2027 at 15:00 CET; referees by 12 January. Every PhD starts on 15 September",
     deadlineMonths: [10, 11, 12, 1],
+    closes: "2027-01-08",
     url: "https://ista.ac.at/en/education/graduate-school/",
     checked: "2026-11",
     why: "Doctoral students here are employees with a salary and a pension contribution, not students paying for the privilege. Entry is open directly after a bachelor's degree, which an MBBS satisfies, and the first year is rotations across laboratories. It is small, exceptionally well funded, entirely English-speaking, and almost invisible to Indian medical students because it does not present itself as a medical institution.",

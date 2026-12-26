@@ -20,8 +20,14 @@
    Stamping also saves the entry's page, as the latest sweep read it, into
    tools/snapshots.json. That is the baseline later sweeps compare against:
    while the page stays the same, tools/recheck.js leaves the entry alone.
+   The pages tools/reads.txt lists for the entry are part of that baseline,
+   so an entry whose link is a homepage is still tracked by the page that
+   states its dates.
    --accept saves the page without stamping, for a change you read and found
    irrelevant (a new news item, a reworded menu), so it stops being listed.
+   An entry whose official link opens a "not found" page is refused: nobody
+   can have checked it there. Fix url= first (--force if you read the page
+   from somewhere GitHub's runner is refused).
    --seed adds a baseline for every readable entry that has none, marking as
    verified only the entries stamped this month.
 
@@ -31,11 +37,11 @@
 
 const fs = require("fs");
 const { load, entrySpan } = require("./lib/data");
-const { latestSweep, loadSnapshots, saveSnapshots } = require("./lib/sweep");
+const { latestSweep, loadSnapshots, saveSnapshots, pagesFor, baselineOf, gone } = require("./lib/sweep");
 
 const args = process.argv.slice(2);
 const flag = (f) => { const i = args.indexOf(f); if (i === -1) return false; args.splice(i, 1); return true; };
-const accept = flag("--accept"), seed = flag("--seed");
+const accept = flag("--accept"), seed = flag("--seed"), force = flag("--force");
 let month = new Date().toISOString().slice(0, 7);
 const mi = args.indexOf("--month");
 if (mi !== -1) { month = args[mi + 1]; args.splice(mi, 2); }
@@ -46,12 +52,18 @@ if (!args.length && !seed) { console.error("usage: node tools/stamp.js [--month 
 /* ── the page baseline ── */
 const sweep = latestSweep();
 const snaps = loadSnapshots();
+const byId = new Map(load().items.map((i) => [i.id, i]));
 function baseline(id, verified) {
-  const p = sweep && sweep.pages && sweep.pages[id];
-  if (!p || !p.readable) return false;
-  const prev = snaps[id] || {};
-  snaps[id] = { verified: verified || prev.verified || null, seen: sweep.when.slice(0, 10), url: p.url, lines: p.lines };
+  const item = byId.get(id);
+  const b = item && sweep && baselineOf(sweep, item, verified, snaps[id]);
+  if (!b) return false;
+  snaps[id] = b;
   return true;
+}
+/* Why this entry cannot be marked as read on its official page, if it cannot. */
+function refusal(id) {
+  const item = byId.get(id), main = item && sweep && pagesFor(sweep, item).main;
+  return !force && gone(main) ? `its official link opens a not-found page (${main.status}): ${item.url}\n      find the programme's new page, set url= with tools/set.js, then stamp` : null;
 }
 if (seed) {
   if (!sweep) { console.error("✗ no sweep to seed from: run node tools/sweep.js --trigger first"); process.exit(1); }
@@ -65,6 +77,8 @@ if (seed) {
 if (accept) {
   let failed = 0;
   for (const id of args) {
+    const no = refusal(id);
+    if (no) { console.error(`  ✗ ${id}: ${no}`); failed++; continue; }
     if (baseline(id)) console.log(`  ✓ ${id.padEnd(28)} page accepted as the new baseline`);
     else { console.error(`  ✗ ${id}: no readable page for it in the latest sweep`); failed++; }
   }
@@ -75,6 +89,8 @@ if (accept) {
 let failed = 0;
 for (const id of args) {
   let span;
+  const no = refusal(id);
+  if (no) { console.error(`  ✗ ${id}: ${no}`); failed++; continue; }
   try { span = entrySpan(id); } catch (e) { console.error(`  ✗ ${e.message}`); failed++; continue; }
   const { abs, file, lines, start, end, indent } = span;
   const before = lines.join("\n");

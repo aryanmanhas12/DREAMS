@@ -45,7 +45,7 @@ window.DB.study.push(
     stages: ["grad", "pg"], funding: "full",
     money: "A three-year salaried contract from Institut Pasteur, with health insurance, unemployment insurance and a pension",
     duration: "3 years",
-    window: "Open now for October 2027 entry. Apply to host labs listed on the site between 1 October and 16 November 2026; you and the lab then submit a joint application by 14 December 2026, and shortlisted candidates interview at the Institut Pasteur in early March 2027",
+    window: "For October 2027 entry: students contacted host labs listed on the site between 1 October and 16 November 2026, and each student and lab sent a joint application by 14 December 2026. Shortlisted candidates interview at the Institut Pasteur in early March 2027. The next call should follow in October 2027",
     deadlineMonths: [10, 11],
     url: "https://www.pasteur.fr/sites/default/files/enseignement/call_ppu_students.pdf",
     checked: "2026-10",

@@ -291,9 +291,9 @@ window.DB.research.push(
     org: "Harvard T.H. Chan School of Public Health",
     type: "fellowship", country: "USA", city: "Boston",
     fields: ["pubhealth", "global", "systems"],
-    stages: ["pg"], funding: "paid",
-    money: "Funded research year · fellows secure or are awarded support per cohort",
-    duration: "One academic year",
+    stages: ["pg"], funding: "self",
+    money: "The programme gives no funding, so you bring your own. For the J-1 visa Harvard asks you to show US$36,410 for the year, and says that is not enough to live on in Boston",
+    duration: "11 months from 1 August",
     window: "Applications for 2027–28 close on 31 December 2026 at midnight US Eastern time; decisions are made in mid-February and candidates hear by March",
     deadlineMonths: [10, 11, 12],
     closes: "2026-12-31",
@@ -301,11 +301,13 @@ window.DB.research.push(
     why: "A year at Harvard to work on health systems, aimed squarely at people who will go back and run them. Worth knowing about early even though you cannot apply yet, because it changes what a mid-career plan looks like: the people who get this spent their twenties building a health-systems record, not only a clinical one.",
     reqs: [
       "Mid-career health professionals and scholars. This is not an entry-level route",
+      "A completed graduate degree and a record of publications",
       "A track record in health systems, policy or health economics",
       "A defined research project to pursue during the year"
     ],
     steps: [
       "File this under 'later' deliberately, then work backwards from it. The record it requires takes a decade to build and almost none of it is clinical.",
+      "Find the money before the place. The programme itself gives none, so a grant, an employer or a national fellowship has to carry the year.",
       "The Takemi fellows list is public. Read where five of them worked before their year, and you have an unusually honest map of what this career actually looks like.",
       "In the meantime, the routes that lead here are in this index already: an MPH, a health-systems research post, or the Duke policy fellowship above."
     ],
