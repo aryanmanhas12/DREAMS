@@ -7,6 +7,9 @@
    and only the pages that moved need a human.
 
    fetchPage(url)  → { status, final, src, blocked, chars, title, text, links, error }
+   viaChrome(url)  → the same page after its scripts have run, in this machine's own Chrome
+   viaPdf(url)     → a PDF's text, through pdftotext
+   viaReader(url)  → through the r.jina.ai reader, with the status it answered
    isGone(title, text) → true when the page itself says it is not there
    signals(text)   → the signal lines, in page order
    diff(a, b)      → { added, removed } between two signal lists
@@ -14,8 +17,13 @@
    Plain Node 18+, no dependencies: it runs on a GitHub Actions runner, where
    the internet is open, and anywhere else that can reach the sites. */
 
+const fs = require("fs");
+const os = require("os");
+const path = require("path");
+const { execFile, execFileSync } = require("child_process");
+
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36";
-const BLOCK = /Just a moment|Attention Required|Access Denied|Client Challenge|Request unsuccessful|Incapsula|enable JavaScript and cookies|Human Verification|Security Check|Vercel Security Checkpoint|RateLimitTriggeredError/i;
+const BLOCK = /Just a moment|Attention Required|Access Denied|Client Challenge|Request unsuccessful|Incapsula|enable JavaScript and cookies|Human Verification|Security Check|Vercel Security Checkpoint|RateLimitTriggeredError|Incompatible browser extension or network configuration|challenges\.cloudflare\.com|Verify(?:ing)? (?:that )?you are (?:a )?human|Checking your browser before/i;
 
 const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "–", mdash: "—", rsquo: "’", lsquo: "‘",
   rdquo: "”", ldquo: "“", hellip: "…", eacute: "é", egrave: "è", uuml: "ü", ouml: "ö", auml: "ä", euro: "€", pound: "£",
@@ -70,11 +78,54 @@ async function get(url, headers, ms) {
 }
 
 /* Through r.jina.ai, which renders JavaScript pages and reads PDFs. It limits
-   requests per IP, so callers pace it (see tools/sweep.js). */
+   requests per IP, so callers pace it (see tools/sweep.js). The status comes
+   back with the text: a reader that refuses everything is a fact about the
+   reader, and hiding it made 64 pages look unreadable in December 2026. */
 async function viaReader(url, ms = 40000) {
   const r = await get("https://r.jina.ai/" + url, { "X-Return-Format": "text", "X-Timeout": "30" }, ms);
-  if (r.status === 429 || /RateLimitTriggeredError/.test(r.body.slice(0, 400))) return { limited: true, text: "" };
-  return { limited: false, text: r.status === 200 && !BLOCK.test(r.body.slice(0, 3000)) ? r.body : "" };
+  if (r.status === 429 || /RateLimitTriggeredError/.test(r.body.slice(0, 400))) return { limited: true, status: 429, text: "" };
+  return { limited: false, status: r.status, text: r.status === 200 && !BLOCK.test(r.body.slice(0, 3000)) ? r.body : "" };
+}
+
+/* Chrome is already installed on GitHub's runners, and a page that only
+   exists once its script has run needs nothing more than that: no third
+   party, no rate limit. "" when there is no Chrome, or it met a bot wall. */
+let CHROME;
+function chromeBin() {
+  if (CHROME !== undefined) return CHROME;
+  CHROME = [process.env.CHROME_PATH, "google-chrome", "google-chrome-stable", "chromium", "chromium-browser"].filter(Boolean).find((b) => {
+    try { execFileSync(b, ["--version"], { stdio: "ignore", timeout: 15000 }); return true; } catch (e) { return false; }
+  }) || null;
+  return CHROME;
+}
+function viaChrome(url, ms = 45000) {
+  const none = { text: "", title: "", links: [] };
+  if (!chromeBin()) return Promise.resolve(none);
+  const profile = fs.mkdtempSync(path.join(os.tmpdir(), "sweep-chrome-"));
+  return new Promise((done) => {
+    execFile(chromeBin(), ["--headless=new", "--no-sandbox", "--disable-gpu", "--disable-dev-shm-usage", "--mute-audio",
+      `--user-data-dir=${profile}`, `--user-agent=${UA}`, "--lang=en-GB", "--virtual-time-budget=15000", "--dump-dom", url],
+    { timeout: ms, killSignal: "SIGKILL", maxBuffer: 40 * 1024 * 1024 }, (err, stdout) => {
+      try { fs.rmSync(profile, { recursive: true, force: true }); } catch (e) { /* the runner is thrown away */ }
+      const html = String(stdout || "");
+      if (!html || BLOCK.test(html.slice(0, 8000))) return done(none);
+      const m = html.match(/<title[^>]*>([\s\S]*?)<\/title>/i);
+      done({ text: htmlToText(html), title: m ? decode(m[1]).replace(/\s+/g, " ").trim().slice(0, 100) : "", links: linksOf(html, url) });
+    });
+  });
+}
+
+/* A PDF's text through pdftotext (poppler-utils). "" when it is not installed. */
+async function viaPdf(url, ms = 40000) {
+  const res = await fetch(url, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(ms) });
+  if (!res.ok) return "";
+  const buf = Buffer.from(await res.arrayBuffer());
+  if (buf.slice(0, 5).toString() !== "%PDF-") return "";
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "sweep-pdf-")), file = path.join(dir, "p.pdf");
+  try {
+    fs.writeFileSync(file, buf);
+    return execFileSync("pdftotext", ["-layout", "-enc", "UTF-8", file, "-"], { encoding: "utf8", timeout: ms, maxBuffer: 40 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] });
+  } catch (e) { return ""; } finally { fs.rmSync(dir, { recursive: true, force: true }); }
 }
 
 async function fetchPage(url, { reader = false } = {}) {
@@ -157,4 +208,4 @@ function diff(before, after) {
   };
 }
 
-module.exports = { fetchPage, viaReader, isGone, signals, diff, norm, hasDates, htmlToText, linksOf };
+module.exports = { fetchPage, viaReader, viaChrome, viaPdf, chromeBin, isGone, signals, diff, norm, hasDates, htmlToText, linksOf };

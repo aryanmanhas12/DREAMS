@@ -225,6 +225,8 @@ else {
   // earlier month (or two weeks old) has not seen this month's calls open.
   if (sweepAge > 14 || sweep.when.slice(0, 7) !== thisMonth)
     say(`! This sweep is ${sweepAge} days old (${sweep.when.slice(0, 10)}), from before this month's calls opened. A publish to main that touches data or tools starts a fresh one; making main the repository's default branch also turns on the 1st-and-15th schedule.`);
+  const rd = sweep.reader;
+  if (rd && rd.asked >= 8 && !rd.read) say(`! The reader service refused all ${rd.asked} requests in this sweep, so an "unreadable" page below was not read. It may be perfectly fine.`);
   say(`Sweep of ${sweep.when.slice(0, 10)}: ${items.length - count("unreadable") - count("none")} pages read · ${items.filter(unchangedVerified).length} unchanged since verified, nothing to do · ${count("changed")} changed · ${count("dead")} dead · ${count("unreadable")} unreadable · ${count("new")} not yet baselined · ${items.filter(nothingToTrack).length} with nothing to track (--all lists them)`);
 }
 

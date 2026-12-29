@@ -24,15 +24,17 @@
 
    This sandbox cannot reach most sites (its proxy refuses them), which is
    why the reading happens on GitHub's runners. Each page is fetched directly
-   first; pages that are bot-walled, script-rendered, PDFs or nearly empty go
-   through the r.jina.ai reader, two at a time and paced, because the reader
-   limits requests per IP and answers a burst with HTTP 429. */
+   first. What that cannot read (bot-walled, script-rendered or nearly empty
+   pages, and PDFs) goes to the runner's own Chrome or pdftotext, and only
+   what is still unread goes to the r.jina.ai reader, two at a time and
+   paced, because it limits requests per IP. A reader that refuses every
+   request is reported and dropped after eight tries. */
 
 const fs = require("fs");
 const path = require("path");
 const { execFileSync } = require("child_process");
 const { load } = require("./lib/data");
-const { fetchPage, viaReader, isGone, signals } = require("./lib/page");
+const { fetchPage, viaReader, viaChrome, viaPdf, chromeBin, isGone, signals } = require("./lib/page");
 
 const args = process.argv.slice(2);
 const opt = (n) => { const i = args.indexOf(n); return i === -1 ? null : args[i + 1]; };
@@ -87,24 +89,44 @@ async function sweep(outDir, only, keepText) {
     process.exit(2);
   }
 
-  // The reader pass: paced, two at a time, with one retry after a rate limit.
+  // Pages the plain fetch could not read, by the nearest route first.
   const slow = list.filter((i) => pages[i.id].needsReader && pages[i.id].status !== 404 && pages[i.id].status !== 410);
-  const budget = t0 + 11 * 60 * 1000;
-  await pool(slow, 2, async (i) => {
+  const budget = t0 + 13 * 60 * 1000;
+  const got = { chrome: 0, pdf: 0, reader: 0 };
+  const take = (p, text, src) => {
+    if (text.length <= p.text.length) return false;
+    p.text = text; p.src = src; p.chars = text.replace(/\s+/g, " ").length; got[src]++;
+    return true;
+  };
+  if (slow.length && !chromeBin()) console.log("! no Chrome on this machine, so script-rendered pages go straight to the reader (set CHROME_PATH)");
+  await pool(slow, 4, async (i) => {
     if (Date.now() > budget) return;
+    const p = pages[i.id];
+    try {
+      if (p.src === "pdf") { take(p, await viaPdf(i.url), "pdf"); return; }
+      const c = await viaChrome(i.url);
+      if (take(p, c.text, "chrome")) { if (c.title) p.title = c.title; if (c.links.length) p.links = c.links; }
+    } catch (e) { /* the reader is next */ }
+  });
+
+  const unread = (p) => p.chars < 400 || (p.blocked && p.src === "html");
+  const reader = { asked: 0, read: 0, refused: {} };
+  const useless = () => reader.asked >= 8 && !reader.read;
+  await pool(slow.filter((i) => unread(pages[i.id])), 2, async (i) => {
     for (let attempt = 0; attempt < 2; attempt++) {
+      if (Date.now() > budget || useless()) return;
       await sleep(3500);
-      try {
-        const r = await viaReader(i.url);
-        if (r.limited) { await sleep(20000); continue; }
-        const p = pages[i.id];
-        if (r.text.length > p.text.length) { p.text = r.text; p.src = "reader"; p.chars = r.text.replace(/\s+/g, " ").length; }
-      } catch (e) { /* keep the direct read */ }
-      break;
+      reader.asked++;
+      let r;
+      try { r = await viaReader(i.url); } catch (e) { r = { status: e.name === "TimeoutError" ? "timeout" : "error", text: "" }; }
+      if (r.text) { reader.read++; take(pages[i.id], r.text, "reader"); return; }
+      reader.refused[r.status] = (reader.refused[r.status] || 0) + 1;
+      if (!r.limited) return;
+      await sleep(20000);
     }
   });
 
-  const out = { when: new Date().toISOString(), total: entries.length, pages: {}, extra: {} };
+  const out = { when: new Date().toISOString(), total: entries.length, routes: got, reader, pages: {}, extra: {} };
   fs.mkdirSync(outDir, { recursive: true });
   if (keepText) fs.mkdirSync(path.join(outDir, "text"), { recursive: true });
   for (const i of list) {
@@ -133,6 +155,10 @@ async function sweep(outDir, only, keepText) {
     Object.entries(out.extra).filter(([, p]) => p.gone || p.status === 404 || p.status === 410 || !p.readable)
       .forEach(([id, p]) => console.log(`  ! ${id}: ${p.gone ? "page says not found" : p.error || p.status} at ${p.url}`));
   }
+  console.log(`  read by another route: ${got.chrome} through Chrome, ${got.pdf} PDFs, ${got.reader} through the reader`);
+  const no = Object.entries(reader.refused).map(([k, n]) => `${k} × ${n}`).join(", ");
+  if (useless()) console.log(`! the r.jina.ai reader refused all ${reader.asked} requests from this machine (${no}). Pages listed as unreadable were not read; that says nothing about the pages.`);
+  else if (no) console.log(`  the reader did not answer some requests (${no})`);
   if (keepText) console.log(`✓ full text of each page in ${path.join(outDir, "text")}/`);
 }
 

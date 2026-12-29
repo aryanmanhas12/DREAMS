@@ -134,7 +134,8 @@ window.DB.study.push(
       "Go to the poster hall and talk to people whose posters you actually found interesting. That, not the sessions, is where the collaborations start.",
       "Verify dates, venue and abstract rules on the society's own site each cycle — these move every year."
     ],
-    indiaSpecific: true, competitiveness: "accessible", workExp: 0
+    indiaSpecific: true, competitiveness: "accessible", workExp: 0,
+    takes: ["abstract"]
   },
   {
     id: "campus-research-culture",
@@ -320,7 +321,8 @@ window.DB.research.push(
       "Present the thing you actually did, including what went wrong. Student audiences ask better questions than senior ones because they are not being polite.",
       "Use this as the rehearsal before a physical international conference where a travel grant is at stake. The format is the same and the cost of a bad first outing is nothing."
     ],
-    zeroCost: true, indiaSpecific: false, competitiveness: "accessible", workExp: 0
+    zeroCost: true, indiaSpecific: false, competitiveness: "accessible", workExp: 0,
+    takes: ["abstract", "review"]
   },
   {
     id: "india-science-festival",
@@ -409,7 +411,8 @@ window.DB.research.push(
       "Before paying for a pass, write to the organisers and ask whether accepted presenters attend free or at a reduced rate. The ticket page does not say."
     ],
     noOpenCall: true,
-    zeroCost: false, indiaSpecific: true, competitiveness: "medium", workExp: 0
+    zeroCost: false, indiaSpecific: true, competitiveness: "medium", workExp: 0,
+    takes: ["abstract", "review"]
   }
 );
 

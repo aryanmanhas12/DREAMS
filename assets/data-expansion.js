@@ -355,7 +355,8 @@ window.DB.research.push(
       "Virtual attendance is often dramatically cheaper and sometimes free — check before assuming you cannot go.",
       "Submit the abstract first; the travel award follows the abstract in almost every case."
     ],
-    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0
+    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0,
+    takes: ["abstract"]
   },
   {
     id: "erasmus-traineeship",

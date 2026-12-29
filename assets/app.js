@@ -774,6 +774,15 @@
       '" fill="' + (saved ? "currentColor" : "none") + '" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round"/></svg>';
   }
 
+  // What a call accepts, from the entry's own `takes`. "review" is only ever
+  // set where the organiser's rules name reviews, so silence is never a yes.
+  function takesText(item) {
+    const t = item.takes || [];
+    if (t.indexOf("abstract") === -1) return t.length ? "Time on a systematic review" : "";
+    return t.indexOf("review") === -1 ? "An abstract of your own work"
+      : "An abstract, and a systematic review counts";
+  }
+
   function cardHTML(entry, idx) {
     const item = entry.item || entry;
     const urg = entry.urg || urgency(item);
@@ -830,6 +839,7 @@
     h += '<aside class="card-rail">';
     if (item.money) h += '<div class="rail-cell"><b>What it pays / costs</b>' + esc(item.money) + '</div>';
     if (item.window) h += '<div class="rail-cell rail-when"><b>Application window</b>' + esc(item.window) + '</div>';
+    if (item.takes) h += '<div class="rail-cell"><b>What you send or do</b>' + esc(takesText(item)) + '</div>';
     if (imp.odds) h += '<div class="rail-cell"><b>Odds</b>' + esc(imp.odds) + '</div>';
     if (imp.effort) h += '<div class="rail-cell"><b>Effort</b>' + esc(imp.effort) + '</div>';
     h += '<a class="card-link" href="' + esc(item.url) + '" target="_blank" rel="noopener noreferrer">Open the official page<span class="sr-only"> (new tab)</span></a>';
@@ -1463,7 +1473,9 @@
     ["public health", "publichealth"], ["mental health", "mentalhealth"], ["global health", "globalhealth"],
     ["united states", "usa"], ["united kingdom", "uk"], ["great britain", "uk"],
     ["new zealand", "newzealand"], ["hong kong", "hongkong"], ["south korea", "southkorea"], ["south africa", "southafrica"],
-    ["machine learning", "ai"], ["artificial intelligence", "ai"], ["data science", "datasci"]
+    ["machine learning", "ai"], ["artificial intelligence", "ai"], ["data science", "datasci"],
+    ["systematic review", "sysreview"], ["systematic reviews", "sysreview"], ["literature review", "sysreview"],
+    ["scoping review", "sysreview"], ["meta analysis", "sysreview"], ["meta analyses", "sysreview"]
   ];
   // A string value points at another key. Aliases of three letters or fewer
   // must match a whole word, so "ai" never finds "aiims" or "aids".
@@ -1485,6 +1497,8 @@
     germany: ["germany", "german"], german: "germany",
     conference: ["conference", "congress", "symposium"], course: ["course", "school", "workshop", "training"],
     online: ["online", "remote", "virtual", "self paced"],
+    abstract: ["abstract", "poster"], poster: "abstract",
+    sysreview: ["systematic review", "literature review", "scoping review", "meta analys", "evidence synthesis"],
     women: ["women", "woman", "female", "girl"],
     stipend: ["stipend", "salary", "salaried", "paid", "allowance"], salary: "stipend", paid: "stipend",
     scholarship: ["scholarship", "bursary"],
@@ -1503,7 +1517,9 @@
     tierone: (i) => impactOf(i).t === 1,
     phd: (i) => i.type === "phd", masters: (i) => i.type === "masters",
     scholarship: (i) => i.type === "scholarship", fellowship: (i) => i.type === "fellowship",
-    conference: (i) => i.type === "conference", online: (i) => i.country === "Online"
+    conference: (i) => i.type === "conference", online: (i) => i.country === "Online",
+    abstract: (i) => (i.takes || []).indexOf("abstract") !== -1,
+    sysreview: (i) => (i.takes || []).indexOf("review") !== -1
   };
   // Words that are only a fact: "free" in running text ("free to apply") is
   // not the same as costing nothing, so these never match text.
@@ -1671,11 +1687,9 @@
       const label = t === "all" ? "Everything" : TYPE_LABEL[t];
       return '<button type="button" class="fbtn" data-f="' + t + '" aria-pressed="' + (activeFilter === t) + '">' + esc(label) + "</button>";
     }).join("");
-    fh += '<button type="button" class="fbtn" data-f="free" aria-pressed="' + (activeFilter === "free") + '">Costs nothing</button>';
-    fh += '<button type="button" class="fbtn" data-f="open" aria-pressed="' + (activeFilter === "open") + '">Open right now</button>';
-    fh += '<button type="button" class="fbtn" data-f="t1" aria-pressed="' + (activeFilter === "t1") + '">Tier 1 only</button>';
-    fh += '<button type="button" class="fbtn" data-f="t12" aria-pressed="' + (activeFilter === "t12") + '">Tier 1 &amp; 2</button>';
-    fh += '<button type="button" class="fbtn" data-f="student" aria-pressed="' + (activeFilter === "student") + '">Open to current MBBS students</button>';
+    fh += Object.keys(FILTERS).map(function (f) {
+      return '<button type="button" class="fbtn" data-f="' + f + '" aria-pressed="' + (activeFilter === f) + '">' + esc(FILTERS[f].label) + "</button>";
+    }).join("");
     $("#filters").innerHTML = fh;
 
     $$("#filters .fbtn").forEach(function (b) {
@@ -1683,12 +1697,7 @@
     });
 
     let list = allOpportunities();
-    if (activeFilter === "free") list = list.filter((i) => i.zeroCost);
-    else if (activeFilter === "open") list = list.filter((i) => urgency(i) === "open");
-    else if (activeFilter === "t1") list = list.filter((i) => impactOf(i).t === 1);
-    else if (activeFilter === "t12") list = list.filter((i) => impactOf(i).t <= 2);
-    else if (activeFilter === "student")
-      list = list.filter((i) => i.stages && (i.stages.indexOf("pre") !== -1 || i.stages.indexOf("clin") !== -1));
+    if (FILTERS[activeFilter]) list = list.filter(FILTERS[activeFilter].test);
     else if (activeFilter !== "all") list = list.filter((i) => i.type === activeFilter);
 
     if (countryFilter) list = list.filter((i) => i.country === countryFilter);
@@ -1758,7 +1767,7 @@
      "dubai" the place they mean, "brain" or "cancer" the field. Nothing
      typed is kept: the owner asked for searches never to be remembered, so
      the "Try" terms are fixed starting points with their live counts. */
-  const TRY_TERMS = ["ICMR", "Germany", "free", "fully funded", "neuroscience", "public health", "PhD", "summer", "first year", "USMLE"];
+  const TRY_TERMS = ["ICMR", "Germany", "free", "fully funded", "neuroscience", "public health", "PhD", "systematic review", "summer", "first year", "USMLE"];
 
   // Names people type for a place, mapped to the index's own country value.
   const PLACE_NICK = {
@@ -1795,15 +1804,22 @@
     lab: "research", congress: "conference", poster: "conference", course: "skill", workshop: "skill", training: "skill",
     usmle: "residency", plab: "residency", licence: "residency", license: "residency", exam: "residency"
   };
-  // The four Browse filters, reachable by the word for them.
+  // The Browse filters that are not a kind of programme: the chips are drawn
+  // from this table and the suggestions reach them by the words in FILTER_NICK.
+  const takes = (what) => (i) => (i.takes || []).indexOf(what) !== -1;
   const FILTERS = {
     free: { label: "Costs nothing", test: (i) => !!i.zeroCost },
     open: { label: "Open right now", test: (i) => urgency(i) === "open" },
     t1: { label: "Tier 1 only", test: (i) => impactOf(i).t === 1 },
-    student: { label: "Open to current MBBS students", test: (i) => !!(i.stages && (i.stages.indexOf("pre") !== -1 || i.stages.indexOf("clin") !== -1)) }
+    t12: { label: "Tier 1 & 2", test: (i) => impactOf(i).t <= 2 },
+    student: { label: "Open to current MBBS students", test: (i) => !!(i.stages && (i.stages.indexOf("pre") !== -1 || i.stages.indexOf("clin") !== -1)) },
+    abstract: { label: "Takes an abstract", test: takes("abstract") },
+    review: { label: "Takes a systematic review", test: takes("review") }
   };
   const FILTER_NICK = { free: "free", cost: "free", nothing: "free", open: "open", now: "open", apply: "open",
-    tier: "t1", best: "t1", top: "t1", student: "student", mbbs: "student", undergraduate: "student" };
+    tier: "t1", best: "t1", top: "t1", student: "student", mbbs: "student", undergraduate: "student",
+    abstract: "abstract", poster: "abstract", present: "abstract",
+    systematic: "review", review: "review", meta: "review", scoping: "review" };
 
   function tryChip(q, n) {
     return '<button type="button" class="try-chip" data-q="' + esc(q) + '">' + esc(q) +

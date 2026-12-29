@@ -11,9 +11,6 @@ gsoc https://developers.google.com/open-source/gsoc/timeline
 kcl-ioppn https://www.kcl.ac.uk/study/postgraduate-taught/courses/mental-health-studies-msc
 usmle https://www.nrmp.org/match-calendars/
 champalimaud-indp https://fchampalimaud.org/champalimaud-research/education/indp
-epfl-summer https://www.epfl.ch/schools/sv/education/summer-research-program/how-to-apply/
-gates-cambridge https://www.gatescambridge.org/apply/timeline/
-gates-cambridge https://www.gatescambridge.org/programme/the-scholarship/
 cam-mphil https://www.postgraduate.study.cam.ac.uk/apply/application-deadlines
 germany-phd-mpi https://www.mpg.de/doctoral_students
 fulbright https://usief.org.in/fulbright-fellowships/fellowships-for-indian-citizen/
@@ -23,7 +20,6 @@ turkiye-burslari https://turkiyeburslari.gov.tr/calendar
 gks-korea https://www.studyinkorea.go.kr/ko/notice/scholarshipsList.do?boardSort=3
 gks-korea https://www.studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab4
 tdr-clinical-leadership https://tdr.who.int/home/our-work/strengthening-research-capacity/clinical-research-and-development-fellowship
-stipendium-hungaricum https://stipendiumhungaricum.hu/apply/
 takemi-harvard https://hsph.harvard.edu/fellowship-special-program/takemi/apply-to-the-program/
 yale-mph https://ysph.yale.edu/admissions-financial-aid/master-in-public-health-admissions/apply-to-yale-school-of-public-health/
 icgeb-falaschi https://www.icgeb.org/fellowships/icgeb-jnu-phd-fellowships/
@@ -37,5 +33,12 @@ iarc-summer-school https://training.iarc.who.int/summer-school-in-lyon-calls
 iarc-summer-school https://training.iarc.who.int/faq/iarc-summer-school-faq
 germany-approbation https://www.bundesgesundheitsministerium.de/service/gesetze-und-verordnungen/detail/berufsanerkennung-heilberufe.html
 erasmus-mundus https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships
-erasmus-mundus https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-1/erasmus-mundus-joint-masters-scholarships
 ista-phd https://ista.ac.at/de/ausbildung/graduate-school/
+stipendium-hungaricum https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants
+maastricht-euro https://www.europubhealth.org/application-procedure/
+hiv-science-scholarship https://www.iasociety.org/conferences/hivscience2027/faqs
+hiv-science-scholarship https://www.iasociety.org/conferences/hivscience2027/take-part/abstract-submission
+anzahpe-conference https://www.anzahpeconference.com.au/register-here
+ash-annual-meeting https://www.hematology.org/Career-Advancement/Awards-and-Training-Programs/Achievement-Awards
+sabcs https://sabcs.org/abstracts/scholar-awards/
+mahidol-tropmed https://www.tm.mahidol.ac.th/bstm/applying/

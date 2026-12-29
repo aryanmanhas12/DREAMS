@@ -24,18 +24,19 @@ function loadPlaywright() {
   throw new Error("Playwright not found. Install it globally (npm i -g playwright) or set PLAYWRIGHT_PATH.");
 }
 
-/* The newest chromium-NNNN under PLAYWRIGHT_BROWSERS_PATH. Returning
-   undefined lets Playwright use its own bundled browser instead. */
+/* The newest chromium-NNNN under PLAYWRIGHT_BROWSERS_PATH, or the plain
+   `chromium` link beside it. The folder inside was chrome-linux until late
+   2026 and is chrome-linux64 since. Returning undefined lets Playwright use
+   its own bundled browser instead. */
 function chromePath() {
   if (process.env.CHROME_PATH) return process.env.CHROME_PATH;
   const base = process.env.PLAYWRIGHT_BROWSERS_PATH || "/opt/pw-browsers";
   try {
     const dirs = fs.readdirSync(base).filter((n) => /^chromium-\d+$/.test(n))
       .sort((a, b) => Number(b.split("-")[1]) - Number(a.split("-")[1]));
-    for (const d of dirs) {
-      const p = path.join(base, d, "chrome-linux", "chrome");
-      if (fs.existsSync(p)) return p;
-    }
+    const tries = dirs.flatMap((d) => ["chrome-linux64", "chrome-linux"].map((l) => path.join(base, d, l, "chrome")));
+    const p = [...tries, path.join(base, "chromium")].find((f) => fs.existsSync(f));
+    if (p) return p;
   } catch (e) {}
   return undefined;
 }

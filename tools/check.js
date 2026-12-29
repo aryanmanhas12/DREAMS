@@ -145,8 +145,11 @@ for (const c of counted) {
    the LAST month of its run: a closing day in November with December also
    listed would shut the badge in December while December is still claimed
    as open. A round with several deadlines (by course, by country) has no
-   single last day, so it gets no `closes` at all. */
+   single last day, so it gets no `closes` at all. The window text has to
+   name the same day: the badge and the sentence under it are written in
+   different fields, and a reader plans around whichever they read. */
 {
+  const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   for (const i of items) {
     if (i.closes == null) continue;
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(i.closes));
@@ -157,7 +160,19 @@ for (const c of counted) {
     if (i.noOpenCall) E(`"${i.id}": closes is set on a noOpenCall entry; remove one of them`);
     else if (!dm.includes(mo)) E(`"${i.id}": closes (${i.closes}) falls in a month its deadlineMonths does not list`);
     else if (dm.length < 12 && dm.includes((mo % 12) + 1)) E(`"${i.id}": closes (${i.closes}) is not in the last month of its run (${(mo % 12) + 1} is listed too), so the badge would shut while a later month still reads open`);
+    const name = `(?:${MON[mo - 1]}|${MON[mo - 1].slice(0, 3)})`, day = +m[3];
+    if (!new RegExp(`\\b${day}(?:st|nd|rd|th)?\\s+${name}\\b|\\b${name}\\.?\\s+${day}\\b`, "i").test(i.window || ""))
+      E(`"${i.id}": closes is ${i.closes} but its window never names ${day} ${MON[mo - 1]}`);
   }
+}
+
+/* ── 4c2b. `takes`: what a call accepts, for the Browse filters ──
+   "review" is only set where the organiser's rules name reviews, so a typo
+   here would quietly drop an entry out of the filter that exists for it. */
+for (const i of items) {
+  if (i.takes == null) continue;
+  if (!Array.isArray(i.takes) || !i.takes.length || i.takes.some((t) => t !== "abstract" && t !== "review"))
+    E(`"${i.id}": takes must be a list of "abstract" and/or "review", got ${JSON.stringify(i.takes)}`);
 }
 
 /* ── 4c3. app.js's urgency() keeps its meaning ──
@@ -183,6 +198,24 @@ for (const c of counted) {
     try { got = urgencyFor(new Date(day + "T12:00:00"))({ id: "t", deadlineMonths: months, closes }); } catch (e) { got = e.message; }
     if (got !== want) E(`urgency() on ${day} with months ${JSON.stringify(months)} and closes ${closes} gave "${got}", expected "${want}"`);
   }
+}
+
+/* ── 4c4. a page that says "not found" is a dead link, whatever its status ──
+   Four official links answered 200 or 403 with a "not found" page and the
+   sweep called them alive for two months. The left column is what those
+   pages said, the right column real pages that only mention the words. */
+{
+  const { isGone } = require("./lib/page");
+  const rows = [
+    ["Page Not Found - Orygen, Revolution in Mind", "", true],
+    ["404", "", true],
+    ["Internship", "Sorry, the page you are looking for has been removed or changed.\nHome", true],
+    ["Programmes", "Home\nPage not found\n" + "Research and teaching. ".repeat(400), true],
+    ["Admissions", "Applications close on 15 January 2027.\nIf a link gives you a page not found error, write to the web team and tell them which one it was.\n" + "Research and teaching. ".repeat(400), false],
+    ["Fees", "Funding is no longer available for the 2026 intake. The 2027 round opens in March.", false]
+  ];
+  for (const [title, text, want] of rows)
+    if (isGone(title, text) !== want) E(`isGone(${JSON.stringify(title)}, ${JSON.stringify(text.slice(0, 60))}…) should be ${want}`);
 }
 
 /* ── 4d. `checked` stamps: "YYYY-MM", never in the future ──

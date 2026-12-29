@@ -387,7 +387,8 @@ window.DB.research = [
       "IBRO runs travel grants, exchange fellowships and schools specifically for researchers in low- and middle-income countries. Start there.",
       "A poster at a national meeting first makes an international abstract far more likely to be accepted."
     ],
-    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0
+    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0,
+    takes: ["abstract"]
   },
   {
     id: "conf-globalhealth",
@@ -409,7 +410,8 @@ window.DB.research = [
       "Apply for the scholarship through your conference profile as soon as the abstract is in. The IAS closed its AIDS 2026 round in January for a July meeting, and nearly everything was awarded before the late-breaker stage.",
       "If the full scholarship does not come, ask for a sponsored registration. It removes the fee, which is often the largest cost for a meeting held in India or nearby."
     ],
-    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0
+    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0,
+    takes: ["abstract"]
   },
   {
     id: "conf-india",
@@ -430,7 +432,8 @@ window.DB.research = [
       "Workshops attached to these conferences — multi-omics, molecular biology, AI in medicine — are certified and count.",
       "Volunteering to organise a session is worth more on an application than attending three."
     ],
-    zeroCost: false, indiaSpecific: true, competitiveness: "accessible", workExp: 0
+    zeroCost: false, indiaSpecific: true, competitiveness: "accessible", workExp: 0,
+    takes: ["abstract"]
   },
 
   /* ═══════════════ SKILL BUILDING — ALMOST ALL FREE ═══════════════ */
@@ -501,7 +504,8 @@ window.DB.research = [
       "Use Zotero for references and Rayyan for screening. Both free.",
       "Complete GCP training via CITI or the NIH — free, certificated, and required for many clinical research placements."
     ],
-    zeroCost: true, indiaSpecific: false, competitiveness: "accessible", workExp: 0
+    zeroCost: true, indiaSpecific: false, competitiveness: "accessible", workExp: 0,
+    takes: ["review"]
   },
   {
     id: "language",

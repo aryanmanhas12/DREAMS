@@ -184,6 +184,28 @@ const hscroll = (pg) => pg.evaluate(() => document.documentElement.scrollWidth -
   ok((await probe("free")).startsWith(freeN + " programme"), `"free" did not return the ${freeN} entries that cost nothing`);
   ok(!/^0 /.test(await probe("uk scholarships")), `"uk scholarships" found nothing`);
   ok(!/^0 /.test(await probe("phd germany")), `"phd germany" found nothing`);
+  // What a call accepts (December 2026): two chips drawn from the FILTERS
+  // table, the same facts reachable by the words people type, and a line on
+  // the card. Counts come from the data, like everything else here.
+  await pg.fill("#browseSearch", "");
+  await pg.waitForTimeout(300);
+  for (const [f, what] of [["abstract", "abstract"], ["review", "review"]]) {
+    await pg.click(`#filters .fbtn[data-f="${f}"]`);
+    await pg.waitForTimeout(150);
+    const want = await pg.evaluate((w) => ["study", "funding", "research", "residency", "equity"]
+      .flatMap((k) => window.DB[k]).filter((x) => (x.takes || []).includes(w)).length, what);
+    const got = await pg.$$eval("#browseCards .card", (c) => c.length);
+    ok(want >= 5 && got === want, `the "${f}" filter shows ${got} cards, the data has ${want}`);
+    ok(await pg.$$eval("#browseCards .card", (c) => c.every((x) => /What you send or do/.test(x.textContent))), `a card under "${f}" does not say what the call accepts`);
+  }
+  await pg.click('#filters .fbtn[data-f="all"]');
+  await pg.fill("#browseSearch", "systematic reviews");
+  await pg.waitForTimeout(300);
+  const rev = await pg.evaluate(() => ({ top: document.querySelectorAll("#browseCards .card").length, says: document.querySelector("#browseCount").textContent }));
+  ok(rev.top >= 5 && !/has every word/.test(rev.says), `searching "systematic reviews" found ${rev.top} (${rev.says.slice(0, 60)})`);
+  const sug = await pg.$$eval("#searchSuggest .sg-opt", (l) => l.map((x) => x.textContent));
+  ok(sug.some((x) => /Takes a systematic review/.test(x)), `typing "systematic reviews" did not suggest the filter: ${sug.slice(0, 4).join(" | ")}`);
+
   await probe("psychaitry");
   const dym = await pg.$("#browseCards [data-dym]");
   ok(!!dym && (await dym.getAttribute("data-dym")) === "psychiatry", `"psychaitry" did not offer "psychiatry"`);

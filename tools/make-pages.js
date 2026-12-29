@@ -144,11 +144,26 @@ const PAGES = [
   },
   {
     slug: "conferences",
-    title: "Conferences where medical students can present",
-    desc: "Conferences and congresses that accept student abstracts, with travel awards and student rates where they exist.",
+    title: "Conferences and abstract calls open to medical students",
+    desc: "Conferences that take an abstract from a medical student, the ones whose rules accept a systematic review, what each costs from India, and the grants that pay for the trip.",
     h1: "Conferences that take student work",
-    lede: "Attending is not a credential; presenting is. Each of these takes abstracts from students, and several fund the trip.",
-    pick: () => items.filter((i) => i.type === "conference")
+    lede: "Presenting is the part that counts. The first group accepts a systematic or literature review by its own rules, which means you can enter without patients, a laboratory or ethics approval. Read the money line on each: most ask the presenter to register and pay.",
+    ooh: ["think", "Ask who has to register, and what it costs, before you press submit. An accepted abstract nobody presents is usually withdrawn."],
+    pick: () => items.filter((i) => i.type === "conference" || i.takes || i.id === "travel-grants-gov"),
+    groups: [
+      { h: "A systematic review counts here",
+        lede: "The organiser's rules name reviews or meta-analyses, or the work itself is a review.",
+        test: (i) => (i.takes || []).includes("review") },
+      { h: "Send an abstract of your own research, audit or project",
+        lede: "If a call here does not say whether a review counts, write and ask before you spend a weekend on it.",
+        test: (i) => (i.takes || []).includes("abstract") },
+      { h: "Paying for the trip",
+        lede: "The Government of India's own travel grants. They start from an acceptance letter.",
+        ids: ["travel-grants-gov"] },
+      { h: "Meetings you apply to join",
+        lede: "No abstract needed. You are chosen for the application, or you simply go.",
+        test: () => true }
+    ]
   },
   /* The next two draw on pools that are NOT in `items`, and that is the
      reason they exist. `specialties` and `frontiers` are the only places on
