@@ -1,0 +1,22 @@
+url: https://www.grants.gov.au/Fo/Show?FoUuid=a48c97d8-cdcf-41ce-a65c-55a3f90561d7
+final: https://www.grants.gov.au/Fo/Show?FoUuid=a48c97d8-cdcf-41ce-a65c-55a3f90561d7
+status: 403
+source: chrome
+read: 2026-12-30T03:20:28.044Z
+chars: 599
+
+GrantConnect Planned Shutdown
+
+The Department of Finance is taking proactive steps
+to protect its digital services over the Christmas and New Year shutdown period.
+
+As a precautionary measure, some Finance systems,
+including AusTender, GrantConnect, Supplier Portal and CRIIS will be offline from
+
+5pm Thursday 24 December 2026 until 5pm Sunday 3 January 2027 AEDT
+
+This is a planned and preventative approach to minimise potential cyber security risks
+and protect government information and systems.
+
+If there are planned opportunities that fall within this period,
+please contact the relevant entity.

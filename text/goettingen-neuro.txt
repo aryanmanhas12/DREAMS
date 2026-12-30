@@ -1,0 +1,111 @@
+url: https://www.uni-goettingen.de/en/665828.html
+final: https://uni-goettingen.info/
+status: 200
+source: html
+read: 2026-12-30T03:20:28.044Z
+chars: 2656
+
+Zum Inhalt springen
+
+Home
+
+FAQ (de)
+
+FAQ (en)
+
+Online-Services
+
+Kontakte
+
+Stellenausschreibungen
+
+Einschränkungen der IT-Dienste über den Jahreswechsel
+Frequently Asked Questions (FAQ)
+Häufig gestellte Fragen (FAQ), vor allem zum Studium
+Impressum
+Kontakte
+Öffnungszeiten über den Jahreswechsel
+Online-Services
+Stellenausschreibungen
+UGOE Brandguide Ist-Stand, Gesamtfassung
+www.uni-goettingen.de vorübergehend abgeschaltet
+
+Zentrale Website vorübergehend offline
+Stand: 29. Dezember 2026, 17 Uhr
+
+Die Website www.uni-goettingen.de ist derzeit nicht erreichbar. Wir haben den Webserver am Sonnabend, 5. Dezember, vorsorglich vom Netz genommen.
+
+Die Website geht wieder online, sobald der Server aktualisiert ist. Wann das sein wird, können wir noch nicht sagen. Neuigkeiten veröffentlichen wir auf dieser Seite.
+
+Auf unserer FAQ-Seite finden Sie die wichtigsten Antworten, v. a. zum Studium.
+
+Viele andere Dienste der Universität sind weiterhin online erreichbar, etwa eCampus, Stud.IP oder FlexNow. Allerdings sind einige Dienste während der Betriebsferien zw. 23.12.2026 und 04.01.2027 nur eingeschränkt zugänglich.
+
+IT-Dienste während der Betriebsferien // Öffnungszeiten während der Betriebsferien
+
+Bei Fragen erreichen Sie die Abteilung Öffentlichkeitsarbeit unter oeffentlichkeitsarbeit@uni-goettingen.de .
+Medienanfragen richten Sie bitte an die Pressestelle: pressestelle@uni-goettingen.de , Telefon 0551 39-24342.
+
+University website temporarily offline
+Last updated: December 29, 2026
+
+The website www.uni-goettingen.de is currently unavailable. We took the web server offline today as a precaution.
+
+The website will be back online as soon as the server has been updated. We cannot yet say when that will be. We will post updates on this page.
+
+Many other University online services are still available, such as eCampus, Stud.IP and FlexNow .
+
+If you have any questions, please contact the Public Relations Office at oeffentlichkeitsarbeit@uni-goettingen.de .
+For media enquiries, please contact the Press Office at pressestelle@uni-goettingen.de or by phone at +49 551 39-24342.
+
+Die wichtigsten Telefonnummern & Kontakte
+
+Fragen zum Studium: Info-Line Studium
+
+0551 39-22222
+infoline-studium@zvw.uni-goettingen.de
+
+Internationale Bewerber*innen und Studierende
+International Student Office
+international.study@uni-goettingen.de
+
+Störungen, Havarien: Störmeldezentrale
+0551 39-20000
+stoermeldezentrale@zvw.uni-goettingen.de
+
+Telefonzentrale
+0551 39-0
+(intern: 118)
+
+Öffentlichkeitsarbeit
+
+0551 39-24341
+oeffentlichkeitsarbeit@uni-goettingen.de
+
+Kontakt
+
+Georg-August-Universität Göttingen
+
+Wilhelmsplatz 1 (Aula)
+
+37073 Göttingen
+
+Tel. 0551 39-0
+
+Impressum
+
+Nach oben scrollen
+
+---- links on the page ----
+(no text) -> https://uni-goettingen.info/
+FAQ (de) -> https://uni-goettingen.info/haeufig-gestellte-fragen-faq/
+FAQ (en) -> https://uni-goettingen.info/frequently-asked-questions-faq/
+Online-Services -> https://uni-goettingen.info/online-services/
+Kontakte -> https://uni-goettingen.info/online-services-kontakte/
+Stellenausschreibungen -> https://uni-goettingen.info/stellenausschreibungen/
+(no text) -> https://uni-goettingen.info/home-2/
+Einschränkungen der IT-Dienste über den Jahreswechsel -> https://uni-goettingen.info/einschraenkungen-der-it-dienste-ueber-den-jahreswechsel/
+Impressum -> https://uni-goettingen.info/impressum/
+Öffnungszeiten über den Jahreswechsel -> https://uni-goettingen.info/oeffnungszeiten-ueber-den-jahreswechsel/
+UGOE Brandguide Ist-Stand, Gesamtfassung -> https://uni-goettingen.info/ugoe-brandguide-gesamtfassung/
+www.uni-goettingen.de -> https://www.uni-goettingen.de/

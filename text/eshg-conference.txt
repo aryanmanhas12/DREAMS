@@ -1,0 +1,397 @@
+url: https://2027.eshg.org/abstracts/
+final: https://2027.eshg.org/abstracts/
+status: 200
+source: html
+read: 2026-12-30T03:20:28.044Z
+chars: 10368
+
+Skip to content
+
+Facebook LinkedIn Instagram YouTube X
+
+Use #eshg2027
+
+ESHG Website Registration Membership
+
+Welcome to the European Human Genetics Conference
+Hybrid Conference - Rotterdam, The Netherlands
+June 12-15, 2027
+
+Home
+
+Programme
+
+Speakers
+Session Type Descriptions
+
+Abstracts
+
+Fellowship Information
+ESHG Early Career Awards
+
+Pre-conference Courses
+
+Registration
+
+Registration Fees
+
+Attend
+
+Venue & Location
+Accommodation
+Do you need a visa?
+Practical Information
+Networking Events
+Insider tips on exploring the conference
+FAQs
+
+About
+
+Welcome
+Offices & Committees
+We hear you
+Keep me informed
+Media
+Social Media Policy
+e-literature and future meetings
+Data Protection Policy acc. EU-GDPR
+General Terms and Conditions
+Contact
+
+Industry
+
+Information
+Exhibition
+Sponsors
+Corporate Sessions & Presentations
+
+Programme
+
+Speakers
+Session Type Descriptions
+Abstracts
+
+Fellowship Information
+ESHG Early Career Awards
+Pre-conference Courses
+Registration
+
+Registration Fees
+Attend
+
+Venue & Location
+Accommodation
+Do you need a visa?
+Practical Information
+Networking Events
+Insider tips on exploring the conference
+FAQs
+About
+
+Welcome
+Offices & Committees
+We hear you
+Keep me informed
+Media
+Social Media Policy
+e-literature and future meetings
+Data Protection Policy acc. EU-GDPR
+General Terms and Conditions
+Contact
+Industry
+
+Information
+Exhibition
+Sponsors
+Corporate Sessions & Presentations
+
+Abstracts
+
+Search for:
+
+Abstracts je 2026-11-19T16:00:26+02:00
+
+Open now
+
+Abstract submission for ESHG 2027 is open
+
+Please read the Abstract Submission Guidelines before you start. You can change every part of your abstract until the deadline. Never start a new abstract to correct a mistake.
+
+Access submission portal
+
+Deadline
+4 February 2027
+Thursday, 23:59 CET
+Results: all presenting authors will be notified by e-mail by early April 2027
+
+Key rules at a glance
+
+One abstract per presenting author. You can be the presenting author of only one abstract. You can be a co-author of any number of abstracts.
+
+You can submit for colleagues. One person can submit several abstracts for colleagues who will present them.
+
+One person, one e-mail address. The same ESHG account is used for membership, registration, abstract submission and presentation upload. Always use the same e-mail address, and enter your co-authors with the address they use for ESHG.
+
+Correct, do not restart. You can change every part of your abstract until the deadline. Never start a new abstract to correct a mistake.
+
+No presentation, no publication. Your abstract is published only if it is presented at the conference.
+
+Step-by-step instructions: Abstract Submission Guidelines
+
+Presentation formats
+
+Accepted abstracts are presented in one of three formats:
+
+🎤
+Oral presentation
+You must attend in person
+You give a talk at the conference. The talk is also live-streamed, recorded and available on demand on the virtual conference platform.
+
+📌
+Hybrid poster
+You must attend in person
+You present your printed poster at the conference during the “Poster Viewing with Authors” slot. You must also upload a PDF of your poster to the virtual conference platform.
+
+💻
+E-poster
+You must register · in person or online
+You upload your poster as a PDF to the virtual conference platform. You can attend the conference in person or online.
+
+The format depends on the score of your abstract and on the preference you select during submission. Your acceptance e-mail will tell you the format.
+
+How abstracts are selected
+
+Experts in the topic review every abstract and score it on scientific merit. The Scientific Programme Committee uses these scores to build the programme. It assigns abstracts to plenary sessions, concurrent sessions or poster sessions. Please choose your topic carefully, because it decides who reviews your abstract (see “Abstract topics” below).
+
+Acceptance criteria
+
+Abstracts are rejected if:
+
+the same person is presenting author of more than one abstract (rejected automatically);
+
+the same abstract is submitted more than once with different first authors (rejected automatically);
+
+they contain no results or have no structure;
+
+their obvious purpose is to advertise commercial products or services;
+
+they do not meet ethical standards. This decision is taken by the Scientific Programme Committee (SPC) and the Policy and Ethics Committee (PEC) after a thorough review, following an established procedure.
+
+Work published before (“encore abstracts”) can be submitted. However, it is more likely to be accepted as a poster than as a talk, unless it significantly adds to published results. You must declare it during submission (Step 7).
+
+Publication and data protection
+
+Accepted abstracts are published in an electronic supplement of the European Journal of Human Genetics (EJHG) after the conference. This is only possible if the abstract is presented at the conference (in person for talks and hybrid posters, online for e-posters).
+
+Accepted abstracts are made public in the conference app two weeks before the conference. Embargoed abstracts are the exception.
+
+By submitting an abstract, you agree that ESHG stores and uses your personal data to process the submission, to organise the presentation and to publish the abstract.
+
+📰
+Press releases. The Society’s media consultant may select abstracts of special interest to the media for a press release. If your abstract is selected, the consultant will contact you. Work that has already been published elsewhere cannot be selected for a press release.
+
+Abstract topics: where does my abstract fit?
+
+Advances in human genetics have blurred the borders between clinical genetics, cytogenetics and molecular genetics, and between research on monogenic and complex disorders. The abstract topics reflect this. They help researchers who use different approaches to find each other, and we use them to select expert reviewers.
+
+Topics 1–12: groups of conditions
+
+Each topic includes all aspects of these conditions – clinical, cytogenetic and molecular – from basic research to diagnosis and treatment.
+
+Cancer Genetics
+
+Reproductive Genetics
+
+Prenatal Genetics
+
+Sensory Disorders (Eye, Ear, Pain)
+
+Internal Organs and Endocrinology
+
+Skeletal, Connective Tissue, Ectodermal and Skin Conditions
+
+Cardiovascular Conditions
+
+Inborn Errors of Metabolism
+
+Immunology and Hematopoietic System
+
+Intellectual Disability
+
+Neurogenetic and Psychiatric Conditions
+
+Neuromuscular Conditions
+
+Topics 13–26: approaches and themes across conditions
+
+Multiple Malformation/Anomalies Syndromes Complex syndromes and cytogenetic disorders with multiple symptoms.
+
+Cytogenetics, Genome Variation and Architecture Genomic variation and genome structure not necessarily linked to a specific phenotype (e.g. splicing mechanisms, origin of ring chromosomes); studies of chromosome and genome architecture.
+
+Bioinformatics, Statistical Methods and AI Bioinformatics, machine learning and statistical approaches in genomics and other -omics.
+
+Large-Scale Genomics (GWAS) and Other -Omics Association Studies Genetics of complex diseases and traits; GWAS results for rare and common variants; functional follow-up of GWAS; large-scale association studies based on other -omics data (e.g. metabolomics, proteomics).
+
+Genetic Epidemiology (e.g. Mendelian Randomization) The role of genomics and other -omics in personalised medicine, epidemiology and public health, and improved methods for these studies, including Mendelian randomisation.
+
+Pharmacogenomics and Drug Repurposing Genetics and genomics of drug response, including adverse reactions; repurposed or off-label use of existing drugs for (common) genetic diseases. For drug repurposing in a specific rare disease, Topic 24 may fit better.
+
+Population Genetics and Evolutionary Genetics Population genetics and evolutionary genetics.
+
+Genomics of Rare Diseases Work relevant to many rare diseases, not to one specific phenotype (unlike Topics 1–12), e.g. new technologies for rare disease research and diagnostics, or analyses of large, mixed cohorts of rare diseases.
+
+Wet & Dry Lab Improvements for Diagnostics General technical approaches and quality control in genetic diagnostics and research.
+
+Functional Genomics Biology and function of the genome, including epigenetics.
+
+New Technologies Brand-new concepts or genomic technologies, and the evaluation of their potential.
+
+Treatments for Genetic Disorders New therapeutic options for genetic disorders.
+
+Genetic Counselling / Services / Education Genetic counselling, education and public services.
+
+Ethical, Legal and Psychosocial Aspects in Genetics Psychological, ethical and legal issues in genetics.
+
+Read the Abstract Submission Guidelines
+
+ESHG Conference Organiser
+
+Wiener Medizinische Akademie GmbH
+
+Alser Strasse 4, 1090 Vienna
+
+Austria
+
+Austrian VAT: ATU 44511907
+
+Dutch VAT: NL824305887B01
+
+FN 168190P
+
++43 1 405 13 83 35
+
+conference(at)eshg.org
+
+www.eshg.org
+
+FAQs
+
+Keep me informed
+
+Contact
+
+General Terms and Conditions
+
+Data Protection Policy acc. EU-GDPR
+
+Legal Notice
+
+Toggle Sliding Bar Area
+
+Page load link
+
+Manage Cookie Consent
+
+We use cookies to optimise our website and our service.
+
+Functional
+
+Functional
+
+Always active
+
+The technical storage or access is strictly necessary for the legitimate purpose of enabling the use of a specific service explicitly requested by the subscriber or user, or for the sole purpose of carrying out the transmission of a communication over an electronic communications network.
+
+Preferences
+
+Preferences
+
+The technical storage or access is necessary for the legitimate purpose of storing preferences that are not requested by the subscriber or user.
+
+Statistics
+
+Statistics
+
+The technical storage or access that is used exclusively for statistical purposes.
+The technical storage or access that is used exclusively for anonymous statistical purposes. Without a subpoena, voluntary compliance on the part of your Internet Service Provider, or additional records from a third party, information stored or retrieved for this purpose alone cannot usually be used to identify you.
+
+Marketing
+
+Marketing
+
+The technical storage or access is required to create user profiles to send advertising, or to track the user on a website or across several websites for similar marketing purposes.
+
+Manage options
+
+Manage services
+
+Manage {vendor_count} vendors
+
+Read more about these purposes
+
+Accept cookies
+Deny
+View preferences
+Save preferences
+View preferences
+
+{title}
+
+{title}
+
+{title}
+
+Manage consent
+
+Go to Top
+
+---- links on the page ----
+Facebook -> https://www.facebook.com/eshg.org/
+LinkedIn -> https://www.linkedin.com/company/103328764/admin/dashboard/
+Instagram -> https://www.instagram.com/eshgsociety/
+YouTube -> https://www.youtube.com/channel/UCcllgyYUiBwgYEWJ-HjyORA/featured
+X -> https://twitter.com/eshgsociety
+(no text) -> https://itunes.apple.com/app/european-soc-of-human-genetic/id1390551688?mt=8
+(no text) -> https://play.google.com/store/apps/details?id=org.eshg.eshg2018
+ESHG Website -> https://www.eshg.org/
+Registration -> https://2027.eshg.org/index.php/myconference/registration/
+Membership -> https://www.eshg.org/membership/membership-fees
+(no text) -> https://2027.eshg.org/
+Programme -> https://2027.eshg.org/programme-at-a-glance/
+Speakers -> https://2027.eshg.org/programme-at-a-glance/speakers/
+Session Type Descriptions -> https://2027.eshg.org/programme-at-a-glance/session-type-descriptions/
+Abstracts -> https://2027.eshg.org/abstracts/
+Fellowship Information -> https://2027.eshg.org/abstracts/fellowship-information/
+ESHG Early Career Awards -> https://2027.eshg.org/abstracts/early-career-awards-2/
+Pre-conference Courses -> https://2027.eshg.org/satellite-meetings/eshg-courses/
+Registration -> https://2027.eshg.org/registration/
+Attend -> https://2027.eshg.org/general-information/
+Venue & Location -> https://2027.eshg.org/general-information/location-venue/
+Accommodation -> https://2027.eshg.org/general-information/accommodation/
+Do you need a visa? -> https://2027.eshg.org/general-information/do-you-need-a-visa/
+Networking Events -> https://2027.eshg.org/general-information/official-events/
+Insider tips on exploring the conference -> https://2027.eshg.org/general-information/insider-tips/
+FAQs -> https://2027.eshg.org/general-information/faqs/
+About -> https://2027.eshg.org/myconference/welcome/
+Offices & Committees -> https://2027.eshg.org/myconference/committees/
+We hear you -> https://2027.eshg.org/myconference/we-hear-you/
+Keep me informed -> https://2027.eshg.org/myconference/keep-me-informed/
+Media -> https://www.eshg.org/index.php?id=930
+Social Media Policy -> https://2027.eshg.org/myconference/social-media-policy/
+e-literature and future meetings -> https://2027.eshg.org/myconference/e-literature-and-future-meetings/
+Data Protection Policy acc. EU-GDPR -> https://2027.eshg.org/myconference/data-protection-policy/
+General Terms and Conditions -> https://2027.eshg.org/myconference/general-terms-and-conditions/
+Contact -> https://2027.eshg.org/contact/
+Industry -> https://2027.eshg.org/industry/
+Exhibition -> https://2027.eshg.org/exhibition/
+Sponsors -> https://2027.eshg.org/sponsors/
+Corporate Sessions & Presentations -> https://2027.eshg.org/satellite-meetings/corporate-sessions/
+je -> https://2027.eshg.org/author/je/
+Abstract Submission Guidelines -> https://2027.eshg.org/abstracts/abstract-submission/
+Access submission portal -> https://www.abstractsonline.com/dashboard/login.asp?aId=2609&targetMKey=%7B1DAEE692-94EB-46F1-A3C0-C51DFE34EE02%7D&targetMod=submit
+www.eshg.org -> http://www.eshg.org/
+Legal Notice -> https://2027.eshg.org/legal-notice/
+(no text) -> https://www.facebook.com/eshg.org/?locale=de_DE
+(no text) -> https://www.linkedin.com/company/eshg-society/posts/?feedView=all
+(no text) -> https://bsky.app/profile/eshg.bsky.social
+Read more about these purposes -> https://cookiedatabase.org/tcf/purposes/

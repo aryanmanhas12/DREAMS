@@ -1,0 +1,242 @@
+url: https://www.ebi.ac.uk/training/
+final: https://www.ebi.ac.uk/training/
+status: 200
+source: chrome
+read: 2026-12-30T03:20:28.044Z
+chars: 3174
+
+×
+
+Search all of EMBL-EBI
+
+EMBL-EBI
+Search
+About us
+Training
+Research
+Services
+EMBL-EBI home
+
+Login
+Register
+
+EMBL-EBI Training
+Delivering world-class training in data-driven life sciences.
+
+Search our courses, webinars and online tutorials
+
+Featured courses
+
+Live Webinar
+An introduction to EMBL-EBI resources
+
+Open | 20 January 2027 | Online
+Virtual Course
+Single-cell RNA-seq analysis with Python
+
+Applications close: 10 January 2027 | 12 – 16 April 2027 | Online
+Course at EMBL-EBI
+Introduction to metabolomics analysis
+
+Applications close: 31 January 2027 | 17 – 21 May 2027 | European Bioinformatics Institute, United Kingdom
+
+Live training
+
+View opportunities to join us, either virtually or in person, to learn with other scientists from around the world.
+
+On-demand training
+
+Dive straight into learning through our online tutorials and library of recorded webinars anytime, anywhere.
+
+Support for trainers
+
+Looking for bioinformatics training inspiration? Find out how we support trainers and educators in bioinformatics.
+
+Edit
+
+Competency Hub
+
+Visit the Competency Hub to browse competencies, career profiles and training resources to advance your career. Find professional standards in nine areas of computational biology and life sciences.
+
+Meet our trainers
+
+Get to know the trainers behind EMBL-EBI training.
+
+Our partnerships
+
+We work with others around the world to build competence and capacity in the data-driven life sciences.
+
+The Training team
+
+Learn more about the people coordinating EMBL-EBI’s external training activities.
+
+Bring the training to you
+
+Find out how we can work with you to deliver a course tailored to the needs of your institute.
+
+About our training
+
+Discover more about our approach to developing, delivering, and supporting bioinformatics training.
+
+EMBL-EBI services training
+
+Browse live and on-demand training content from our extensive catalogue focussing on different EMBL-EBI services.
+
+News from across EMBL
+
+Explore EMBL’s events programme
+
+Sign up for EMBL topic newsletters
+
+Read the EMBL-EBI training blog
+
+Need help?
+
+Help and support
+
+Terms and conditions
+
+Follow us
+
+Edit
+
+EMBL-EBI Training is part of the ELIXIR infrastructure
+
+The EMBL-EBI Training Programme contributes to the ELIXIR Training Platform
+
+EMBL-EBI is the home for big data in biology.
+
+We help scientists exploit complex information to make discoveries that benefit humankind.
+
+Services
+
+Data resources and tools
+
+Data submission
+
+Support and feedback
+
+Licensing
+
+Long-term data preservation
+
+Research
+
+Publications
+
+Research groups
+
+Postdocs
+and
+PhDs
+
+Training
+
+Live training
+
+On-demand training
+
+Support for trainers
+
+Contact organisers
+
+Industry
+
+Members Area
+
+Contact Industry team
+
+About
+
+FAQ
+
+Contact us
+
+Events
+
+Jobs
+
+News
+
+People and groups
+
+Intranet for staff
+
+EMBL-EBI, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, UK.
+
+Tel: +44 (0)1223 49 44 44
+
+Full contact details
+
+Copyright © EMBL 2026
+
+EMBL-EBI is part of the
+European Molecular Biology Laboratory
+
+Terms of use
+
+Edit
+
+This website requires cookies, and the limited processing of your personal data in order to function. By using the site you are agreeing to this as outlined in our Privacy Notice and Terms of Use .
+I agree, dismiss this banner
+
+---- links on the page ----
+EMBL-EBI -> https://www.ebi.ac.uk/
+About us -> https://www.ebi.ac.uk/about
+Training -> https://www.ebi.ac.uk/training
+Research -> https://www.ebi.ac.uk/research
+Services -> https://www.ebi.ac.uk/services
+Login -> https://www.ebi.ac.uk/training/user/login
+Register -> https://www.ebi.ac.uk/training/user/register
+An introduction to EMBL-EBI resources -> https://www.ebi.ac.uk/training/events/introduction-embl-ebi-resources-2027
+Single-cell RNA-seq analysis with Python -> https://www.ebi.ac.uk/training/events/single-cell-rna-seq-analysis-python-2027
+Introduction to metabolomics analysis -> https://www.ebi.ac.uk/training/events/introduction-metabolomics-analysis-2027
+Live training -> https://www.ebi.ac.uk/training/live-events
+On-demand training -> https://www.ebi.ac.uk/training/on-demand
+Support for trainers -> https://www.ebi.ac.uk/training/trainer-support
+Edit -> https://www.ebi.ac.uk/node/181425
+Competency Hub -> https://competency.ebi.ac.uk/
+Meet our trainers -> https://www.ebi.ac.uk/training/trainers
+Our partnerships -> https://www.ebi.ac.uk/training/our-partnerships
+The Training team -> https://www.ebi.ac.uk/about/teams/training/
+Bring the training to you -> https://www.ebi.ac.uk/training/tailored
+About our training -> https://www.ebi.ac.uk/training/about
+EMBL-EBI services training -> https://www.ebi.ac.uk/training/services/
+Explore EMBL’s events programme -> https://www.embl.org/events/
+Sign up for EMBL topic newsletters -> https://embl.us13.list-manage.com/subscribe?u=03514d4ffac1e7f3086502eab&id=b9f46bb4da
+Read the EMBL-EBI training blog -> https://www.ebi.ac.uk/training/blog
+Help and support -> https://www.ebi.ac.uk/training/help-and-support
+Terms and conditions -> https://www.ebi.ac.uk/training/terms-and-conditions
+(no text) -> https://www.linkedin.com/showcase/embl-ebi-training/
+(no text) -> https://bsky.app/profile/training.ebi.embl.org
+(no text) -> https://www.youtube.com/user/EBImedia
+(no text) -> https://www.facebook.com/EMBLEvents
+(no text) -> https://www.instagram.com/emblevents/
+Edit -> https://www.ebi.ac.uk/node/181401
+EMBL-EBI Training is part of the ELIXIR infrastructure -> https://www.elixir-europe.org/platforms/training
+EMBL-EBI is the home for big data in biology. -> https://www.ebi.ac.uk/about/our-impact
+Data resources and tools -> https://www.ebi.ac.uk/services/data-resources-and-tools
+Data submission -> https://www.ebi.ac.uk/submission
+Support and feedback -> https://www.ebi.ac.uk/support
+Licensing -> https://www.ebi.ac.uk/licencing
+Long-term data preservation -> https://www.ebi.ac.uk/long-term-data-preservation
+Publications -> https://www.ebi.ac.uk/research/publications
+Research groups -> https://www.ebi.ac.uk/research/groups
+Postdocs -> https://www.ebi.ac.uk/research/postdocs
+PhDs -> https://www.ebi.ac.uk/research/eipp
+Contact organisers -> https://www.ebi.ac.uk/training/contact-us
+Industry -> https://www.ebi.ac.uk/industry
+Members Area -> https://www.ebi.ac.uk/industry/private/members-area/
+Contact Industry team -> https://www.ebi.ac.uk/industry/contact-us
+FAQ -> https://www.ebi.ac.uk/about/faq
+Contact us -> https://www.ebi.ac.uk/about/contact
+Events -> https://www.ebi.ac.uk/about/events
+Jobs -> https://www.ebi.ac.uk/about/jobs
+News -> https://www.ebi.ac.uk/about/news
+People and groups -> https://www.ebi.ac.uk/about/people
+Intranet for staff -> https://intranet.ebi.ac.uk/
+EMBL-EBI, Wellcome Genome Campus, Hinxton, Cambridgeshire, CB10 1SD, UK. -> https://www.google.co.uk/maps/place/Hinxton,+Saffron+Walden+CB10+1SD/@52.0815334,0.1891518,17z/data=!3m1!4b1!4m5!3m4!1s0x47d87ccbfbd2538b:0x7bbdb4cde2779ff3!8m2!3d52.0800838!4d0.186415
+European Molecular Biology Laboratory -> https://www.embl.org/
+Terms of use -> https://www.ebi.ac.uk/about/terms-of-use
+Edit -> https://www.ebi.ac.uk/node/106902
+Privacy Notice -> https://www.ebi.ac.uk/data-protection/privacy-notice/embl-ebi-public-website

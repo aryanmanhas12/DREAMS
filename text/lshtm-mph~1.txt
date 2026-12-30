@@ -1,0 +1,1622 @@
+url: https://www.lshtm.ac.uk/study/courses/masters-degrees/public-health
+final: https://www.lshtm.ac.uk/study/courses/masters-degrees/public-health
+status: 403
+source: chrome
+read: 2026-12-30T03:20:28.044Z
+chars: 53727
+
+Consent
+Details
+[#IABV2SETTINGS#]
+About
+
+This website uses cookies
+
+We use cookies to analyse our traffic and improve user experience. Some are classified as strictly necessary because they help to ensure functionality of the site, whilst others are optional and require your consent. Show more
+
+[#GPC_BANNER_ICON#]
+[#GPC_TOAST_TEXT#]
+
+Consent Selection
+
+Necessary
+
+Functional
+
+Analytics
+
+Marketing
+
+Show details
+
+Details
+
+Necessary 49
+
+Necessary cookies help make the website usable by enabling basic functions like page navigation and access to secure areas of the site. The website cannot function properly without these cookies.
+
+Amazon
+1 Learn more about this provider
+
+tab.viz.session.management.roots Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Canva
+3 Learn more about this provider
+
+_cfuvid This cookie is used to distinguish between humans and bots.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ASI The cookie is necessary for secure log-in and the detection of any spam or abuse of the website.
+Maximum Storage Duration : Session Type : HTTP Cookie
+CDI The cookie is necessary for secure log-in and the detection of any spam or abuse of the website.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+Cloudflare
+1 Learn more about this provider
+
+cf.turnstile.u This cookie is used to distinguish between humans and bots.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Google
+4 Learn more about this provider
+
+Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.
+test_cookie Used to check if the user's browser supports cookies.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+_GRECAPTCHA This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website.
+Maximum Storage Duration : 180 days Type : HTTP Cookie
+rc::a This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+rc::c This cookie is used to distinguish between humans and bots.
+Maximum Storage Duration : Session Type : HTML Local Storage
+LinkedIn
+2 Learn more about this provider
+
+bcookie Used in order to detect spam and improve the website's security.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+li_gc Stores the user's cookie consent state for the current domain
+Maximum Storage Duration : 180 days Type : HTTP Cookie
+Mailchimp
+3 Learn more about this provider
+
+_abck Used to detect and defend against replay-cookie-attacks – The cookie is necessary for the security and integrity of the website.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+bm_sz Used in context with the website's BotManager. The BotManager detects, categorizes and compiles reports on potential bots trying to access the website.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+ak_bmsc This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+Microsoft
+16 Learn more about this provider
+
+`` Used by Microsoft Power BI platform to display graphics on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+ARRAffinity [x3] Used to distribute traffic to the website on several servers in order to optimise response times.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ARRAffinitySameSite [x3] Used to distribute traffic to the website on several servers in order to optimise response times.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ASLBSA This cookie is used in context with load balancing - This optimizes the response rate between the visitor and the site, by distributing the traffic load on multiple network links or servers.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ASLBSACORS Preserves users states across page requests.
+Maximum Storage Duration : Session Type : HTTP Cookie
+GeocoderCache#objects Pending
+Maximum Storage Duration : Persistent Type : IndexedDB
+AI_buffer_1 Pending
+Maximum Storage Duration : Session Type : HTML Local Storage
+AI_sentBuffer_1 Pending
+Maximum Storage Duration : Session Type : HTML Local Storage
+manifests.artifacts Used by Microsoft Power BI platform to display graphics on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+manifests.extensions Used by Microsoft Power BI platform to display graphics on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+manifests.products Used by Microsoft Power BI platform to display graphics on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+manifests.tabs Used by Microsoft Power BI platform to display graphics on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+New Relic
+1 Learn more about this provider
+
+JSESSIONID Preserves users states across page requests.
+Maximum Storage Duration : Session Type : HTTP Cookie
+Soundcloud
+1 Learn more about this provider
+
+datadome Used in context with the website's BotManager. The BotManager detects, categorizes and compiles reports on potential bots trying to access the website.
+Maximum Storage Duration : Session Type : HTTP Cookie
+
+canva.com
+linkedin.com
+t.co
+vimeo.com
+
+5
+
+__cf_bm [x5] This cookie is used to distinguish between humans and bots. This is beneficial for the website, in order to make valid reports on the use of their website.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+
+canva.com
+vimeo.com
+
+2
+
+cf_clearance [x2] This cookie is used to distinguish between humans and bots.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+content.powerapps.com
+2
+
+ai_session Preserves users states across page requests.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+cookietest This cookie is used to determine if the visitor has accepted the cookie consent box.
+Maximum Storage Duration : Session Type : HTTP Cookie
+crm.student-crm.com
+1
+
+ECRM Pending
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+discover.lshtm.ac.uk
+1
+
+__Secure-UqZBpD3n3naPU20-9Fvn5i-TSO9FpshbYtbA9YCEpg3UXgo_ Pending
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+forms.student-crm.com
+1
+
+CAKEPHP Preserves users states across page requests.
+Maximum Storage Duration : Session Type : HTTP Cookie
+
+giftaid.lshtm.ac.uk
+consent.cookiebot.com
+
+2
+
+CookieConsent [x2] Stores the user's cookie consent state for the current domain
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+static-assets-cdn.i.cloud.panopto.eu
+1
+
+testcookie This cookie determines whether the browser accepts cookies.
+Maximum Storage Duration : Session Type : HTTP Cookie
+widget.sndcdn.com
+1
+
+sc_anonymous_id Used in context with the 3D-view-function on the website.
+Maximum Storage Duration : 10 years Type : HTTP Cookie
+www.sensusaccess.com
+1
+
+ASP.NET_SessionId Preserves the visitor's session state across page requests.
+Maximum Storage Duration : Session Type : HTTP Cookie
+
+Functional 9
+
+Functional cookies are used to remember information that changes the way the website behaves or looks for each visitor. They are important to improve the user experience and make the site more user-friendly.
+
+European Union
+5 Learn more about this provider
+
+theoplayer-cache-database#cachingTask Used to make live streaming of video content more efficient.
+Maximum Storage Duration : Persistent Type : IndexedDB
+theoplayer-cache-database#licences Used to make live streaming of video content more efficient.
+Maximum Storage Duration : Persistent Type : IndexedDB
+theoplayer-cache-database#manifest Used to make live streaming of video content more efficient.
+Maximum Storage Duration : Persistent Type : IndexedDB
+theoplayer-cache-database#segment Used to make live streaming of video content more efficient.
+Maximum Storage Duration : Persistent Type : IndexedDB
+theoplayer-cache-database#segmentMetadata Used to make live streaming of video content more efficient.
+Maximum Storage Duration : Persistent Type : IndexedDB
+LinkedIn
+1 Learn more about this provider
+
+lidc Registers which server-cluster is serving the visitor. This is used in context with load balancing, in order to optimize user experience.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+Tableau
+2 Learn more about this provider
+
+tableau_locale The cookie determines the preferred language and country-setting of the visitor - This allows the website to show content most relevant to that region and language.
+Maximum Storage Duration : Session Type : HTTP Cookie
+tableau_public_negotiated_locale Used in context with the language setting on the website. Facilitates the translation into the preferred language of the visitor.
+Maximum Storage Duration : Session Type : HTTP Cookie
+lshtm.cloud.panopto.eu
+1
+
+UserSettings This cookie is used to determine the preferred quality of video content, this is based on visitor settings.
+Maximum Storage Duration : 400 days Type : HTTP Cookie
+
+Analytics 23
+
+Analytics cookies help understand how visitors interact with the website by collecting and reporting information anonymously. This can help identify issues and necessary improvements, as well as what content is useful to users.
+
+Anchor FM
+1 Learn more about this provider
+
+sentryReplaySession Registers data on visitors' website-behaviour. This is used for internal analysis and website optimization.
+Maximum Storage Duration : Session Type : HTML Local Storage
+Canva
+2 Learn more about this provider
+
+analytics_event_v2#analytics_event_metadata Allows queries from third-party database for implementation of visual content.
+Maximum Storage Duration : Persistent Type : IndexedDB
+analytics_event_v2#analytics_event_v2 Allows queries from third-party database for implementation of visual content.
+Maximum Storage Duration : Persistent Type : IndexedDB
+European Union
+3 Learn more about this provider
+
+_pk_id# Collects statistics on the user's visits to the website, such as the number of visits, average time spent on the website and what pages have been read.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+_pk_ses# Used by Piwik Analytics Platform to track page requests from the visitor during the session.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+theoplayer-session-id Collects data on visitor interaction with the website's video-content. This data is used to make the website's video-content more relevant towards the visitor.
+Maximum Storage Duration : Session Type : HTML Local Storage
+Microsoft
+8 Learn more about this provider
+
+_clck [x2] Collects data on the user’s navigation and behavior on the website. This is used to compile statistical reports and heatmaps for the website owner.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+_clsk [x3] Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator.
+Maximum Storage Duration : Session Type : HTTP Cookie
+WFESessionId Stores data on the time spent on the website and its sub-pages, during the current session.
+Maximum Storage Duration : Session Type : HTTP Cookie
+c.gif Collects data on the user’s navigation and behavior on the website. This is used to compile statistical reports and heatmaps for the website owner.
+Maximum Storage Duration : Session Type : Pixel Tracker
+_cltk Registers statistical data on users' behaviour on the website. Used for internal analytics by the website operator.
+Maximum Storage Duration : Session Type : HTML Local Storage
+Monsido
+1 Learn more about this provider
+
+[empty name] Pending
+Maximum Storage Duration : Session Type : Pixel Tracker
+New Relic
+1 Learn more about this provider
+
+NRBA_SESSION::# Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Soundcloud
+1 Learn more about this provider
+
+number(#) Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Session Type : HTML Local Storage
+Twitter Inc.
+1 Learn more about this provider
+
+personalization_id This cookie is set by Twitter - The cookie allows the visitor to share content from the website onto their Twitter profile.
+Maximum Storage Duration : 400 days Type : HTTP Cookie
+Vimeo
+2 Learn more about this provider
+
+vuid Collects data on the user's visits to the website, such as which pages have been read.
+Maximum Storage Duration : 2 years Type : HTTP Cookie
+SESSION_STORAGE_ID_PICOX_SESSION_ID Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Session Type : HTML Local Storage
+content.powerapps.com
+1
+
+ai_user Used by Microsoft Application Insights software to collect statistical usage and telemetry information. The cookie stores a unique identifier to recognize users on returning visits over time.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+
+counter.theconversation.com
+counter.theconversation.edu.au
+
+2
+
+content/#/count.gif [x2] Pending
+Maximum Storage Duration : Session Type : Pixel Tracker
+
+Marketing 61
+
+Marketing cookies are used to track visitors across websites. The intention is to display adverts that are relevant and engaging for the individual user and thereby more valuable for publishers and third party advertisers.
+
+Meta Platforms, Inc.
+5 Learn more about this provider
+
+_fbp [x2] Used by Facebook to deliver a series of advertisement products such as real time bidding from third party advertisers.
+Maximum Storage Duration : 3 months Type : HTTP Cookie
+fbssls_ Collects data on the visitor’s use of the comment system on the website, and what blogs/articles the visitor has read. This can be used for marketing purposes.
+Maximum Storage Duration : Session Type : HTML Local Storage
+lastExternalReferrer Detects how the user reached the website by registering their last URL-address.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+lastExternalReferrerTime Detects how the user reached the website by registering their last URL-address.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Canva
+6 Learn more about this provider
+
+ab.storage.deviceId.#-#-#-#-# [x2] Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ab.storage.sessionId.#-#-#-#-# [x2] Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ab.storage.userId.#-#-#-#-# [x2] Collects information on user behaviour on multiple websites. This information is used in order to optimize the relevance of advertisement on the website.
+Maximum Storage Duration : Session Type : HTTP Cookie
+Google
+10 Learn more about this provider
+
+Some of the data collected by this provider is for the purposes of personalization and measuring advertising effectiveness. The provider may use the IP Addresses for ads measurement and ads personalization.
+_ga [x2] Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.
+Maximum Storage Duration : 2 years Type : HTTP Cookie
+_ga_# [x2] Used to send data to Google Analytics about the visitor's device and behavior. Tracks the visitor across devices and marketing channels.
+Maximum Storage Duration : 2 years Type : HTTP Cookie
+_gcl_au [x2] Used by Google AdSense for experimenting with advertisement efficiency across websites using their services.
+Maximum Storage Duration : 3 months Type : HTTP Cookie
+NID Registers a unique ID that identifies a returning user's device. The ID is used for targeted ads.
+Maximum Storage Duration : 6 months Type : HTTP Cookie
+pagead/1p-user-list/# Tracks if the user has shown interest in specific products or events across multiple websites and detects how the user navigates between sites. This is used for measurement of advertisement efforts and facilitates payment of referral-fees between websites.
+Maximum Storage Duration : Session Type : Pixel Tracker
+ccm/conversion/655762862/ Pending
+Maximum Storage Duration : Session Type : Pixel Tracker
+_gcl_ls Tracks the conversion rate between the user and the advertisement banners on the website - This serves to optimise the relevance of the advertisements on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Mailchimp
+1 Learn more about this provider
+
+_mcid This cookie registers data on the visitor. The information is used to optimize advertisement relevance.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+Microsoft
+7 Learn more about this provider
+
+MR [x2] Used to track visitors on multiple websites, in order to present relevant advertisement based on the visitor's preferences.
+Maximum Storage Duration : 7 days Type : HTTP Cookie
+MUID [x2] Used widely by Microsoft as a unique user ID. The cookie enables user tracking by synchronising the ID across many Microsoft domains.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+SRM_B Tracks the user’s interaction with the website’s search-bar-function. This data can be used to present the user with relevant products or services.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+ANONCHK Registers data on visitors from multiple visits and on multiple websites. This information is used to measure the efficiency of advertisement on websites.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+SM Registers a unique ID that identifies the user's device during return visits across websites that use the same ad network. The ID is used to allow targeted ads.
+Maximum Storage Duration : Session Type : HTTP Cookie
+Soundcloud
+2 Learn more about this provider
+
+dd_testcookie This cookie determines whether the browser accepts cookies.
+Maximum Storage Duration : Session Type : HTTP Cookie
+ddSession_datadome Stores a session token used by a bot protection service to tell human visitors apart from automated traffic. Helps protect the website and embedded content against malicious automated activity.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Spotify
+2 Learn more about this provider
+
+sp_landing Used to implement audio-content from Spotify on the website. Can also be used to register user interaction and preferences in context with audio-content - This can serve statistics and marketing purposes.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+sp_t Used to implement audio-content from Spotify on the website. Can also be used to register user interaction and preferences in context with audio-content - This can serve statistics and marketing purposes.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+Twitter Inc.
+3 Learn more about this provider
+
+i/adsct [x2] The cookie is used by Twitter.com in order to determine the number of visitors accessing the website through Twitter advertisement content.
+Maximum Storage Duration : Session Type : Pixel Tracker
+muc_ads Collects data on user behaviour and interaction in order to optimize the website and make advertisement on the website more relevant.
+Maximum Storage Duration : 400 days Type : HTTP Cookie
+Vimeo
+9 Learn more about this provider
+
+__cf_ob Used to support bot detection and security checks that help keep the requested content available.
+Maximum Storage Duration : Session Type : HTTP Cookie
+_cfPre_tabId Stores a random identifier for the current browser tab so a security check works consistently when several tabs are open.
+Maximum Storage Duration : Session Type : HTML Local Storage
+COOKIE_ID_PICOX_ID Used to track user’s interaction with embedded content.
+Maximum Storage Duration : 1 year Type : HTTP Cookie
+orionV3#identity Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : IndexedDB
+picox#events Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : IndexedDB
+LOCAL_STORAGE_ID_PICOX_ID Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+LOCAL_STORAGE_ID_VIMEO_PLAYER Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+PLAYER_PICOX_SAMPLING_SEED Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+SESSION_STORAGE_ID_PICOX_ID Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Session Type : HTML Local Storage
+YouTube
+12 Learn more about this provider
+
+__Secure-ROLLOUT_TOKEN Used to track user’s interaction with embedded content.
+Maximum Storage Duration : 180 days Type : HTTP Cookie
+__Secure-YEC Stores the user's video player preferences using embedded YouTube video
+Maximum Storage Duration : Session Type : HTTP Cookie
+__Secure-YNID Used to track user’s interaction with embedded content.
+Maximum Storage Duration : 180 days Type : HTTP Cookie
+LAST_RESULT_ENTRY_KEY Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Session Type : HTTP Cookie
+LogsDatabaseV2:V#||LogsRequestsStore Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : IndexedDB
+ServiceWorkerLogsDatabase#SWHealthLog Necessary for the implementation and functionality of YouTube video-content on the website.
+Maximum Storage Duration : Persistent Type : IndexedDB
+TESTCOOKIESENABLED Used to track user’s interaction with embedded content.
+Maximum Storage Duration : 1 day Type : HTTP Cookie
+VISITOR_INFO1_LIVE Tries to estimate the users' bandwidth on pages with integrated YouTube videos.
+Maximum Storage Duration : 180 days Type : HTTP Cookie
+YSC Registers a unique ID to keep statistics of what videos from YouTube the user has seen.
+Maximum Storage Duration : Session Type : HTTP Cookie
+yt-icons-last-purged Necessary for the implementation and functionality of YouTube video-content on the website.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+ytidb::LAST_RESULT_ENTRY_KEY Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+YtIdbMeta#databases Used to track user’s interaction with embedded content.
+Maximum Storage Duration : Persistent Type : IndexedDB
+static.ads-twitter.com
+4
+
+_twpid [x2] Pending
+Maximum Storage Duration : Session Type : HTTP Cookie
+_twsid [x2] Stores a session identifier set by an advertising pixel, used together with a visitor identifier to measure conversions and attribute them to advertising campaigns.
+Maximum Storage Duration : Session Type : HTTP Cookie
+
+Unclassified 15
+
+Unclassified cookies are ones that are in the process of being classified.
+
+Canva
+6 Learn more about this provider
+
+analytics-clock-skew Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+_ASI_PROBE Pending
+Maximum Storage Duration : Session Type : HTTP Cookie
+CCDA Pending
+Maximum Storage Duration : Session Type : HTTP Cookie
+CL Pending
+Maximum Storage Duration : 180 days Type : HTTP Cookie
+leadership_lock#leadership_lock Pending
+Maximum Storage Duration : Persistent Type : IndexedDB
+persisted_data_registry#persisted_data_registry Pending
+Maximum Storage Duration : Persistent Type : IndexedDB
+European Union
+7 Learn more about this provider
+
+THEOplayer.license Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+THEOplayer.textTrackStyle.backgroundColor Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+THEOplayer.textTrackStyle.edgeStyle Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+THEOplayer.textTrackStyle.fontColor Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+THEOplayer.textTrackStyle.fontFamily Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+THEOplayer.textTrackStyle.fontSize Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+THEOplayer.textTrackStyle.windowColor Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+Mixcloud
+2 Learn more about this provider
+
+mx:relay:circuit-breaker Pending
+Maximum Storage Duration : Persistent Type : HTML Local Storage
+mx_analytics_session_id Pending
+Maximum Storage Duration : Session Type : HTML Local Storage
+Cross-domain consent [#BULK_CONSENT_DOMAINS_COUNT#]
+[#BULK_CONSENT_TITLE#]
+List of domains your consent applies to: [#BULK_CONSENT_DOMAINS#]
+Cookie declaration last updated on 12/17/26 by Cookiebot
+
+[#IABV2_TITLE#] [#IABV2_BODY_INTRO#]
+[#IABV2_BODY_LEGITIMATE_INTEREST_INTRO#]
+[#IABV2_BODY_PREFERENCE_INTRO#]
+
+[#IABV2_LABEL_PURPOSES#]
+[#IABV2_BODY_PURPOSES_INTRO#]
+[#IABV2_BODY_PURPOSES#]
+
+[#IABV2_LABEL_FEATURES#]
+[#IABV2_BODY_FEATURES_INTRO#]
+[#IABV2_BODY_FEATURES#]
+
+[#IABV2_LABEL_PARTNERS#]
+[#IABV2_BODY_PARTNERS_INTRO#]
+[#IABV2_BODY_PARTNERS#]
+
+About
+
+Cookies are small text files stored on a device to remember information about the user. This website uses different types of cookies, including some which are placed by third party services that appear on our pages.
+
+We are allowed to store cookies on your device if they are strictly necessary for the operation of this site. For all other types of cookies, we need your permission.
+
+You can at any time change or withdraw your consent via the cookies page.
+
+Learn more about who we are and how we process personal data in our privacy notices .
+
+Do not sell or share my personal information
+Reject all Accept selection Customise
+Accept all
+
+Skip to content
+
+Close
+
+LSHTM
+
+All
+Centres
+Courses
+Events
+News
+People
+Projects
+
+- Any -
+
+Centres
+
+Courses
+
+Events
+
+News
+
+People
+
+Projects
+
+Search the site
+
+Found 0 results for your search. Showing 0 to 0 .
+
+0
+0
+0
+1
+
+No results could be found for your search.
+
+x Close Search
+
+Close
+
+Home
+
+Study with us
+
+Courses
+
+Master's degrees
+
+Modules
+
+Doctoral degrees
+
+Short courses
+
+Professional development
+
+Health and data programmes
+
+Infectious and tropical diseases programmes
+
+Population health programmes
+
+Public health and policy programmes
+
+Ways to study
+
+Changes to courses
+
+Request a prospectus
+
+Doctoral degrees
+
+Fees and funding
+
+International
+
+Visas and immigration
+
+How to apply
+
+Location and campus
+
+Visit us
+
+Open days
+
+Individual & group visits
+
+Meet us
+
+Access and widening participation
+
+Student experience
+
+New students
+
+Frequently asked questions
+
+Research and impact
+
+Centres, groups and projects
+
+Faculties and MRC units
+
+Research collaboration
+
+Research in action
+
+Open Research at LSHTM
+
+Library, Archive & Open Research Services
+
+Research governance and integrity
+
+News and events
+
+News
+
+Events
+
+Blogs
+
+Expert opinion
+
+About us
+
+Introducing LSHTM
+
+Faculties and MRC units
+
+Organisation
+
+Alumni
+
+Working at LSHTM
+
+Online gift store
+
+Term and holiday dates
+
+Sustainability
+
+Health Information Integrity Network
+
+Public engagement
+
+Contact us
+
+Partner with us
+
+Bespoke training
+
+Consultancy
+
+Contract and commissioned research
+
+Education partnerships
+
+Intercalation partnerships
+
+Partner stories
+
+Support us
+
+Give online
+
+LSHTM Scholarship Fund
+
+Legacies and in memory giving
+
+Ways of giving
+
+Your gift in action
+
+Fundraising priorities
+
+Get in touch
+
+LSHTM intranet
+
+Virtual Student Hub
+
+Webmail
+
+Moodle
+
+People search
+
+Alumni
+
+Press
+
+London School of Hygiene & Tropical Medicine
+
+Switch to low bandwidth version
+Dismiss
+
+View full site
+Dismiss
+
+Menu
+Search
+
+Breadcrumb
+
+Home
+
+Study with us
+
+Courses
+
+Master's degrees
+
+Public Health
+
+Overview
+
+Overview
+Structure
+Fees & funding
+Entry requirements
+How to apply
+Careers
+
+A Rohingya mother and her child use a chlorinated hand washing station in a medical centre operated by the International Organisation for Migration, Cox’s Bazar, Chittagong, Bangladesh. Credit: Louis Leeson/LSHTM
+A Rohingya mother and her child use a chlorinated hand washing station in a medical centre operated by the International Organisation for Migration, Cox’s Bazar, Chittagong, Bangladesh. Credit: Louis Leeson/LSHTM
+
+Public Health
+
+(MSc/PG Dip/PG Cert)
+
+Course type:
+
+Master's Degree
+
+PG Diploma
+
+PG Certificate
+
+Mode of study:
+
+Full-time
+
+Part-time
+
+Flexible study
+
+Delivery mode:
+
+In-person
+
+Distance learning
+
+Location:
+
+London
+
+Online
+
+Admissions:
+
+Open
+
+Start date:
+
+September 2027
+
+Course duration:
+
+PG Cert (in-person): 4 mths FT / 8 mths PT
+
+PG Dip (in-person): 8 mths FT / 16 mths PT
+
+MSc (in-person): 1 yr FT / 2 yrs PT
+
+PG Cert (online): 1-2 years
+
+PG Dip (online): 2-3 years
+
+MSc (online): 2-5 years
+
+#2 in the world - public health (Shanghai Ranking 2026)
+
+#2 in the world - Public, Environmental & Occ. Health (US News 2026-27)
+
+Share
+
+Admissions Application
+
+Apply now
+
+Programme directors
+
+Programme Directors
+
+Matt Egan
+
+Ford Hickson
+
+Wendy Macdowall
+
+Dalya Marks
+
+Sandra Mounier-Jack
+
+Marcus Keogh-Brown
+
+Ros Plowman
+
+Contact us
+
+Contact Box Text
+
+General enquiries
+Email Study Team
+Academic enquiries
+Email in-person programme directors
+Email distance learning programme directors
+Talk to a student
+Contact Student Ambassadors
+
+More information
+
+More Information
+
+General FAQs
+Request a prospectus
+
+Overview
+
+Banner Image
+
+Virtual Open Days
+
+Banner text
+
+At LSHTM, we bring together students passionate about global health. Join us online for our Virtual Open Days on 22- 26 February 2027 to explore our courses and community.
+
+Book your place
+
+Overview - Public Health (MSc/PGDip/PGCert)
+
+Paragraph
+
+Preventing disease and reducing health inequalities in a changing world needs people with broad knowledge and specialist skills. Our redesigned Public Health programme gives you a strong, integrated core and the freedom to specialise in the areas that matter to your future career.
+Study in London, full-time or part-time, or by distance learning from anywhere in the world. Start with a PG Certificate built on our integrated core module offer, add specialist electives for a PG Diploma, or complete the full MSc with an independent research project. Whichever you choose, you’ll be taught by LSHTM staff actively engaged in public health research across the globe.
+Why study Public Health at LSHTM?
+
+A new, integrated core - Start with four core modules that provides a strong foundation in key public health disciplines: Health Protection & Promotion; Health Economics, Systems & Policy; Epidemiology and Statistics for Public Health; and Social Research for Public Health
+One qualification, two ways to study - Study in London or online by distance learning. Either way, you’ll take the same core modules and graduate with the same qualification.
+Exceptional choice - Specialise through a wide range of electives in areas such as health economics, quantitative skills, research methods or health promotion with more than 20 modules to choose from.
+Flexible routes - Study at a pace that suits you, build on your qualification over time, and in some cases combine in-person and online learning.
+Learn through real-world problems - Work with realistic scenarios and data, and practise the work public health professionals do every day, from policy briefs to reports.
+A world leader in public health - Ranked #2 in the world and #1 in the UK for public health (ShanghaiRanking 2026). You’ll also join a global network of more than 35,500 graduates in over 190 countries.
+What you will learn
+Graduates will be able to:
+
+Demonstrate breadth of knowledge across the main areas of public health and apply it to diverse health challenges, populations and contexts
+Critically analyse health issues, policies and systems using interdisciplinary public health perspectives and in-depth specialist skills in conditions of uncertainty and complexity.
+Advocate for equitable decision-making in public health policy and practice, through applying and communicating using ethical reasoning and and systematic synthesis of evidence.
+Show autonomy, compassion, integrity and reflective practice when collaborating effectively and inclusively with stakeholders to solve public health problems and create positive impact
+Design, conduct and communicate original research that meets disciplinary quality standards of rigour and advances public health knowledge and/or understanding (MSc only)
+The PGCert and PGDip develop the same knowledge and skills at a level that matches each award, without the research project.
+Who is it for?
+The programme is for current and future public health professionals. Our students come from a wide range of academic and professional backgrounds, and you’ll learn as much from each other as from your tutors. Our graduates take up roles as researchers, policy analysts, programme managers, evaluators in government departments, global health organisations, pharmaceutical industry, NGOs, academia, advocacy, consultancy and humanitarian sectors.
+Choose the level that fits your goals: a PGCert for a strong grounding alongside your current role, a PGDip to specialise further, or the MSc to add independent research.
+Duration
+
+In person
+Online by distance learning
+
+MSc (180 credits)
+1 year full-time; 2 years part-time
+2-5 years
+
+PGDip (120 credits)
+8 months full-time; 16 months part-time
+2-3 years
+
+PGCert (60 credits)
+4 months full-time; 8 months part-time
+1-2 years
+Intercalating study (in-person only)
+Find out about intercalating this programme .
+
+Why study public health at LSHTM?
+
+Description
+
+Hear from Prof Martin McKee, Prof Shereen Hussein and past students as they reflect on the Public Health programme at LSHTM.
+
+Youtube link
+
+Watch on YouTube
+
+View more
+
+Structure
+
+Structure - Public Health redesigned
+
+Paragraph
+
+The structure below outlines the proposed modules for this programme. Programme and module specifications provide full details about the aims of each module, what you will study and how each module is assessed.
+
+Check all programme specifications
+Programme structure
+All students take the same four compulsory core modules. Modules are worth 15 credits each.
+
+PG Certificate (60 credits): four core modules
+PG Diploma (120 credits): four core modules plus four elective modules
+Master’s (180 credits): four core modules + five elective modules and a research project. By distance learning, you can also take the MSc without a project (see below).
+Studying in-person in London
+
+Structure of the year
+
+Term 1 (September - December) consists of ten teaching weeks for AB1 slot modules , plus one Reading Week* in the middle of the term. Followed by the Winter break.
+Term 2 (January - March) consists of a further ten weeks of teaching for C and D slot modules , plus a Reading Week in the middle of the term. C modules are taught in five half-week blocks before Reading Week. D modules are taught in five half-week blocks after Reading Week. Followed by the Spring break.
+Term 3 (April - September) consists of five weeks of teaching for E slot modules , taught in half-week blocks, and the project report.
+*Reading Week is a week during term where no formal teaching takes place. It is a time for private study, preparing for assessments or attending study/computer skills workshops. There are two Reading Weeks at LSHTM: one in November and the other in February.
+
+View term and holiday dates
+Term 1
+
+All students complete the Public Health common core, consisting of four compulsory modules :
+
+Promotion, Prevention and Protection
+Health Economics, Systems and Policy
+Social Research Methods for Public Health
+Epidemiology & Statistics for Public Health
+See module descriptions (pdf)
+Terms 2 and 3
+
+During Terms 2 and 3 all students will take a total of five study modules, one from each timetable slot. Some modules have prerequisites.
+C1 slot
+
+Health Systems
+Reviewing the Literature
+Statistics and Epidemiology for Public Health 2
+C2 slot
+
+Economic Evaluation
+Health Policy, Process and Power
+Qualitative Methodologies
+Social Epidemiology
+D1 slot
+
+Applications of AI in Healthcare
+Conflict & Health
+Economic Analysis for Health Policy
+Medical Anthropology and Public Health
+Research Design & Analysis; Statistics for Epidemiology and Population Health 2
+D2 slot
+
+Environmental Epidemiology
+Epidemiology of Infectious Diseases
+Ethics, Public Health & Human Rights
+Globalisation and Health
+Nutrition-Related Chronic Diseases; Sexual Health
+E1 slot
+
+Designing and Delivering Public Health Interventions
+
+Epidemiology of Non-Communicable Diseases
+Evaluation of Public Health Interventions
+
+Health Decision Science
+E 2 slot
+
+Applied Communicable Disease Control
+Applying Public Health Principles
+Principles and Practice of Public Health
+Statistics for Epidemiology and Population Health 3*
+Urban Environmental Health Policy
+
+^ Pre-requisite: Epidemiology & Statistics for Public Health 2
+* Pre-requisite: Statistics for Epidemiology and Population Health 2 (STEPH2)
+Project report (MSc only)
+
+In addition, all students prepare a project report during the summer months (July - August), for submission by early September.
+
+View recent summer project report titles
+Please note: Should it be the case that you are unable to travel overseas or access laboratories in order to complete your project, you will be able to complete an alternative desk-based project allowing you to obtain your qualification within the original time frame. Alternatively, you will be able to defer your project to the following year.
+Studying flexibly by distance learning
+The programme design allows you to study independently and at times that are convenient to you. You will be able to study at your own pace over the course of the academic year, fitting your studies around work and/or other commitments. However, you will be responsible for meeting module registration and assessment deadlines, and you will need to plan your studies to ensure you complete your award within the permitted registration period.
+
+Programme structure
+
+PG Certificate: four compulsory core modules
+PG Diploma: four compulsory core modules plus four elective modules
+Master’s with a project : the four compulsory core modules, five elective modules and a project report
+Master’s without a project : the four compulsory core modules, plus:
+
+Reviewing the Literature
+either Qualitative Methodologies or Epidemiology & Statistics for Public Health 2
+six elective modules
+Compulsory core modules
+
+All students take the same four core modules as students in London:
+
+Promotion, Prevention and Protection
+Health Economics, Systems and Policy
+Social Research Methods for Public Health
+Epidemiology & Statistics for Public Health
+Public health elective modules
+
+Applied Communicable Disease Control
+Conflict & Health
+Designing & Delivering Public Health Interventions
+Economic Analysis for Health Policy
+Economic Evaluation
+Epidemiology & Statistics for Public Health 2
+Evaluation of Public Health Interventions
+Globalisation and Health
+Health Decision Science
+Health Policy, Process and Power
+History & Health
+Managing Health Services
+Medical Anthropology in Public Health
+Qualitative Methodologies
+Reviewing the Literature
+Sexual Health
+Statistics for Epidemiology and Population Health 2
+Urban Environmental Health Policy
+Other elective modules
+
+Bacterial Infections
+Global Mental Health
+Health Systems
+HIV
+Immunology of Infection and Vaccines
+Malaria
+Parasitology
+Tuberculosis
+Water, Sanitation and Hygiene
+Project report (optional, MSc only)
+
+MSc students taking the project route complete a 45-credit project report with individual supervision.
+Combining in-person and distance learning
+Because both modes share the same core and learning outcomes, you may be able to combine in-person and online study during your programme. Options depend on your circumstances, including visa requirements. Please contact the Programme Directors to discuss what is possible for you.
+How you will learn
+In London - you’ll learn through lectures, interactive seminars, practicals and group work, drawing on the experience of classmates from around the world.
+By distance learning - you’ll work through engaging online materials at your own pace, with discussion forums and webinars connecting you with tutors and fellow students.
+Assessments reflect real public health work, including policy briefs, project proposals, reports and presentations. All assessments are open-book, and you’ll receive guidance on using generative AI responsibly.
+
+Changes to the course
+
+Paragraph
+
+Changes to the programme
+
+LSHTM will seek to deliver this programme in accordance with the description set out on this programme page. However, there may be situations in which it is desirable or necessary for LSHTM to make changes in course provision, either before or after registration. For further information, please see our page on changes to courses .
+
+Image
+
+Citation
+
+Sze Wee Phua, Singapore
+
+Quote
+
+"Through my experience at LSHTM, I believe I will be better equipped to analyse, understand and address current and future public health challenges."
+
+Student blog
+
+Bridging gaps in public health: Victoria's Perspective
+
+Monday 19 August 2024
+
+Student blog
+
+My Journey from Chennai to LSHTM - new chapter in public health
+
+Monday 3 February 2025
+
+Fees & funding
+
+Fees & funding - Public Health redesigned
+
+Paragraph
+
+Tuition fees 2027/28 – in-person
+
+Home
+EU/Overseas
+
+MSc full-time
+£14,250
+£32,950
+
+MSc part-time
+£7,125
+£16,475
+
+PGDip full-time
+£9,970
+£23,060
+
+PGDip part-time
+£4,985
+£11,530
+
+PGCert
+£5,700
+n/a
+Tuition fees 2027/28 – distance learning
+
+Fees for distance learning programmes may be paid in two ways:
+In year one, pay the initial registration fee, plus the fee for each module you are taking in the first year. Then, in subsequent years, pay the fee for each new module you take.
+Or, pay in full. If you pay in full at the start of your studies the registration fee will be included.
+
+Fee
+
+MSc
+£19,820
+
+PGDip
+£15,680
+
+PGCert
+£11,580
+Fees in 2027/28 if paying as you go:
+
+Item
+Fee
+
+Initial registration fee
+£1,610
+
+Fee per core module
+£2,470
+
+Fee per advanced/ elective module
+£1,060
+
+Fee for final project - MSc only
+£3,160
+Mixed mode learning fees (for distance learning students attending modules in London)
+
+Fee per LSHTM module, in addition to whole of MSc fee paid in full
+£1,270
+
+Fee per LSHTM module, if programme is paid via annual instalments
+£2,470
+More Information on Individual modules (taken on a stand-alone basis with no registration fee).
+Tuition fee deposit
+Applicants are required to respond to their Offer of Admission and pay the £500 deposit within 28 days of receipt, or their place will be released and the offer automatically declined. The deposit is deductible from tuition fees upon full registration with LSHTM. Applicants in receipt of a full scholarship will not be required to pay the deposit.
+Sales tax information (distance learning only)
+Some tax authorities require us to apply sales taxes to our distance learning programme fees . Depending on your country or region of residence, this may include VAT, GST, or similar local taxes.
+For full details, please visit:
+
+Sales Tax Information for International Students section
+General Sales Tax FAQs
+
+Funding - Public Health
+
+Paragraph
+
+Funding
+
+2027-28 LSHTM Next Generation Scholars (closes 2 March 2027)
+2027-28 First Generation Scholarship (Distance Learning) (closes 2 March 2027)
+Sources of funding:
+
+Scholarships opportunities
+Student loans
+Finances and funding FAQs
+
+Entry requirements
+
+Entry requirements - Public Health redesigned
+
+Paragraph
+
+In order to be admitted to the MSc, PGDip or PGCert Public Health, in London or by distance learning, an applicant must:
+
+hold either a first degree at Upper Second Class Honours (2:1) standard or above in a relevant discipline, or a degree in medicine recognised by the UK General Medical Council (GMC) for the purposes of practising medicine in the UK, or another degree of equivalent standard awarded by an overseas institution recognised by UK ENIC or the GMC .
+or
+
+hold a professional qualification appropriate to the programme, obtained by written examinations and judged by LSHTM to be equivalent to an Upper Second Class Honours (2:1) degree or above.
+or
+
+hold a Second Class Honours (2:2) degree in a subject appropriate to the programme, with relevant professional experience or training in the field (for example, at least one year working in a role relevant to public health, or an MSc in a field relevant to public health).
+or
+
+have relevant professional experience or training judged by LSHTM to be equivalent to a Second Class Honours (2:2) degree or above, and at least two years’ relevant experience.
+Applicants applying with a professional qualification, a 2:2 degree or professional experience are encouraged to contact the Programme Directors to discuss their suitability before applying.
+It is desirable for applicants to have a strong foundation in quantitative skills. This could include:
+
+post-16 study in Mathematics or Statistics (ideally A-level or equivalent)
+a module with a strong quantitative component in your undergraduate degree, such as quantitative methods, epidemiology or statistics, with a good mark
+
+If you have not previously studied in the UK, you can check our guide to international equivalent qualifications for our master’s degrees . Please also check our admissions policy and FAQs:
+
+Postgraduate Taught Admissions Policy
+Admissions FAQs
+
+English requirements - Band B
+
+Paragraph
+
+English language requirements
+If English is not your first language, you will need to meet these requirements: Band B.
+Some applicants may be exempt if they have previously studied in English or meet other specified criteria. Please see our English language requirements for details.
+It is possible to apply without English language test results however the results of a test may be listed as a condition of an offer of admission.
+
+How to apply
+
+How to apply - application status - PH and EPI redesigned
+
+Paragraph
+
+Applications are now open for in-person and distance learning master’s, postgraduate diploma and postgraduate certificate for 2027/28 entry.
+Apply now
+Applications remain open for our distance learning and in-person individual modules for 2026/27, allowing you to study most modules of our programmes on a standalone basis.
+Applications should be made online and will only be considered once you have provided all required information and supporting documentation.
+Please also read LSHTM's Admissions policies (pdf) prior to submitting your application.
+You can apply for up to two programmes. Make sure to list them by order of preference as consideration will be given to your top choice first.
+
+How to apply - intensive-distance learning personal statement (NON-MED STATS)
+
+Paragraph
+
+Please ensure you pay careful attention to the content of your personal statement, as we do not invite applicants to interview for this programme, so the clarity and relevance of the information you can provide is of considerable importance to us. We would like to know your experiences in the relevant field(s), your reasons for applying to our programme, what you hope to gain from the training we offer, and how you intend to use the knowledge and skills you acquired to further your career and contribute to improving health.
+
+How to apply - deadlines and fees (NEW PH AND EP programmes)
+
+Paragraph
+
+Application fee
+A standard non-refundable application fee of £75 applies to all master’s, postgraduate diploma and postgraduate certificate programmes and is payable upon application submission. Income generated from the application fee is shared between scholarships and the student hardship funds.
+Application deadline
+All applicants are encouraged to apply as early as possible to ensure availability of a place and a timely decision on their application. This is particularly important for applicants with sponsorship deadlines.
+
+In-person programme deadline
+
+Closing dates for all taught face-to-face MSc, PG Diploma and PG Certificate applications for entry in the 2027/28 academic year are:
+
+Sunday 25 July 2027 at 23:59 UK time for all students requiring a Student visa
+Tuesday 31 August 2027 at 23:59 UK time for all UK, Irish and non-Student visa students.
+Applicants will be required to meet the conditions of their offer and provide all necessary documents by the date of their Offer of Admission .
+Distance learning programme deadline
+
+Closing dates for all online distance learning MSc, PG Diploma and PG Certificate applications for entry in the 2027/28 academic year are:
+
+MSc, PG Dip, PG Cert and individual modules
+Deadline
+
+Application deadline
+19 September 2027
+
+Registration deadline (new students)
+TBC 2027
+
+Registration deadline (continuing students)
+TBC
+
+Programme starts
+October 2027
+Tuition fee deposit
+All applicants must respond to their offer of admission within 28 days or their place will be released and the offer automatically declined. The deposit is deductible from tuition fees upon full registration with LSHTM. Applicants in receipt of a full scholarship will not be required to pay the deposit.
+Home in-person students : £500 non-refundable deposit, payable within 28 days of the offer date
+Overseas in-person students: £2,000 non-refundable deposit
+
+Offers made before 31 January 2027: deposit due by 1 March 2027
+Offers made from 1 February 2027 onwards: deposit due within 28 days of the offer date.
+
+Online distance learning students: £500 non-refundable deposit
+
+Offers made before 31 March 2027: deposit due by 1 May 2027
+Offers made from 1 April 2027 onwards: deposit due within 28 days of the offer date.
+
+Careers
+
+Employability - career section
+
+Paragraph
+
+Employability
+On average, 90% of our master's graduates from the 2019/20-2022/23 cohorts were in employment or undertaking further studies 15 months after graduation (Graduate Outcomes Surveys, 2020-2023).
+
+Hear from a MSc Public Health alumni
+
+Description
+
+Urvashi shares how studying the MSc at LSHTM helped shape her journey in global health and public policy.
+
+Youtube link
+
+Watch video
+
+Careers - MSc Public Health
+
+Paragraph
+
+Employers and job titles examples for this programme
+As a top-ranked institution for public health, our graduates' knowledge, skills and qualities are in demand in the field. Our graduates go on to various roles with a wide range of employers. Below you will find just a few of the positions and organisations that our graduates from this programme have entered:
+
+Example job titles:
+
+Academic Researcher
+Clinical Fellow in Medicine
+Clinical Trials Assistant
+Data analyst
+Director and Health Impact Assessment Consultant
+Doctor and Senior Health Officer
+Ebola Emergency Response Manager
+Epidemiologist
+Health Improvement Leader
+Health Policy Officer
+Health Promotions Specialist
+Monitoring and Evaluation Associate
+Policy Adviser
+Project Manager
+Senior Executive for Service Planning and Care Integration
+Short term Consultant, World Health Organisation
+Wellcome Trust Clinical PhD Fellow
+Health Economist
+Example organisations:
+
+Association for Young People's Health
+BioGen
+Cancer Research UK
+Department of Health
+GlaxoSmithKline
+Health Protection Agency
+International HIV/AIDS Alliance
+Johns Hopkins Bloomberg School of Public Health
+Johnson & Johnson
+KPMG
+Malaria Consortium
+Marie Stopes International
+Médecins Sans Frontières (Doctors Without Borders)
+Public Health England
+NHS England
+World Health Organization
+United Nations (UN)
+
+LSHTM Alumni - Public Health
+
+Paragraph
+
+LSHTM Alumni
+LSHTM’s alumni community includes over 35,000 graduates across more than 190 countries. It offers a lifelong connection to LSHTM and to each other.
+We are proud of our global alumni network, which includes many notable members, such as:
+
+Tedros Adhanom , the Director-General of the World Health Organization (WHO), who completed his MSc in Immunology of Infectious Diseases
+Karina Rando , the Minister of Public Health in Uruguay, studied MSc Public Health
+Christopher Whitty , Chief Medical Officer for England and Chief Medical Adviser to UK Government, studied MSc Epidemiology.
+Vanessa Bradford Kerry , founder of the non-profit Seed Global Health, director of the Program in Global Public Policy and Social Change at Harvard Medical School, and Special Envoy for Climate Change and Health for the World Health Organization (WHO), studied the MSc in Health Policy, Planning and Financing
+
+Image
+
+Citation
+
+Dr Karina Rando, Former Minister of Health of Uruguay
+
+Quote
+
+"I will always remember the time I spent at LSHTM as some of the best years of my life."
+
+Image
+
+Quote
+
+Want to learn more about our graduates' careers? Take a look at our infographics on our Graduate Careers & Destinations page .
+
+More information - career section
+
+Paragraph
+
+Career support - the LSHTM Careers Service provide a range of services from 1-1 appointments to events and workshops.
+Alumni blogs - did you know LSHTM has over 35,500 alumni in more than 190 countries.
+International alumni chapters - find an LSHTM network of alumni near you from our over 30 chapters.
+
+Admissions Application
+
+Apply now
+
+Discover more
+
+MSc
+
+Public Health for Eye Care
+
+A specialist public health programme focused on preventing blindness and improving eye health in populations worldwide.
+
+MSc
+
+Public Health for Global Practice
+
+A practice-oriented programme for professionals seeking to address public health challenges in diverse settings, particularly with a focus on low- and middle-income countries.
+
+MSc/PG Dip/PG Cert
+
+Epidemiology
+
+A quantitative programme investigating the distribution, causes and prevention of disease in populations available in-person or by distance learning.
+
+Share
+
+Back to Top
+
+Visit our Facebook page
+
+Visit our Bluesky page
+
+Visit our LinkedIn page
+
+Visit our YouTube channel
+
+Visit our Instagram page
+
+Listen to our Spotify show
+
+Improving health worldwide
+
+London School of Hygiene & Tropical Medicine
+
+Keppel Street
+
+London
+
+WC1E 7HT
+
++44 (0)20 7636 8636
+
+Anti-slavery and human trafficking statement
+
+Jobs
+
+Support us
+
+Contact us
+
+Accessibility
+
+Freedom of information
+
+Cookies
+
+Privacy notices
+
+© 2026 London School of Hygiene & Tropical Medicine. All rights reserved.
+
+7 results showing
+
+7 results showing
+
+---- links on the page ----
+(no text) -> https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+Learn more about this provider -> https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496
+Learn more about this provider -> https://www.canva.com/policies/privacy-policy/
+Learn more about this provider -> https://www.cloudflare.com/privacypolicy/
+Learn more about this provider -> https://business.safety.google/privacy/
+Learn more about this provider -> https://www.linkedin.com/legal/privacy-policy
+Learn more about this provider -> https://mailchimp.com/legal/
+Learn more about this provider -> https://privacy.microsoft.com/en-us/privacystatement
+Learn more about this provider -> https://newrelic.com/termsandconditions/privacy
+Learn more about this provider -> https://soundcloud.com/pages/privacy
+Learn more about this provider -> https://europa.eu/european-union/abouteuropa/privacy-policy_en
+Learn more about this provider -> https://www.tableau.com/privacy
+Learn more about this provider -> https://anchor.fm/privacy
+Learn more about this provider -> https://monsido.com/data-protection-and-privacy-policy-statement
+Learn more about this provider -> https://twitter.com/en/privacy
+Learn more about this provider -> https://vimeo.com/privacy
+Learn more about this provider -> https://www.facebook.com/policy.php/
+Learn more about this provider -> https://www.spotify.com/uk/legal/privacy-policy/
+Learn more about this provider -> https://www.mixcloud.com/
+Cookiebot -> https://www.cookiebot.com/
+privacy notices -> https://www.lshtm.ac.uk/aboutus/organisation/data-protection/privacy-notices
+LSHTM -> https://www.lshtm.ac.uk/
+Study with us -> https://www.lshtm.ac.uk/study
+Courses -> https://www.lshtm.ac.uk/study/courses
+Master's degrees -> https://www.lshtm.ac.uk/study/courses/masters-degrees
+Modules -> https://www.lshtm.ac.uk/study/courses/modules
+Doctoral degrees -> https://www.lshtm.ac.uk/study/courses/doctoral-degrees
+Short courses -> https://www.lshtm.ac.uk/study/courses/short-courses
+Professional development -> https://www.lshtm.ac.uk/study/courses/professional-development
+Health and data programmes -> https://www.lshtm.ac.uk/study/courses/health-and-data-programmes
+Infectious and tropical diseases programmes -> https://www.lshtm.ac.uk/study/courses/infectious-and-tropical-diseases-programmes
+Population health programmes -> https://www.lshtm.ac.uk/study/courses/population-health-programmes
+Public health and policy programmes -> https://www.lshtm.ac.uk/study/courses/public-health-and-policy-programmes
+Ways to study -> https://www.lshtm.ac.uk/study/courses/ways-study
+Changes to courses -> https://www.lshtm.ac.uk/study/courses/changes-courses
+Request a prospectus -> https://www.lshtm.ac.uk/study/courses/request-prospectus
+Fees and funding -> https://www.lshtm.ac.uk/study/fees-and-funding
+International -> https://www.lshtm.ac.uk/study/international
+Visas and immigration -> https://www.lshtm.ac.uk/study/visas-and-immigration
+How to apply -> https://www.lshtm.ac.uk/study/applications
+Location and campus -> https://www.lshtm.ac.uk/study/location-and-campus
+Visit us -> https://www.lshtm.ac.uk/study/visit-us
+Open days -> https://www.lshtm.ac.uk/study/visit-us/open-day
+Individual & group visits -> https://www.lshtm.ac.uk/study/visit-us/individual-group-study-visits
+Meet us -> https://www.lshtm.ac.uk/study/visit-us/meet-us
+Access and widening participation -> https://www.lshtm.ac.uk/study/access-widening-participation
+Student experience -> https://www.lshtm.ac.uk/study/student-experience
+New students -> https://www.lshtm.ac.uk/study/new-students
+Frequently asked questions -> https://www.lshtm.ac.uk/study/frequently-asked-questions
+Research and impact -> https://www.lshtm.ac.uk/research
+Centres, groups and projects -> https://www.lshtm.ac.uk/research/centres-projects-groups
+Faculties and MRC units -> https://www.lshtm.ac.uk/research/faculties
+Research collaboration -> https://www.lshtm.ac.uk/research/research-collaboration
+Research in action -> https://www.lshtm.ac.uk/research/research-action
+Open Research at LSHTM -> https://www.lshtm.ac.uk/research/open-research
+Library, Archive & Open Research Services -> https://www.lshtm.ac.uk/research/library-archive-open-research-services
+Research governance and integrity -> https://www.lshtm.ac.uk/research/research-governance-integrity
+News and events -> https://www.lshtm.ac.uk/newsevents
+News -> https://www.lshtm.ac.uk/newsevents/news
+Events -> https://www.lshtm.ac.uk/newsevents/events
+Blogs -> https://www.lshtm.ac.uk/newsevents/blogs
+Expert opinion -> https://www.lshtm.ac.uk/newsevents/expert-opinion
+About us -> https://www.lshtm.ac.uk/aboutus
+Introducing LSHTM -> https://www.lshtm.ac.uk/aboutus/introducing
+Organisation -> https://www.lshtm.ac.uk/aboutus/organisation
+Alumni -> https://www.lshtm.ac.uk/aboutus/alumni
+Working at LSHTM -> https://www.lshtm.ac.uk/aboutus/working-lshtm
+Online gift store -> https://giftstore.lshtm.ac.uk/
+Term and holiday dates -> https://www.lshtm.ac.uk/aboutus/term-and-holiday-dates
+Sustainability -> https://www.lshtm.ac.uk/aboutus/sustainability
+Health Information Integrity Network -> https://www.lshtm.ac.uk/aboutus/health-information-integrity-network
+Public engagement -> https://www.lshtm.ac.uk/aboutus/public-engagement
+Contact us -> https://www.lshtm.ac.uk/aboutus/contact
+Partner with us -> https://www.lshtm.ac.uk/partner
+Bespoke training -> https://www.lshtm.ac.uk/partner/bespoke-training
+Consultancy -> https://www.lshtm.ac.uk/partner/consultancy
+Contract and commissioned research -> https://www.lshtm.ac.uk/partner/contract-commissioned-research
+Education partnerships -> https://www.lshtm.ac.uk/partner/education-partnerships
+Intercalation partnerships -> https://www.lshtm.ac.uk/partner/intercalation-partnerships
+Partner stories -> https://www.lshtm.ac.uk/partner/partner-stories
+Support us -> https://www.lshtm.ac.uk/supportus
+Give online -> https://www.lshtm.ac.uk/supportus/give-online
+LSHTM Scholarship Fund -> https://www.lshtm.ac.uk/supportus/lshtm-fund
+Legacies and in memory giving -> https://www.lshtm.ac.uk/supportus/legacies-and-in-memory-giving
+Ways of giving -> https://www.lshtm.ac.uk/supportus/ways-giving
+Your gift in action -> https://www.lshtm.ac.uk/supportus/gift-in-action
+Fundraising priorities -> https://www.lshtm.ac.uk/supportus/fundraising-priorities
+Get in touch -> https://www.lshtm.ac.uk/supportus/get-in-touch
+LSHTM intranet -> https://lshtm.sharepoint.com/sites/intranet
+Virtual Student Hub -> https://lshtm.sharepoint.com/sites/student
+Webmail -> https://outlook.office.com/owa/?realm=lshtm.ac.uk
+Moodle -> https://ble.lshtm.ac.uk/
+People search -> https://www.lshtm.ac.uk/people-search
+Press -> https://www.lshtm.ac.uk/aboutus/contact/press-office
+Overview -> https://www.lshtm.ac.uk/content_tabs/91101
+Structure -> https://www.lshtm.ac.uk/content_tabs/91321
+Fees & funding -> https://www.lshtm.ac.uk/content_tabs/91331
+Entry requirements -> https://www.lshtm.ac.uk/content_tabs/91341
+How to apply -> https://www.lshtm.ac.uk/content_tabs/91371
+Careers -> https://www.lshtm.ac.uk/content_tabs/91436
+Apply now -> https://apply.lshtm.ac.uk/
+Matt Egan -> https://www.lshtm.ac.uk/aboutus/people/egan.matt
+Ford Hickson -> https://www.lshtm.ac.uk/aboutus/people/hickson.ford
+Wendy Macdowall -> https://www.lshtm.ac.uk/aboutus/people/macdowall.wendy
+Dalya Marks -> https://www.lshtm.ac.uk/aboutus/people/marks.dalya
+Sandra Mounier-Jack -> https://www.lshtm.ac.uk/aboutus/people/mounier-jack.sandra
+Marcus Keogh-Brown -> https://www.lshtm.ac.uk/aboutus/people/keogh-brown.marcus
+Ros Plowman -> https://www.lshtm.ac.uk/aboutus/people/plowman.ros
+Email Study Team -> https://www.lshtm.ac.uk/study/contact
+Contact Student Ambassadors -> https://www.lshtm.ac.uk/study/student-experience/student-ambassadors
+intercalating this programme -> https://www.lshtm.ac.uk/study/courses/ways-study/intercalating-study-masters-degree
+Watch on YouTube -> https://youtu.be/LYXHkOfYFzk
+Check all programme specifications -> https://www.lshtm.ac.uk/study/courses/programme-specifications
+See module descriptions -> https://www.lshtm.ac.uk/media/104656
+View recent summer project report titles -> https://www.lshtm.ac.uk/research/library-archives-service/resources/msc-project-reports
+Student blog Bridging gaps in public health: Victoria's Perspective Monday 19 August 2024 -> https://www.lshtm.ac.uk/study/student-experience/blogs/2024/bridging-gaps-public-health-victorias-perspective
+Student blog My Journey from Chennai to LSHTM - new chapter in public health Monday 3 February 2025 -> https://www.lshtm.ac.uk/study/student-experience/blogs/2025/my-journey-chennai-lshtm-new-chapter-public-health
+More Information on Individual modules -> https://www.lshtm.ac.uk/study/courses/modules/distance-learning-modules
+Sales Tax Information for International Students section -> https://www.lshtm.ac.uk/study/fees-and-funding/sales-tax
+General Sales Tax FAQs -> https://www.lshtm.ac.uk/study/fees-and-funding/tuition-fees/general-sales-tax-faqs
+2027-28 LSHTM Next Generation Scholars -> https://www.lshtm.ac.uk/study/fees-and-funding/funding-scholarships/2027-28-lshtm-next-generation-scholars
+2027-28 First Generation Scholarship (Distance Learning) -> https://www.lshtm.ac.uk/study/fees-and-funding/funding-scholarships/2027-28-lshtm-first-generation-scholarship-distance
+Scholarships opportunities -> https://www.lshtm.ac.uk/study/fees-funding/funding-scholarships/masters-funding
+Student loans -> https://www.lshtm.ac.uk/study/fees-funding/student-loans
+Finances and funding FAQs -> https://www.lshtm.ac.uk/finances-and-funding-faqs
+UK ENIC -> https://www.ecctis.com/
+the GMC -> https://www.gmc-uk.org/registration-and-licensing/join-the-register/before-you-apply/acceptable-overseas-qualifications
+international equivalent qualifications for our master’s degrees -> https://www.lshtm.ac.uk/study/applications/applying-intensive-degree-london/international-qualifications
+Postgraduate Taught Admissions Policy -> https://www.lshtm.ac.uk/sites/default/files/pgt_admissions_policy.pdf
+Admissions FAQs -> https://www.lshtm.ac.uk/london-based-msc-admissions-faqs
+English language requirements -> https://www.lshtm.ac.uk/study/applications/applying-intensive-masters-degree/general-entry-requirements
+Watch video -> https://youtu.be/YzgGSwipjEA
+Graduate Careers & Destinations page . -> https://www.lshtm.ac.uk/study/student-experience/graduate-careers-and-destinations
+Career support -> https://www.lshtm.ac.uk/study/new-students/student-services/careers-service
+Alumni blogs -> https://www.lshtm.ac.uk/aboutus/alumni/blogs
+International alumni chapters -> https://www.lshtm.ac.uk/aboutus/alumni/international-chapters
+MSc Public Health for Eye Care A specialist public health programme focused on preventing blindness and improving eye he -> https://www.lshtm.ac.uk/study/courses/masters-degrees/public-health-eye-care
+MSc Public Health for Global Practice A practice-oriented programme for professionals seeking to address public health c -> https://www.lshtm.ac.uk/study/courses/masters-degrees/public-health-global-practice
+MSc/PG Dip/PG Cert Epidemiology A quantitative programme investigating the distribution, causes and prevention of diseas -> https://www.lshtm.ac.uk/study/courses/masters-degrees/epidemiology
+Visit our Facebook page -> https://www.facebook.com/lshtm
+Visit our Bluesky page -> https://bsky.app/profile/lshtm.bsky.social
+Visit our LinkedIn page -> https://www.linkedin.com/school/london-school-of-hygiene-&-tropical-medicine-cp/
+Visit our YouTube channel -> https://www.youtube.com/@lshtm
+Visit our Instagram page -> https://www.instagram.com/lshtm
+Listen to our Spotify show -> https://open.spotify.com/show/1pmEtPchcDhfud8R63vzDJ
+Anti-slavery and human trafficking statement -> https://www.lshtm.ac.uk/aboutus/organisation/governance/anti-slavery-and-human-trafficking-statement
+Jobs -> https://jobs.lshtm.ac.uk/vacancies.aspx
+(no text) -> https://www.gov.uk/government/collections/disability-confident-campaign
+(no text) -> https://www.accessable.co.uk/london-school-of-hygiene-and-tropical-medicine
+(no text) -> https://vitae.ac.uk/hr-excellence-in-research-award-february-2025/
+(no text) -> https://www.livingwage.org.uk/
+(no text) -> https://www.advance-he.ac.uk/equality-charters/athena-swan-charter
+Accessibility -> https://www.lshtm.ac.uk/accessibility
+Freedom of information -> https://www.lshtm.ac.uk/aboutus/organisation/freedom-information
+Cookies -> https://www.lshtm.ac.uk/cookies

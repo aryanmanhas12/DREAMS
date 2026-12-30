@@ -1,0 +1,1134 @@
+url: https://www.ku.dk/studies/masters/global-health
+final: https://www.ku.dk/studies/masters/global-health
+status: 200
+source: html
+read: 2026-12-30T03:20:28.044Z
+chars: 37752
+
+\ `].join("")); l.close() } catch (m) { b.src = a + 'd.write("' + loaderHtml().replace(/"/g, String.fromCharCode(92) + '"') + '");d.close();' } b.contentWindow.config = k; b.contentWindow.SCRIPT_ID = g }, 0) } } }(); window.usabilla.load("w.usabilla.com", "312e53db85cd");/*]]>*/
+}, 1500);
+});
+
+window.addEventListener("load", () => { const addTitle = () => { let usb = document.querySelectorAll('div[class*="usabilla"]>iframe, div[id*="usabilla"]>iframe'); if (!usb) return; usb.forEach(el => { el.setAttribute("title", "Rating") }) }; setTimeout(addTitle, 2e3) });
+});
+
+Global menu
+
+Local menu
+
+Skip to main content
+
+Skip to footer
+
+Frontpage
+
+Education Submenu for "Education"
+
+Studies
+Bachelor's degree programmes
+Master's degree programmes
+Exchange
+
+Continuing Education
+Courses
+Programmes
+Customised courses
+
+PhD programmes
+The PhD process
+Career opportunities
+
+Course search
+Study guidance
+
+Research Submenu for "Research"
+
+Research
+Researchers and publications
+Areas of research
+Research centres
+
+News from research
+Society, Politics & Law
+Nature, Numbers & Technology
+Culture, Language & History
+Health, Body & Mind
+
+Innovation Submenu for "Innovation"
+
+Innovation
+For businesses
+For students
+For researchers
+Technology Transfer
+Strategy and initiatives
+
+UCPH Lighthouse
+
+About the University Submenu for "About the University"
+
+Profile and strategy
+Strategy
+Core Values
+International alliances
+History
+Facts and figures
+Collaboration
+
+Organisation
+Management
+Faculties
+Departments
+Administration
+Museums and attractions
+Libraries
+
+Visits and events
+Contact
+Map
+Find an employee
+Press service
+
+Employment
+Career for young researchers
+For international employees
+News
+Alumni
+
+Studies
+
+Input field for search terms
+
+Danish
+
+Change language to
+
+danish
+
+English
+
+Nuværende sprog er
+
+english
+
+Bachelor Submenu for "Bachelor"
+
+Find all programmes
+
+Find areas of interest
+
+Study Choices at UCPH
+
+Master Submenu for "Master"
+
+Find all programmes
+
+New opportunities for master's degrees
+
+Work-integrated master
+
+Erasmus Mundus Joint Master’s
+
+Find areas of interest
+
+Entrance qualifications
+
+Study start
+
+Admission Submenu for "Admission"
+
+Bachelor: Apply for admission
+
+Master's: Apply for admission
+
+Statistics and figures
+
+Important dates and deadlines
+
+Special support
+
+Student life Submenu for "Student life"
+
+Student life at UCPH
+
+Campus life
+
+Transcript of records
+
+Student data processing at UCPH
+
+Study Structure
+
+Student counselling
+
+Onboarding at UCPH
+
+University chaplains
+
+Housing
+
+Living in Copenhagen
+
+Elite sport at UCPH
+
+State Educational Grant
+
+Exchange Submenu for "Exchange"
+
+Incoming exchange students
+
+Outgoing exchange students
+
+International trainees in Denmark
+
+Credit students (Danish universities)
+
+Job and career Submenu for "Job and career"
+
+Career options
+
+Upper secondary school teacher
+
+Become an entrepreneur
+
+Meet us Submenu for "Meet us"
+
+Bachelor's Open House
+
+Master's Open House
+
+Contact
+
+More
+
+Input field for search terms
+
+UCPH
+Education
+Studies
+Master
+
+Global Health
+
+Master of Science (MSc) in Global Health
+
+About the programme
+Admission and application
+Programme structure
+Career opportunities
+Student life
+Meet us
+Contact student guidance
+Similar programmes
+
+About the programme
+
+The demand for Global Health experts have never been more urgent. Persistent health inequities impede sustainable development, leading to widening gaps in disease burden, access to care, and life expectancy within and between countries. The climate crisis, pandemics, chronic diseases, fragile systems, conflict, migration, and rapid technological change show that health challenges are borderless and interconnected. As a Global Health student you will obtain the skills to analyse these complexities and the competencies to act across disciplines and levels to achieve change.
+
+What makes the programme at UCPH unique?
+
+The programme brings together students from around the world with a range of academic backgrounds and lived experiences, creating a truly international and transdisciplinary learning environment. Through hands-on, case-based teaching - including a country exposure course and the possibility of doing an internship – you gain practical experience in real-world settings. Providing you with advanced analytical and problem-solving competences.
+
+What specialisations does the field of study offer?
+
+After completing mandatory courses of the first year of study, you will tailor your second year by choosing electives and summer school courses as well as internship and thesis projects in the direction of your interest, for example within policy, financing and health care systems; disease burden, challenges and changes; e-health and disaster risk management.
+
+Considering studying at UCPH this September? Apply by 15 January if you are from outside the EU/EEA or Switzerland. Apply by 1 March if you are from the EU
+
+Admission and application
+
+To apply for admission to the master's programme, you must be enrolled in or have completed either a qualifying bachelor's programme or another relevant Danish or foreign degree programme which the admission board assess fulfil the academic requirements.
+You apply for admission through the application portal.
+Below you can read more about the admission requirements for the programme including which documents you must upload along with your application.
+
+Educational background
+
+You must meet a number of admission requirements, to apply for the master’s programme. We do not offer pre-assessment of your educational background.
+You can read about the various admission requirements below:
+
+Degrees that automatically meet the admission requirements
+
+If you have completed one of the following bachelor’s degrees and meet the language requirements – English B – you automatically fulfil all the academic admission requirements.
+From a Danish University:
+
+Public Health Science
+Sociology
+Geography and Geoinformatics
+Political Science
+Anthropology
+Health Informatics
+Psychology
+Dental Surgery
+Veterinary Medicine
+Food and Nutrition
+Development Studies
+Biology
+Medicine
+Professional bachelor’s degree in Nursing
+Professional bachelor’s degree in Global Nutrition and Health
+(Moderatorship) in Microbiology
+Language and International Studies
+Law; Criminology
+International Social and Health Cooperation and Conflict Resolution
+Nutrition and Dietetics
+Dentist
+Public Affairs
+Read about how to meet the language requirements
+
+Other Danish or international degrees
+
+If you hold a bachelor’s degree, a professional bachelor’s degree or an equivalent qualification from a Danish or international university not listed above, you are eligible for admission if the degree is within the following areas:
+
+Social sciences
+Health sciences
+Life sciences
+Furthermore, the applicant must have obtained at least 5 ECTS in qualitative research methods and 5 ECTS in quantitative research methods.
+You must also meet the language requirements for English B.
+Read about how to meet the language requirements
+
+Documentation
+
+As part of your application, you must include a number of documents, which vary depending on your educational background.
+Below, you can see what documentation you need to enclose your application.
+
+Degrees that automatically meet the admission requirements
+
+If your bachelor's degree automatically meets the admission requirements, you must upload the following documents with your application:
+Compulsory
+
+Transcript of records
+Description of academic relevance
+Proof of language proficiency
+CV (Curriculum Vitae)
+Copy of passport/national ID card
+If relevant with your background:
+
+Proof of passed master's courses, incl. course descriptions
+Proof you have an excemption if your degree is older than 5 years
+Receipt of payment of application fee
+The Ministry for Science, Higher Education and Digital Affairs' assessment
+Read the instructions for your documentation
+
+Other Danish or international degrees
+
+If you have another Danish or international degree, you must upload the following documents with your application:
+Compulsory
+
+Transcript of records
+Self-assessment form
+Course descriptions
+Description of academic relevance
+Proof of language proficiency
+CV (Curriculum Vitae)
+Copy of passport/national ID card
+If relevant with your background:
+
+Proof of passed master's courses, incl. course descriptions
+Proof you have an excemption if your degree is older than 5 years
+Receipt of payment of application fee
+The Ministry for Science, Higher Education and Digital Affairs' assessment
+Read the instructions for your documentation
+
+Application deadlines
+
+Limited application access
+Access to the application portal is currently restricted due to a cyber-attack on the University of Copenhagen. For the time being, you can only send your application by creating a user profile or using MitID. Currently, you cannot log in with your institutional login (WAYF).
+
+Study start in September
+1 March at 23:59 (CET)
+Application deadline for applicants exempt from paying fees.
+Citizen from within the EU, the EEA, or Switzerland are exempt from paying fees. Read more about tuition fees and exemptions .
+Open for applications from 16 January at 12 (noon). You will receive a reply by 14 May.
+15 January at 23:59 (CET)
+Application deadline for fee-paying applicants.
+Citizens of a country outside the EU, the EEA, or Switzerland must pay an application- and tuition fees. Read more about tuition fees and exemptions .
+Open for applications from 15 November. You will receive a reply by 12 March.
+Submit your application
+
+How we prioritise your application
+
+Find information about available places on the study programme, as well as the distribution of students admitted last year.
+
+Admission statistics Global Health 2026
+
+Available study places
+
+40
+
+Admission statistics Global Health 2025
+
+Admitted (of which have start in February)
+
+38 (0)
+
+Admission distribution (legal right/other)
+
+0% / 100%
+
+Applicants
+
+428
+
+Age average
+
+26
+
+Nationality (dk/international)
+
+29% / 71%
+
+If the number of qualified applicants exceeds the number of available places, applicants will be prioritised according to the following criteria:
+
+Applicants will be prioritised if they can demonstrate comprehensive knowledge and skills within qualitative and quantitative methodology, based on relevant course activity, research and/or work experience.
+Relevant internships and/or work and relevant stays abroad
+grade point average from the bachelor’s degree
+
+How to apply
+
+The documentation requirements depend on your applicant category. Select the category below that applies to you and find out what documents you need and how to apply for admission.
+
+Apply with a degree that automatically meets the entry requirements
+
+Apply with another Danish or international degree
+
+Apply as a current- or former student
+
+5 quick questions and answers
+
+What does the master’s reform mean for my choice of education?
+
+Starting in 2028, you can apply for focused 1-year master’s degrees, 2-year master’s degrees, and several new types of degrees for working professionals, combining study and relevant work.
+The new master’s opportunities are relevant for you if you wish to apply for a master’s degree from 2028.
+Read more about the master’s reform
+
+Can I supplement my bachelor’s degree with other courses?
+
+Your bachelor’s degree is the basis for assessing if you meet the admission requirements for the master’s degree.
+In the curriculum you can see how many ECTS credits from other courses can be included in addition to your bachelor’s degree. These courses must be completed before you complete the bachelor’s degree. Courses completed between your bachelor’s and master’s degree cannot be included in the assessment.
+Read more about the rules for supplementation
+
+Can the university pre-assess my qualifications prior to applying?
+
+Regrettably, the University of Copenhagen does not offer pre-assessment of your educational background to determine whether you qualify for admission.
+The assessment process only begins once we have received your application. You can prepare by comparing your courses with the admission requirements.
+
+Do I need to pay the application fee and tuition fee?
+
+If you are a citizen of a country outside the EU, EEA, or Switzerland, you must pay the application fee and tuition fee.
+Read more about the application fee and tuition fee
+
+Where can I get help with the application portal?
+
+If you want to apply for admission to a master’s degree or to apply for re-admission, study change, transfer, or re-enrolment at the University of Copenhagen, you must apply through the application portal.
+Once you have submitted your application, you can follow the application in the application portal.
+See the guide to the application portal
+Read more about applying for re-admission, study change, transfer, and re-enrolment
+
+Submit your application
+
+Programme structure
+
+The MSc in Global Health is a 2-year programme taught in English, with approximately 40 students enrolled per year.
+The programme is research-based using teaching approaches such as interactive, discussion-based lectures, case-based teamwork, site visits, and student engagement in research projects.
+
+Programme Overview
+Compulsory courses: 60 ECTS
+Elective courses/specialisations: 30 ECTS
+Thesis: 30 ECTS
+One block each year equals nine weeks of study and 15 ECTS. The table is primarily for guidance and may be subject to revision.
+
+Year 1
+
+block 1
+
+Global Health Foundations
+7,5 ECTS
+
+Health Research Methodology
+7,5 ECTS
+
+block 2
+
+Global Partners, Policies and Health Care Systems
+7,5 ECTS
+
+Planetary Health Dynamics
+7,5 ECTS
+
+block 3
+
+Country Exposure
+15 ECTS
+
+block 4
+
+The Anthropology of Global Health
+7,5 ECTS
+
+Strategies for Health Promotion and Disease Prevention
+7,5 ECTS
+
+Year 2
+
+block 1 + 2
+
+Specialisations
+
+30 ECTS
+
+block 3 + 4
+
+Thesis
+30 ECTS
+
+Mandatory courses
+
+In the first year, all coursework is mandatory.
+During the first semester you will be introduced to Global Health, including its history, and current challenges as well as health research methodology and ethical conduct of research.
+This is followed by courses that zoom in on how sustainability, climate change, and planetary health dynamics as well as partners, policies and health care systems influence health in a given context.
+During the second semester Country Exposure course, students are divided into two groups visiting two different settings outside Denmark for approximately one month.
+
+Country Exposure
+
+During your country exposure, you will work on different aspects of global health in collaboration with a local partner. On return, you will apply your gained practical experience as you explore health care practices and perceptions in a social and political context as well as strategies for health promotion and disease prevention.
+The country exposure course is divided into the following parts:
+
+one week pre-departure course
+two weeks of self-study and teamwork
+a four week stay at a destination outside Denmark
+time to finalize the exam assignments (a Proposal Concept Note and Reflection Notes).
+Three weeks of preparation
+The preparation for the country exposure course takes place in Copenhagen. Lectures, presentations, and group work around specific cases will prepare you in applied research methodologies, building on previous courses.
+Four weeks at your destination
+Country Exposure takes place outside of Denmark. Examples of destinations in 2025 are Poland and Nepal, but the destinations may vary.​
+Below you find examples of previous country exposures.
+During the stay at your destination, you will:
+
+study national health policies, health care systems, health-related challenges and interventions.
+visit health and human rights-related institutions and sites
+partake in classroom-based teaching and supervision
+collaborate with in-country partners and your team to develop a Proposal Concept Note
+continue working on your individual Reflection Notes
+Finalising the Proposal Concept Note and Reflection Notes
+After the four-week stay at your destination, you will have time to finalize the Proposal Concept Note with your team and the individual Reflection Notes until the given exam submission date.​​
+Expenses
+The costs of teaching and learning activities will be covered both in Copenhagen and at your destination.
+Course participants will cover the costs of international travel and public transport at your destination, as well as insurance, vaccinations, food, and lodging.
+These costs depend on the destination, e.g. destinations in Europe will be less expensive than destinations outside of Europe.​
+Video: Impressions from Country Exposure in Warszawa
+Video: Impressions from Country Exposure in Katmandu
+Impressions from Country Exposure in Tanzania
+
+Specialisation
+
+After completing the compulsory courses and country exposure course, you specialise your global health studies.
+You can enroll in the Disaster Risk Management specialisation or design your own specialisation, for example within:
+
+Policy, Financing and Health Care Systems
+Disease Burden, Challenges and Changes
+E-health and ICT in Health
+Generalist
+The structure gives you the flexibility to build a profile that aligns with your academic and professional goals.
+
+Internships
+
+During your third semester, you can do an internship as part of your chosen study track.
+An internship provides a unique opportunity to gain experience and put the knowledge, skills and competences acquired in the course of your studies into practice in a real-life work context.
+It is up to you to identify and decide on the topic and kind of organisation and setting you would like to try out.
+You can find inspiration and information about opportunities via the links below.
+Course description: 10 ECTS Internship
+Course description: 15 ECTS Internship
+Internship Opportunities
+
+Elective courses
+
+Elective courses can be taken at the University of Copenhagen or at other institutions in Denmark or abroad. Elective courses can also be combined with an internship.
+The programme offers a variety of elective courses in cooperation with other programmes at the Faculty of Health and Medical Sciences, for instance, the Master of Disaster Management.
+
+Study Abroad
+
+It is possible to study abroad during your degree, and your third semester is best suited for it. Alternatively, you can choose to write part of your thesis abroad. It is also possible to take a summer course as an alternative to an elective.
+Why Study Abroad?
+A main objective of studying abroad is to further widen your academic knowledge and network. You are also likely to benefit socially and culturally.
+It is a good idea to seek advice from lecturers and the student guidance when planning your studies abroad to find out where to go and how to structure your academic programme. Your lecturers may have academic inputs, international contacts and may be able to provide you with references which can prove useful.
+Exchange Agreements
+The University of Copenhagen has an extensive number of exchange agreements with universities world wide.
+Find more information about your study abroad opportunities
+
+Thesis
+
+You write your thesis during your fourth semester (30 ECTS). The thesis is the culmination of your studies and must reflect the skills and competencies, which you have acquired during the programme.
+At the beginning of the second semester, you will start considering the topic of your thesis as part of your study track plan.
+The thesis must:
+
+Be relevant to global health problems
+Have a clear problem definition and clear objective(s)
+Be based on relevant and clearly described materials and methods
+Present its results in a clear and balanced form
+Present a balanced discussion of materials, methods and results, and relate this to other relevant literature within the field.
+
+Programme curriculum
+If you are more interested in the academic content, regulations, and examination requirements, you should consult the curriculum, which serves as the legal foundation for the programme.
+There is both a curriculum specific to each degree programme and a general curriculum that applies across the faculty.
+Please note that curricula are often revised annually. Any new versions will be published no later than during the spring semester.
+
+Read the curriculum
+
+Career opportunities
+
+When completing the programme, you will graduate with the title cand.scient. in Global Health.
+The MSc in Global Health provides you with strong analytical, methodological, and practical competencies that prepare you for a wide range of career paths in an increasingly interconnected world.
+Graduates are in high demand and offer valuable skills and knowledge to urgent challenges and crisis, which are central on the global agenda.
+
+Why study Global Health?
+
+Globally, there is a great inequality in health status and this inequality is a barrier for development. Better health provides economic development, quality of life, and safety.
+The health status of populations and individuals is increasingly dependent on processes at a global level:
+
+Increased physical mobility; voluntarily (e.g. in the form of increased travel) and involuntarily (e.g. in connection with disasters and conflicts) resulting in new distribution patterns of infectious diseases.
+Urbanization and increasing population sizes, which causes increased pressure on existing resources, including water, forests, and farmland.
+Social mobility; disease patterns are changing rapidly in low and middle income countries in the context of the economic and climatic development. This requires adaptation of health systems and educational institutions.
+Intensified over-national cooperation is increasingly affecting the national political and economic framework. For example, regarding food production and food security, trade and distribution of medicines.
+Additionally, a rapid development is occurring in technologies for prevention and treatment; creating new opportunities for health, including medical tourism and distant diagnosis and treatment.
+
+Competence Description
+
+Strong analytical and practical skills
+Throughout the programme you develop advanced competencies to navigate responsibly and effectively in unfamiliar global settings, staying reflective about your own position in global health.
+You will obtain skills to collect, process, and evaluate global health related data and learn to apply your findings to concrete challenges and to design innovative, evidence-based solutions.
+You will also gain experience with complex problem solving, allowing you to explore global health questions in depth and from multiple disciplinary perspectives.
+What you will be able to do as a graduate
+As a graduate in Global Health, you will be able to:
+
+Design, conduct, and coordinate scientifically rigorous and ethically justified research.
+
+Evaluate the effects of evidence-based interventions in diverse health settings.
+
+Assess, validate and disseminate existing data to advance understanding of key health challenges.
+
+Advise on and formulate responses to complex global health practice and policy challenges at local, national, and global levels.
+
+Communicate knowledge and findings effectively to varied audiences using multiple communication strategies.
+
+Plan and implement innovative initiatives and long-term strategies to improve health, prevent disease, and strengthen health systems.
+
+Lead and collaborate in transdisciplinary teams, ensuring constructive and equitable cooperation across professions and cultures.
+
+Promote equity, justice, and dignity through evidence-informed professional practice.
+
+Manage and contribute to international health partnerships with integrity, respect, and cultural sensitivity.
+
+Career Opportunities
+
+A broad and growing job market
+Global Health graduates are in high demand across sectors. Your ability to recognise, analyse, and address global health challenges from an evidence-based, culturally grounded, and interdisciplinary perspective makes you a valuable contributor to issues high on the global agenda.
+Depending on your interests and specialisation, the MSc in Global Health programme can lead your career in many directions and to jobs in different sectors.
+Examples of relevant workplaces at home and abroad include:
+
+Bilateral and multilateral development agencies
+NGOs
+Consulting firms
+Pharmaceutical and medical companies
+The food industry
+Government bodies and public authorities
+Higher education and research Institutions
+Patient organisations
+Health facilities
+Donor and funding agencies
+Jobs and Internships
+
+Alumni interviews
+
+Interview with Sitheni Mthimkhulu
+UCPH Global Health Alumni 2018
+
+Interview with Thomas Rahbek
+UCPH Global Health Alumni 2017
+
+Interview with Nanna
+
+Using a master’s degree in global health to pursue an academic career
+
+UCPH Global Health Alumni 2019
+A significant number of graduates use their master’s degree in global health as a steppingstone to pursue an academic career.
+After graduating from the University of Copenhagen, Nanna Brokhattingen went on to become a PhD student at the Barcelona Institute for Global Health (ISGlobal). Here she currently works on her PhD project about malaria in pregnancy, focusing on Mozambique:
+“In my research group, we are trying to develop new molecular tools for malaria surveillance. I’m working with immunological responses in pregnant women, and genomic profiles of the malaria parasite. The project is partly wet lab and partly bioinformatics, so I spend most of my time planning and carrying out experiments and analysing data. I’m working together with team members, who are based both here in Barcelona and in Mozambique. ”
+Nanna holds a bachelor’s degree in molecular biomedicine from the University of Copenhagen and she already lived in Copenhagen when she had to choose her next educational step. The choice fell on the master’s degree in global health because she was interested in learning about the broader aspects of health and disease besides cell biology and physiology that she knew from her bachelor.
+“One of the best parts of the programme was the cross-disciplinarity of the courses and the mixed backgrounds of my fellow students. I also really enjoyed the Country Exposure Course – it was not only a great learning experience, but also a unique way to get to know the other students.”
+The lecturers at the master’s degree in global health have various backgrounds and they provide different perspectives on global health topics. To Nanna this was a very important aspect of the programme:
+“You will be exposed to lots of opportunities to learn more, and you will have the flexibility to pursue your individual interests. The programme taught me to be more reflective of my role as a researcher, and I think I have become more open to other ways of doing things, in research and in general. I often draw on experiences from the master’s when I interact with people from different cultural backgrounds and different disciplines.”
+Nanna is back in the wet lab again, using the skills she learnt during her bachelor’s degree. But her PhD project about malaria in pregnancy also requires the competencies and knowledge she learnt during her master’s degree in global health:
+“The master’s programme in global health has helped me form a more well-rounded understanding of my PhD topic including the challenges of conducting research in Sub-Saharan Africa. I learned a ton and gained precious experiences and friendships along the way, and I don’t think I would have the same motivation in my PhD studies without it.”
+
+PhD student Nanna Brokenhattinger is trying to develop new molecular tools for malaria surveillance in pregnant women.
+
+Close
+
+Interview with Jack Fisher
+
+Using a master’s degree in global health to pursue a career in the World Health Organization
+
+UCPH Global Health Alumni 2015
+Finding a unique place within an ‘obvious career path’ for a global health graduate.
+Jack Fisher graduated from the University of Copenhagen with an MSc in Global Health in 2015. He is currently working at the WHO as a Technical Officer in the Global Coordination Mechanism on Noncommunicable Diseases, leading projects in knowledge collaboration and meaningful engagement of people living with noncommunicable diseases and mental health conditions.
+Jack holds a bachelor’s degree in BSc in Human Biology with Sociology and Psychology from the Glasgow Caledonian University. Meeting some Danish friends in Glasgow made Jack look for studying opportunities in Copenhagen:
+“I met some Danish guys who were studying in Glasgow. After a few months of friendship, and the odd midnight ‘skål’, my interest shifted west from Sweden to Denmark. I then discovered the course at the University of Copenhagen and it was the only programme which really got me excited (and nervous) when applying.”
+Starting on a MSc in Global Health, Jack was not entirely sure what he had gotten himself into:
+“To be honest, when I applied, I wasn’t entirely sure what global health was. I was interested in public health and how health challenges can vary from the people living in Glasgow to those living in Gdansk and Goa. I wasn’t aware of the terms international health or disaster management but I was aware of big global challenges such as climate change, globalization, and healthy ageing. I was young, curious and excited to learn. It turned out to be a good fit.”
+Global Health is a cross-disciplinary program that comprises several disciplines that supply the students with a strong base for a future career in global health. This cross-disciplinarity provided Jack with a well-rounded knowledge base:
+“The diversity of topics covered and experiences provided across the two years was really exceptional. Global health is incredibly broad in its focus and application. Looking back, that well rounded knowledge base, real life context and development of competencies and skills is really appreciated. It feels like it was a great investment of time and energy.”
+The MSc in Global Health takes point of departure in an approach that builds interlinkages between health challenges – an approach that has benefitted Jack in his work and career at the WHO:
+“ One fundamental competency that was developed during the course was to understand and address the interlinkages of health challenges. Arguably, broadly speaking, global health still operates within a vacuum and attempts to address challenges within a siloed approach . I’m pleased to say that within my time at WHO, I see efforts to interconnect projects, teams and departments globally, regionally and at the country level that are focusing on addressing the broad NCD agenda, alongside other cross cutting topics of mental health, HIV/AIDS, health equity, universal health coverage, gender, climate change, health financing, the COVID-19 response and much more. It can be challenging to connect those dots but I’m excited to see this cross-cutting ethos being embraced and country level action and impact being prioritized.”
+Jack reminds us that it is important give space for diversity in your career choices instead of only trying to create the perfect CV:
+“ Be ready to listen and learn from others. Get a variety of experiences under your belt and don’t be driven or directed by what may look good on your CV. Finding your passion is much more important than figuring out your ‘five year plan’. It’s ok if you don’t know everything or you mess up along the way or you aren’t sure what the end goal is. We are all learning, reflecting and growing as we continue this journey professionally and personally.“
+
+Jack Fisher works as a Technical Officer at the World Health Organisazation, Geneva, Switzerland
+
+Close
+
+Student life
+
+When you study Global Health, you will be part of an divers, international and vibrant study environment both academically and socially.
+Many students are engaged in various extracurricular activities, for example, sports, social events, and the student blog Eye on Global Health where they write about topics related to global health. The School of Global Health has a yearly Global Health film festival.
+Student blog: Eye on Global Health Global Health Film Days
+Find more at the page for School of Global Health
+
+Campus
+The majority of the teaching takes place at the City Campus called Centre for Health and Society (often referred to by its Danish abbreviation CSS), which is located in central Copenhagen.
+Global Health students share the campus with students from the Master's programmes in Disaster Management as well as BSc and MSc students from the programmes of Public Health, Health Informatics, Anthropology, Sociology, Political Science, Economy, Psychology and more.
+
+Student life at UCPH
+
+Read about student life at UCPH
+What is student life like across the rest of the University of Copenhagen?
+Find out where you can live, get more information about student grants (SU), student jobs, student discounts, and all the many other things that are part of student life.
+Read about student life at UCPH
+
+Get to know City Campus
+Teaching takes place at City Campus - located between the lakes and the Botanical Garden, close to Nørreport Station.
+At City Campus, you will find degree programmes within social sciences, health sciences, and natural sciences.
+Read about City Campus
+
+Studying at the University of Copenhagen
+
+Diversity and inclusion at the University of Copenhagen
+
+Finding accommodation
+
+Meet the students
+
+Meet the students on Instagram
+
+Meet us
+
+See how you can meet the master's programme in Global Health.
+
+November and January
+
+Join our Online Open House
+
+Find out which master’s programme is the right fit for you through presentations covering the programmes' content, academic profiles and career paths.
+
+Webinar: How to choose your master's
+
+Learn how to explore your options and make a confident choice.
+
+Webinar: Get ready to apply for your master's
+
+Learn about the application process for master's programmes at UCPH.
+
+Contact student guidance
+
+Questions about study choice and admission
+Our student guidance are ready to assist you with answers to your questions about:
+
+application and admission procedure
+admission- and language requirements
+documentation
+re-admission, transfer or change of programme
+study choice or doubts
+Contact study guidance
+
+Did you not find what you were looking for?
+You can find answers to questions most often asked by potential students in the FAQ. Read the FAQ
+Questions about the application portal?
+Check out the guide to the application portal In case of technical problems, contact IT-support:
+Mail: it-service@adm.ku.dk
+Tel: +45 35 32 32 32
+
+Location
+
+City Campus, Øster Farimagsgade 5, DK-1357 København.
+
+Similar programmes
+
+African Studies
+
+Specialize in a continent of increasing global importance.
+
+Anthropology
+
+Immerse yourself in social lives, cultures, and communities of people worldwide.
+
+Global Development
+
+Confront global poverty and inequality through critical analysis and action.
+
+Integrated Food Studies
+
+Tackle problems related to the production and consumption of food.
+
+Pharmaceutical Sciences (GB)
+
+An international programme with drug-oriented courses connected to the industry.
+
+Human Nutrition
+
+Solve nutrition-related health problems, both on a national or global scale.
+
+Molecular Biomedicine
+
+The main focus is the advancement of health for humans and the environment.
+
+Find your master's degree programme
+
+See which master's degree programmes your bachelor qualifies for
+
+Studies
+
+Bachelor's degrees See all bachelor's programmes Application and admission Contact student guidance
+
+Master's degrees See all master's programmes Application and admission Contact student guidance
+
+University of Copenhagen
+
+Management
+Administration
+Faculties
+Departments
+Research centres
+Animal hospitals
+School of Dentistry
+Libraries
+Museums
+
+Contact
+
+Map
+Find an employee
+Contact UCPH
+
+Services
+
+Press and media service
+Design guide
+Merchandise
+UCPH apps
+IT-support
+For suppliers
+
+For students and employees
+
+KUnet
+
+Job and career
+
+Job portal
+Jobs for students
+Alumni
+
+Emergencies
+
+Emergency response
+
+Web
+
+Cookies and privacy policy
+Accessibility
+statement
+Information security
+
+Connect with UCPH
+
+Bachelor
+
+Find all programmes
+Find areas of interest
+Study Choices at UCPH
+Master
+
+Find all programmes
+New opportunities for master's degrees
+
+Upcoming master's programmes
+Work-integrated master
+Erasmus Mundus Joint Master’s
+Find areas of interest
+Entrance qualifications
+Study start
+Admission
+
+Bachelor: Apply for admission
+
+Quota 1 and quota 2
+Non-EU EEA and Non-Nordic Countries
+IB and other international diplomas
+Diplomas from EU-EEA countries
+Master's: Apply for admission
+
+How to apply as a student or a former student
+Self-assessment forms
+Guide to the Application Portal
+The Danish 7‑point grading scale
+Legal right of admission
+Language requirements
+Degree programmes with study start in February
+Statistics and figures
+
+Admission statistics 2024 for master's programmes
+Admission statistics 2025 for master's programmes
+Admission statistics 2026 for master's programmes
+Important dates and deadlines
+
+Master's: Important dates and deadlines
+
+Important dates – citizens from countries outside the EU/EEA...
+Important dates – citizens from the EU/EEA and Switzerland
+Special support
+Student life
+
+Student life at UCPH
+Campus life
+
+City Campus
+Frederiksberg Campus
+North Campus
+South Campus
+Transcript of records
+Student data processing at UCPH
+Study Structure
+Student counselling
+Onboarding at UCPH
+University chaplains
+Housing
+Living in Copenhagen
+
+Leaving Denmark
+Health and safety in Denmark
+Danish residence permit
+Elite sport at UCPH
+State Educational Grant
+Exchange
+
+Incoming exchange students
+Outgoing exchange students
+International trainees in Denmark
+Credit students (Danish universities)
+Job and career
+
+Career options
+Upper secondary school teacher
+Become an entrepreneur
+Meet us
+
+Bachelor's Open House
+Master's Open House
+
+Get updates about the Master's Open House
+Open house online guide
+Online Open House in Danish- and English
+Contact
+
+---- links on the page ----
+(no text) -> https://www.ku.dk/en
+Education -> https://www.ku.dk/education
+Studies -> https://www.ku.dk/studies
+Bachelor's degree programmes -> https://www.ku.dk/studies/bachelor
+Master's degree programmes -> https://www.ku.dk/studies/masters
+Exchange -> https://www.ku.dk/studies/exchange
+Continuing Education -> https://www.ku.dk/lifelong-learning
+Courses -> https://www.ku.dk/lifelong-learning/courses
+Programmes -> https://www.ku.dk/lifelong-learning/programmes
+Customised courses -> https://www.ku.dk/lifelong-learning/for-organisations
+PhD programmes -> https://phd.ku.dk/english/
+The PhD process -> https://phd.ku.dk/english/the-phd-programme/
+Career opportunities -> https://phd.ku.dk/english/career/
+Course search -> http://courses.ku.dk/
+Study guidance -> https://www.ku.dk/education/study-guidance
+Research -> https://research.ku.dk/
+Researchers and publications -> https://research.ku.dk/search/
+Areas of research -> https://research.ku.dk/areas/
+Research centres -> https://research.ku.dk/areas/centres/
+News from research -> https://www.ku.dk/news
+Society, Politics & Law -> https://www.ku.dk/news/society-politics-law
+Nature, Numbers & Technology -> https://www.ku.dk/news/nature-numbers-technology
+Culture, Language & History -> https://www.ku.dk/news/culture-language-history
+Health, Body & Mind -> https://www.ku.dk/news/health-body-mind
+Innovation -> https://www.ku.dk/innovation/en
+For businesses -> https://www.ku.dk/innovation/en/businesses
+For students -> https://www.ku.dk/innovation/en/students
+For researchers -> https://www.ku.dk/innovation/en/researchers
+Technology Transfer -> https://www.ku.dk/innovation/en/technology-transfer
+Strategy and initiatives -> https://www.ku.dk/innovation/en/strategy-and-initiatives
+UCPH Lighthouse -> https://lighthouse.ku.dk/en/
+About the University -> https://www.ku.dk/about
+Profile and strategy -> https://www.ku.dk/about/profile
+Strategy -> https://www.ku.dk/about/profile/strategy
+Core Values -> https://www.ku.dk/about/profile/core-values
+International alliances -> https://www.ku.dk/about/profile/international-alliances
+History -> https://www.ku.dk/about/profile/history
+Facts and figures -> https://www.ku.dk/about/facts-and-figures
+Collaboration -> https://collaboration.ku.dk/
+Organisation -> https://www.ku.dk/about/organisation
+Management -> https://www.ku.dk/about/organisation/management
+Faculties -> https://www.ku.dk/about/organisation/faculties
+Departments -> https://www.ku.dk/about/organisation/departments
+Administration -> https://www.ku.dk/about/organisation/administration
+Museums and attractions -> https://www.ku.dk/about/visit/museums-and-attractions
+Libraries -> https://kub.ku.dk/english/
+Visits and events -> https://www.ku.dk/about/visit
+Contact -> https://www.ku.dk/about/contact
+Map -> https://findvej.ku.dk/english/
+Find an employee -> https://www.ku.dk/about/contact/find-employee
+Press service -> https://www.ku.dk/news/press-service
+Employment -> https://employment.ku.dk/
+Career for young researchers -> https://employment.ku.dk/career-for-young-researchers/
+For international employees -> https://ism.ku.dk/
+Alumni -> https://alumni.ku.dk/english/
+Danish Change language to danish -> https://www.ku.dk/studier/kandidat/global-sundhed
+English Nuværende sprog er english -> https://www.ku.dk/studies/masters/global-health
+Find all programmes -> https://www.ku.dk/studies/bachelor/all-programmes
+Find areas of interest -> https://www.ku.dk/studies/study-choice/areas-of-interest
+Study Choices at UCPH -> https://www.ku.dk/studies/study-choice/study-choices-at-ucph
+Find all programmes -> https://www.ku.dk/studies/masters/all-programmes
+New opportunities for master's degrees -> https://www.ku.dk/studies/masters/application-and-admission/new-opportunities-for-masters-degrees
+Work-integrated master -> https://www.ku.dk/studies/masters/work-integrated-master
+Erasmus Mundus Joint Master’s -> https://www.ku.dk/studies/masters/erasmus-mundus-joint-masters
+Find areas of interest -> https://www.ku.dk/studies/masters/areas-of-interest
+Entrance qualifications -> https://www.ku.dk/studies/masters/entrance-qualifications
+Study start -> https://www.ku.dk/studies/masters/studystart
+Admission -> https://www.ku.dk/studies/admission
+Bachelor: Apply for admission -> https://www.ku.dk/studies/admission/bachelor
+Master's: Apply for admission -> https://www.ku.dk/studies/admission/masters
+Statistics and figures -> https://www.ku.dk/studies/admission/statistics-and-figures
+Important dates and deadlines -> https://www.ku.dk/studies/admission/important-dates-and-deadlines
+Special support -> https://www.ku.dk/studies/special-educational-support
+Student life -> https://www.ku.dk/studies/student-life
+Student life at UCPH -> https://www.ku.dk/studies/student-life/student-life-at-ucph
+Campus life -> https://www.ku.dk/studies/student-life/campus-life
+Transcript of records -> https://www.ku.dk/studies/student-life/transcript-of-records
+Student data processing at UCPH -> https://www.ku.dk/studies/student-life/student-data-processing
+Study Structure -> https://www.ku.dk/studies/student-life/study-structure
+Student counselling -> https://www.ku.dk/studies/student-life/student-counselling
+Onboarding at UCPH -> https://www.ku.dk/studies/student-life/onboarding-at-ucph
+University chaplains -> https://www.ku.dk/studies/student-life/university-chaplains
+Housing -> https://www.ku.dk/studies/student-life/housing
+Living in Copenhagen -> https://www.ku.dk/studies/student-life/living-in-copenhagen
+Elite sport at UCPH -> https://www.ku.dk/studies/student-life/elite-sport
+State Educational Grant -> https://www.ku.dk/studies/student-life/state-educational-grant
+Incoming exchange students -> https://www.ku.dk/studies/exchange/exchange-students
+Outgoing exchange students -> https://www.ku.dk/studies/exchange/exchange-students-from-ucph
+International trainees in Denmark -> https://www.ku.dk/studies/exchange/traineeship
+Credit students (Danish universities) -> https://www.ku.dk/studies/study-abroad/credit-students
+Job and career -> https://www.ku.dk/studies/job-and-career
+Career options -> https://www.ku.dk/studies/job-and-career/career-options
+Upper secondary school teacher -> https://www.ku.dk/studies/job-and-career/become-an-upper-secondary-school-teacher
+Become an entrepreneur -> https://www.ku.dk/studies/job-and-career/entrepreneur
+Meet us -> https://www.ku.dk/studies/meet-ucph
+Bachelor's Open House -> https://www.ku.dk/studies/meet-ucph/open-house-bachelor
+Master's Open House -> https://www.ku.dk/studies/meet-ucph/masters-open-house
+Contact -> https://www.ku.dk/studies/contact
+Read about how to meet the language requirements -> https://www.ku.dk/studier/kandidat/ansoegning-og-optagelse/sprogkrav
+Read the instructions for your documentation -> https://www.ku.dk/studies/admission/masters/degrees-that-meet-the-admission-requirements/documentation-5
+Read the instructions for your documentation -> https://www.ku.dk/studies/admission/masters/other-danish-or-international-degrees/documentation-5
+Read more about tuition fees and exemptions -> https://www.ku.dk/studies/admission/application-and-tuition-fees
+Submit your application -> https://dans.stads.dk/SelfUserRegistration/faces/WelcomePage.jspx
+Apply with a degree that automatically meets the entry requirements -> https://www.ku.dk/studies/admission/masters/degrees-that-meet-the-admission-requirements/documentation-5#c81764
+Apply with another Danish or international degree -> https://www.ku.dk/studies/admission/masters/other-danish-or-international-degrees/documentation-5#c81819
+Apply as a current- or former student -> https://www.ku.dk/studies/admission/masters/students-and-former-students
+Read more about the rules for supplementation -> https://www.ku.dk/studies/admission/masters#supplementary-courses
+Read more about the application fee and tuition fee -> https://www.ku.dk/studies/admission/masters#application-and-tuition-fees
+See the guide to the application portal -> https://www.ku.dk/studies/admission/masters/guide-to-the-application-portal-for-masters-programmes
+Global Health Foundations -> https://kurser.ku.dk/course/sglk25003u
+Health Research Methodology -> https://kurser.ku.dk/course/sglk20001u
+Global Partners, Policies and Health Care Systems -> https://kurser.ku.dk/course/sglk15006u
+Planetary Health Dynamics -> https://kurser.ku.dk/course/sglk24001u
+Country Exposure -> https://kurser.ku.dk/course/sglk20004u
+The Anthropology of Global Health -> https://kurser.ku.dk/course/sglk20003u
+Strategies for Health Promotion and Disease Prevention -> https://kurser.ku.dk/course/sglk15007u
+Thesis -> https://kurser.ku.dk/course/sglk13010u
+Video: Impressions from Country Exposure in Warszawa -> https://video.ku.dk/video/61076601/global-health-country-exposure-i
+Video: Impressions from Country Exposure in Katmandu -> https://video.ku.dk/video/86082955/impressions-from-the-country
+Impressions from Country Exposure in Tanzania -> https://www.instagram.com/stories/highlights/17928183040365447/
+Course description: 10 ECTS Internship -> https://kurser.ku.dk/course/sglk13006u/
+Course description: 15 ECTS Internship -> https://kurser.ku.dk/course/sglk13007u/
+Internship Opportunities -> https://globalhealth.ku.dk/career/
+Read the curriculum -> https://www.ku.dk/education/curriculum/global-health#msc
+Student blog: Eye on Global Health -> https://eyeonglobalhealth.com/
+Global Health Film Days -> https://globalhealth.ku.dk/film/
+Find more at the page for School of Global Health -> https://globalhealth.ku.dk/
+Read about City Campus -> https://www.ku.dk/studies/student-life/campus-life/city-campus
+Diversity and inclusion at the University of Copenhagen -> https://www.ku.dk/studies/student-life/diversity-and-inclusion
+Meet the students on Instagram -> https://www.instagram.com/explore/tags/globalhealthp%C3%A5ku/
+Webinar: How to choose your master's Learn how to explore your options and make a confident choice. -> https://www.ku.dk/studies/meet-ucph/choosing-your-masters
+Webinar: Get ready to apply for your master's Learn about the application process for master's programmes at UCPH. -> https://www.ku.dk/studies/meet-ucph/applying-for-your-masters
+Contact study guidance -> https://www.ku.dk/studies/contact#master
+Read the FAQ -> https://www.ku.dk/studies/contact/questions-and-answers-about-masters-programmes
+African Studies Specialize in a continent of increasing global importance. -> https://www.ku.dk/studies/masters/african-studies
+Anthropology Immerse yourself in social lives, cultures, and communities of people worldwide. -> https://www.ku.dk/studies/masters/anthropology
+Global Development Confront global poverty and inequality through critical analysis and action. -> https://www.ku.dk/studies/masters/global-development
+Integrated Food Studies Tackle problems related to the production and consumption of food. -> https://www.ku.dk/studies/masters/integrated-food-studies
+Pharmaceutical Sciences (GB) An international programme with drug-oriented courses connected to the industry. -> https://www.ku.dk/studies/masters/pharmaceutical-sciences
+Human Nutrition Solve nutrition-related health problems, both on a national or global scale. -> https://www.ku.dk/studies/masters/human-nutrition
+Molecular Biomedicine The main focus is the advancement of health for humans and the environment. -> https://www.ku.dk/studies/masters/molecular-biomedicine
+Contact student guidance -> https://www.ku.dk/studies/contact#c24296
+Management -> https://about.ku.dk/management/
+Administration -> https://about.ku.dk/organisation/administration/
+Faculties -> https://about.ku.dk/organisation/faculties/
+Departments -> https://about.ku.dk/organisation/departments/
+Animal hospitals -> https://vetschool.ku.dk/english/about/animal-hospitals/
+School of Dentistry -> https://odontology.ku.dk/patient-info/
+Museums -> https://about.ku.dk/visit/museums/
+Design guide -> https://www.ku.dk/designguide/en
+Merchandise -> https://www.shop.ku.dk/en
+UCPH apps -> https://about.ku.dk/apps/
+IT-support -> https://www.ku.dk/about/contact/support/it
+For suppliers -> https://www.ku.dk/about/contact/support/for-suppliers
+KUnet -> https://kunet.ku.dk/en
+Jobs for students -> https://ucph.jobteaser.com/
+Emergency response -> https://akut.ku.dk/english/
+Cookies and privacy policy -> https://about.ku.dk/cookies-and-privacy-policy/
+Accessibility statement -> https://www.ku.dk/was
+Information security -> https://informationssikkerhed.ku.dk/english/
+(no text) -> https://www.facebook.com/universitet
+(no text) -> https://www.linkedin.com/school/university-of-copenhagen/
+(no text) -> https://www.instagram.com/university_of_copenhagen/
+(no text) -> https://twitter.com/UCPH_Research
+(no text) -> https://www.youtube.com/user/CopenhagenUniversity
+(no text) -> https://www.futurity.org/university/university-of-copenhagen/
+(no text) -> https://theconversation.com/institutions/university-of-copenhagen-1186
+(no text) -> https://www.coursera.org/ucph
+Upcoming master's programmes -> https://www.ku.dk/studies/masters/application-and-admission/new-opportunities-for-masters-degrees/upcoming-masters-programmes
+Quota 1 and quota 2 -> https://www.ku.dk/studies/bachelor/quota-1-and-quota-2
+Non-EU EEA and Non-Nordic Countries -> https://www.ku.dk/studies/admission/bachelor/non-eu-eea-and-non-nordic-countries
+IB and other international diplomas -> https://www.ku.dk/studies/admission/bachelor/ib-and-other-international-diplomas
+Diplomas from EU-EEA countries -> https://www.ku.dk/studies/admission/bachelor/diplomas-from-eu-eea-countries
+Self-assessment forms -> https://www.ku.dk/studies/admission/masters/self-assessment-form
+The Danish 7‑point grading scale -> https://www.ku.dk/studies/admission/masters/grading-scale
+Legal right of admission -> https://www.ku.dk/studies/admission/masters/legal-right-of-admission
+Language requirements -> https://www.ku.dk/studies/admission/masters/language-requirements
+Degree programmes with study start in February -> https://www.ku.dk/studies/admission/masters/degree-programmes-with-study-start-in-february
+Admission statistics 2024 for master's programmes -> https://www.ku.dk/studies/masters/statistics-and-figures/admission-statistics-2024
+Admission statistics 2025 for master's programmes -> https://www.ku.dk/studies/masters/statistics-and-figures/admission-statistics-2025
+Admission statistics 2026 for master's programmes -> https://www.ku.dk/studies/masters/statistics-and-figures/admission-statistics-2026
+Master's: Important dates and deadlines -> https://www.ku.dk/studies/admission/masters-important-dates-and-deadlines
+Frederiksberg Campus -> https://www.ku.dk/studies/student-life/campus-life/frederiksberg-campus
+North Campus -> https://www.ku.dk/studies/student-life/campus-life/north-campus
+South Campus -> https://www.ku.dk/studies/student-life/campus-life/south-campus
+Leaving Denmark -> https://www.ku.dk/studies/student-life/living-in-copenhagen/leaving-denmark
+Health and safety in Denmark -> https://www.ku.dk/studies/student-life/living-in-copenhagen/health-and-safety-in-denmark
+Danish residence permit -> https://www.ku.dk/studies/student-life/living-in-copenhagen/danish-residence-permit
+Get updates about the Master's Open House -> https://www.ku.dk/studies/meet-ucph/masters-open-house/get-updates-about-the-masters-open-house
+Open house online guide -> https://www.ku.dk/studies/meet-ucph/masters-open-house/step-by-step-join-open-house-online
+Online Open House in Danish- and English -> https://www.ku.dk/studies/meet-ucph/masters-open-house/online-open-house-on-danish-and-english-taught-masters-programmes
+OpenStreetMap -> http://www.openstreetmap.org/copyright

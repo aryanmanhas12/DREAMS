@@ -1,0 +1,101 @@
+url: https://openwho.org/
+final: https://openwho.org/
+status: 200
+source: chrome
+read: 2026-12-30T03:20:28.044Z
+chars: 1113
+
+Skip to main content
+
+EN
+
+OpenWHO.org - Homepage
+
+Your new OpenWHO.org
+This is the World Health Organization's learning resource hub for health emergencies.
+
+No registration, no certificates — just vital knowledge to save lives.
+Browse resources A note to learners
+
+2026 Ebola outbreak
+Updated resources on Ebola disease caused by Bundibugyo virus English and French
+
+Infectious diseases
+See All
+
+Chikungunya
+
+Cholera
+
+COVID-19
+
+Crimean-Congo Ha …
+
+Diphtheria
+
+Ebola diseases
+
+Emergency management
+See All
+
+Accountability to affec …
+
+After Action Review
+
+Basic emergenc …
+
+Chemical and biolo …
+
+Clinical management
+
+Community First Aid …
+
+Learning at your fingertips
+OpenWHO was redesigned in 2025 to have as few barriers to access as possible. We no longer collect registrations or issue certificates — our focus is on providing videos, slides and other operational learning materials that you can adapt and use to keep your community safe in health crises.
+
+World Health Organiza...
+•
+About
+•
+FAQ
+•
+Terms of use
+© 2016 - 2025 World Health Organization. Cover photo: WHO / Mehak Sethi
+
+Home
+
+Learning topics
+
+Country support
+
+About
+
+FAQ
+
+---- links on the page ----
+(no text) -> https://openwho.org/
+Browse resources -> https://openwho.org/channels
+A note to learners -> https://openwho.org/faq
+English and French -> https://openwho.org/channel/Ebola+diseases/536527
+See All -> https://openwho.org/diseases
+Chikungunya -> https://openwho.org/infectiousdiseases/609956/Chikungunya
+Cholera -> https://openwho.org/infectiousdiseases/493105/Cholera
+COVID-19 -> https://openwho.org/infectiousdiseases/529855/COVID-19
+Crimean-Congo Ha … -> https://openwho.org/infectiousdiseases/546219/Crimean-Congo+Haemorrhagic+Fever
+Diphtheria -> https://openwho.org/infectiousdiseases/536512/Diphtheria
+Ebola diseases -> https://openwho.org/infectiousdiseases/536527/Ebola+diseases
+See All -> https://openwho.org/emergencymanagement
+Accountability to affec … -> https://openwho.org/emergencymgmt/542034/Accountability+to+affected+people+in+WHO+Health+Emergencies
+After Action Review -> https://openwho.org/emergencymgmt/496674/After+Action+Review
+Basic emergenc … -> https://openwho.org/emergencymgmt/537171/Basic+emergency+care
+Chemical and biolo … -> https://openwho.org/emergencymgmt/501116/Chemical+and+biological+deliberate+events
+Clinical management -> https://openwho.org/emergencymgmt/500316/Clinical+management
+Community First Aid … -> https://openwho.org/emergencymgmt/631540/Community+First+Aid+Response+Course
+World Health Organiza... -> https://www.who.int/
+About -> https://openwho.org/about
+Terms of use -> https://openwho.org/terms_of_use
+(no text) -> https://x.com/WHO
+(no text) -> https://www.facebook.com/WHO
+(no text) -> https://www.linkedin.com/company/world-health-organization
+Home -> https://openwho.org/home
+Country support -> https://openwho.org/country

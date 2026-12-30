@@ -1,0 +1,211 @@
+url: https://training.icddrb.org/internship
+final: https://training.icddrb.org/internship
+status: 200
+source: html
+read: 2026-12-30T03:20:28.044Z
+chars: 1443
+
+Technical Training Unit
+
+icddr,b
+
+Contact Us
+
+How to apply?
+
+New Trainee
+
+-->
+
+Log in
+▼
+
+User ID
+
+Password
+
+Keep me signed in
+
+Forgot your password?
+
+Sign up FREE
+-->
+
+Home
+
+About us
+
+Training
+
+All Training
+
+Upcoming Courses
+
+Running Courses
+
+Training Team
+Service 1
+
+Service 1 A
+
+Service 1 B
+
+Service 2 -->
+
+Student Service
+
+Internship
+
+Academic program
+
+Distance learning
+
+Resources
+
+Publications
+
+News & Events
+
+FAQ
+
+Galleries
+
+Student Field Experience
+
+Apply Now
+Guiedlines for Internship
+Sign In/Sign Up
+Application Form
+Confirmation
+
+icddr,b is always keen to share its facilities and knowledge to help develop the skills of young researchers. Each year more that 300 local and international students gain valuable field experience by working alongside experienced researchers at icddr,b. We spoke to four of the visiting students about their experiences at icddr,b and in Bangladesh.
+
+Student Field Experience
+
+Apply Online for Field Experience
+
+Apply as a National(Bangladeshi) Applicants
+
+Apply as a International Applicants
+
+Online Payment
+
+Forgote Access Key
+
+OUR COLLABORATIVE TRAINING & EDUCATION PARTNER
+
+We are grateful to all our collaborative partner
+
+POPULAR
+
+CURRENT TRAINING
+
+DISTANCE LEARNING
+
+NEWS
+
+EVENTS
+
+GALLERIES
+
+ROOM BOOKING
+
+SITE SERVICES
+
+SITEMAP
+
+CONTACT US
+
+TERMS & CONDITIONS
+
+PAYMENT OPTIONS
+
+STAFF WEBMAIL
+
+OFFICIALS
+
+CONTACT US
+
+GPO Box 128
+
+Dhaka 1000
+
+Bangladesh
+
+ttu@icddrb.org
+
+FOLLOW US
+
+-->
+
+Copyright © 2026 Technical Training Unit, icddr,b. All Rights Reserved
+
+---- links on the page ----
+icddr,b -> http://www.icddrb.org/
+Contact Us -> https://training.icddrb.org/siteinfo/contact
+How to apply? -> https://training.icddrb.org/siteinfo/howToApply
+New Trainee -> https://training.icddrb.org/cf_profiles/cf_registration
+Log in -> https://training.icddrb.org/cf_profiles/login
+Forgot your password? -> https://training.icddrb.org/cf_profiles/forgotPassword
+(no text) -> https://training.icddrb.org/
+About us -> https://training.icddrb.org/siteinfo/aboutUs
+Training -> https://training.icddrb.org/siteinfo/currentCourses
+Upcoming Courses -> https://training.icddrb.org/siteinfo/trainUpcommingCourse
+Running Courses -> https://training.icddrb.org/siteinfo/trainRunningCourse
+Training Team -> https://training.icddrb.org/siteinfo/trainingTeam
+Student Service -> https://training.icddrb.org/internship/index
+Academic program -> https://training.icddrb.org/siteinfo/academicProgram
+Distance learning -> https://training.icddrb.org/siteinfo/distanceLearning
+Resources -> https://training.icddrb.org/siteinfo/news_events
+Publications -> https://training.icddrb.org/publications/index
+FAQ -> https://training.icddrb.org/siteinfo/faq
+Galleries -> https://training.icddrb.org/photo_gallery/index
+Student Field Experience -> https://training.icddrb.org/internship
+Apply as a National(Bangladeshi) Applicants -> https://training.icddrb.org/internship/applyAcceptance?1=1&dorType=National&applicantType=1
+Apply as a International Applicants -> https://training.icddrb.org/internship/applyAcceptance?1=1&dorType=International&applicantType=2
+(no text) -> http://www.bangladesh.gov.bd/
+(no text) -> http://www.uu.se/
+(no text) -> https://www.educationforhealth.org/
+(no text) -> http://www.du.ac.bd/
+(no text) -> https://www.jhu.edu/
+(no text) -> http://arth.in/
+(no text) -> http://www.harvard.edu/
+(no text) -> http://www.faithbangladesh.org/
+(no text) -> https://training.icddrb.org/Ashokti%20Punorbashon%20Nibash%20(APON),%20Bangladesh
+(no text) -> http://www.aquaya.org/
+(no text) -> http://www.aku.edu/Pages/home.aspx
+(no text) -> http://www.aichi-med-u.ac.jp/
+(no text) -> http://www.unicef.org/
+(no text) -> http://www.juniv.edu/
+(no text) -> http://www.emory.edu/home/index.html
+(no text) -> http://www.rsm.nl/home/
+(no text) -> http://www.tsukuba.ac.jp/en/
+(no text) -> http://www.cam.ac.uk/
+(no text) -> http://www.ntnu.edu/
+(no text) -> http://www.baqai.edu.pk/Home.aspx
+(no text) -> http://www.uvm.edu/
+(no text) -> http://www.ttuhsc.edu/
+(no text) -> https://www.gwu.edu/
+(no text) -> http://biosci.ucdavis.edu/
+(no text) -> http://sph.bracu.ac.bd/
+(no text) -> http://www.uofmhealth.org/
+(no text) -> http://www.bracu.ac.bd/
+(no text) -> http://www.orbis.org/
+(no text) -> http://www.mcgill.ca/
+(no text) -> http://www.sph.tulane.edu/
+(no text) -> http://www.moravian.edu/
+(no text) -> http://www.aparajeyo.org/
+DISTANCE LEARNING -> http://lms.icddrb.org/
+GALLERIES -> https://training.icddrb.org/siteinfo/gallerieInfo
+ROOM BOOKING -> https://training.icddrb.org/mrbs/index
+SITEMAP -> https://training.icddrb.org/siteinfo/siteMap
+TERMS & CONDITIONS -> https://training.icddrb.org/siteinfo/terms_conditions
+PAYMENT OPTIONS -> https://training.icddrb.org/siteinfo/paymentOption
+STAFF WEBMAIL -> https://mail.icddrb.org/
+OFFICIALS -> https://training.icddrb.org/admin
+(no text) -> https://www.facebook.com/Training.icddrb
+(no text) -> https://www.twitter.com/Training_icddrb
+(no text) -> https://www.youtube.com/user/TTUicddrb
+(no text) -> https://www.flickr.com/photos/training_icddrb
+(no text) -> https://plus.google.com/111834242654504134489
+(no text) -> https://www.instagram.com/ttu.icddrb

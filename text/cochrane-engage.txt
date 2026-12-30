@@ -1,0 +1,104 @@
+url: https://engage.cochrane.org/
+final: https://engage.cochrane.org/
+status: 200
+source: html
+read: 2026-12-30T03:20:28.044Z
+chars: 1382
+
+Cochrane Engage
+
+Toggle navigation
+
+Browse Tasks
+
+Browse People
+
+Contact Us
+
+Help
+
+Log in
+
+Post a task
+
+Browse Tasks
+
+Browse People
+
+Contact Us
+
+Help
+
+One big team
+
+Be part of a global volunteer community engaged in health evidence work
+
+Post a task
+Contribute skills
+
+Browse Tasks
+
+Get started with Cochrane Engage quickly by helping someone now.
+
+Translation tasks
+Patient and public tasks
+Beginner tasks
+Join an author team
+Browse all
+
+Looking for a specific skill?
+
+Browse our network of people and find the expertise you need
+
+Browse all our people
+Search members of the Patient and Public Network
+
+What is Cochrane Engage?
+
+Cochrane Engage connects people working in health evidence with people who have the time and skills to help.
+
+Here's how it works...
+
+Work with experts
+
+Browse our list of experts when you need help. Build a profile to be seen by those looking for help.
+
+Post a task
+
+Let people know what you are looking for and when you need it. Find people with the time and skills to help.
+
+Respond to a task
+
+Find a task that matches your expertise and availability. Contact the task author directly to show your interest.
+
+Cochrane Engage is under active development. Help us make the platform work for you. Suggestions and feedback are welcome, so get in touch.
+
+Log in to Cochrane Engage
+
+Cochrane
+
+© Copyright 2026 The Cochrane Collaboration
+
+Terms and Conditions
+
+Privacy Policy
+
+Cookie policy
+
+---- links on the page ----
+(no text) -> https://engage.cochrane.org/
+Browse Tasks -> https://engage.cochrane.org/tasks
+Browse People -> https://engage.cochrane.org/profiles
+Contact Us -> https://engage.cochrane.org/pages/contact_us
+Help -> https://help.cochrane.org/kb/section/17/
+Log in -> https://engage.cochrane.org/sessions/new
+Post a task -> https://engage.cochrane.org/tasks/new
+Translation tasks -> https://engage.cochrane.org/tasks?skills=20
+Patient and public tasks -> https://engage.cochrane.org/tasks?skills=2
+Beginner tasks -> https://engage.cochrane.org/tasks?entry_level=true
+Join an author team -> https://engage.cochrane.org/tasks?rewards=1
+Search members of the Patient and Public Network -> https://engage.cochrane.org/profiles?ppn_only=true
+Cochrane -> http://cochrane.org/
+Terms and Conditions -> https://links.cochrane.org/cochrane-account-terms
+Privacy Policy -> https://community.cochrane.org/organizational-info/resources/policies/policies-all-members-and-supporters/cochrane-privacy-policy
+Cookie policy -> http://www.cochrane.org/disclaimer#content-area

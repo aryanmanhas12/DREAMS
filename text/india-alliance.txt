@@ -1,0 +1,292 @@
+url: https://www.indiaalliance.org/apply
+final: https://www.indiaalliance.org/apply
+status: 200
+source: chrome
+read: 2026-12-30T03:20:28.044Z
+chars: 5301
+
+Home
+Funding
+
+Research Funding
+
+Fellowships
+
+Basic Biomedical Research Fellowships
+Clinical and Public Health Research Fellowships Grants
+
+Career Development Grants (CDG)
+Catalytic Collaborative Grants (CCG)
+Multi-Institutional Collaborative Grants (MCG)
+
+For Applicants
+
+Research Management Programme
+Output
+
+News
+Videos
+Newsletters
+Publications
+About Us
+
+Organisation
+Staff and committee
+Annual Reports
+Brand Usage Guidelines
+India Alliance Fellows
+Careers
+10 years of India Alliance
+Contact Us
+Login to IASys
+
+Home
+Funding
+
+Research Funding
+
+Fellowships
+
+Basic Biomedical Research Fellowships
+Clinical and Public Health Research Fellowships Grants
+
+Career Development Grants (CDG)
+Catalytic Collaborative Grants (CCG)
+Multi-Institutional Collaborative Grants (MCG)
+
+For Applicants
+
+Research Management Programme
+Workshops & outreach
+
+India EMBO Lecture Courses Public Engagement
+
+About Public Engagement
+India Science Media Fellowships
+Workshops & Courses
+
+Science Communication Workshops
+Leadership Courses
+Developing Indian Physician Scientist Workshop
+Output
+
+News
+Publications
+Videos
+Newsletters
+About Us
+
+Organisation
+Funded Areas
+Staff and committee
+Annual Reports
+Brand Usage Guidelines
+India Alliance Fellows
+Careers
+10 years of India Alliance
+Contact Us
+Login to IASys
+
+4 / 8
+
+Awardee’s Corner
+
+Recent Awards
+
+Applicant's Corner
+
+Research Portfolio
+
+Stories of Science
+
+A Year in Rewind: Retrospective 2026
+A year of milestones for India Alliance, from the launch of BRCP Phase III and new research opportunities to community achievements and stories that brought the people and progress of biomedical research into focus.
+
+Understanding RNA Through Different Biological Lenses
+
+Understanding RNA Localisation in Skeletal Muscle
+
+Exploring the Role of Long Non-coding RNAs in Diabetic Wound Healing
+
+Understanding the ‘Pause’ and ‘Release’ Machinery Behind RNA Production
+More Stories >>
+
+About
+
+The Department of Biotechnology (DBT), India and Wellcome Trust (WT), UK have been strategic funding partners since 2009 in establishing the Cabinet-approved Biomedical Research Career Programme (BRCP), administered by the DBT/Wellcome Trust India Alliance (India Alliance), to strengthen and advance biomedical research in India.
+More >
+
+Competition Application Dates (Round 1)
+
+MCG
+
+01 April - 15 May 2026
+
+CDG
+
+16 Mar - 18 May 2026
+
+CCG
+
+16 Mar - 18 May 2026
+
+ECF - Basic
+
+02 Feb - 16 March 2026
+
+IF - Basic
+
+20 Feb - 23 March 2026
+
+ECF - CPH
+
+20 Feb - 23 March 2026
+
+IF - CPH
+
+20 Feb - 23 March 2026
+
+RMP
+
+02 Feb - 10 April 2026
+
+Awardees
+
+Roop Mallik
+Basic Biomedical Research Fellowships
+
+Ravi Upadhyay
+Clinical & Public Health Research Fellowships
+
+Shilpa Rao
+Clinical & Public Health Research Fellowships
+
+View All
+
+Current Events
+
+Sep 09 2026
+
+The Indian Express | Rahul Gajbhiye | CPH Intermediate Fellow
+
+Jul 15 2026
+
+DBT/WT India Alliance Conclave 2026: Milestones to Momentum
+
+See All
+
+View All
+
+See All
+
+Videos
+
+Leadership Voices | DBT/WT India Alliance
+On the occasion of the launch of the Biomedical Research Career Programme (BRCP) Phase III administered through DBT/WT India Alliance, leaders share their perspectives on the vision behind the programme, its aspirations and the opportunities it seeks to create for the future of biomedical research in India.
+
+Biomedical Research Career Programme Phase III
+For over 17 years, the Biomedical Research Career Programme (BRCP), implemented by the DBT/WT India Alliance, has supported researchers across India, enabling discoveries, nurturing scientific talent, and strengthening the country's biomedical research ecosystem. This video celebrates the programme's journey so far and looks ahead to BRCP Phase III, the next chapter in advancing biomedical research through support for researchers, collaborative science, research management, and innovation. To learn more about the programme and its initiatives, visit: https://www.indiaalliance.org
+
+International Women's Day 2026 | DBT/WT India Alliance
+This International Women’s Day, we highlighted women researchers featured in our Stories of Science series over the past year. From uncovering the inner workings of cells to strengthening health systems and exploring biodiversity, their work reflects the diverse questions shaping the future of science.
+
+Our Impact
+
+Pan India Reach
+
+700+
+DBT/WT India Alliance grantees
+
+Forging Collaborations
+
+250+
+National and International collaborations enabled
+
+Building Capacity
+
+2000+
+Students and Postdocs trained
+
+DBT/Wellcome Trust India Alliance (India Alliance) is an independent, dynamic public charity that
+funds research in health and biomedical sciences in India. India Alliance invests in transformative
+ideas and supportive research ecosystems to advance discovery and innovation to improve health
+and well-being. India Alliance encourages diversity, inclusivity, and transparency in science
+and works to facilitate engagement of science with society.
+
+India Alliance
+
+Disclaimer
+IP Policy
+Privacy Policy
+Data Protection Policy
+Careers
+
+Quick Links
+
+Wellcome Open Research
+Newsletter
+Stories of Science
+FAQs
+COVID-19 Resource Hub
+
+Get In Touch
+
+Hyderabad Office : DBT/Wellcome Trust India Alliance, Nishant House, 8-2-351/N/1, 2nd
+floor, Road No. 2, Venkateshwara Hills, Banjara Hills, Hyderabad - 500034
+
+Hyderabad Office: +91 40 4018 9445 / 6 / 7
+
+Copyright © 2021 India Alliance .All rights reserved .
+
+---- links on the page ----
+(no text) -> https://www.indiaalliance.org/
+Basic Biomedical Research Fellowships -> https://www.indiaalliance.org/fellowshiptype/basic-biomedical-research-fellowships
+Clinical and Public Health Research Fellowships -> https://www.indiaalliance.org/fellowshiptype/clinical-and-public-health-research-fellowships
+Career Development Grants (CDG) -> https://www.indiaalliance.org/team-science-grants
+Catalytic Collaborative Grants (CCG) -> https://www.indiaalliance.org/clinical-public-health-research-centres
+Multi-Institutional Collaborative Grants (MCG) -> https://www.indiaalliance.org/clinical-public-health-research-training-programme
+For Applicants -> https://www.indiaalliance.org/phase-iii/competitions
+Research Management Programme -> https://www.indiaalliance.org/india-research-management-initiative
+News -> https://www.indiaalliance.org/stories_of_science
+Videos -> https://www.indiaalliance.org/videos
+Newsletters -> https://www.indiaalliance.org/newsletters
+Publications -> https://www.indiaalliance.org/output/publications
+Organisation -> https://www.indiaalliance.org/about-us/about-ia
+Staff and committee -> https://www.indiaalliance.org/about-us/ia-staff-and-committee-members
+Annual Reports -> https://www.indiaalliance.org/about-us/annual-reports
+Brand Usage Guidelines -> https://www.indiaalliance.org/about-us/brand-usage-guidelines
+India Alliance Fellows -> https://www.indiaalliance.org/fellows
+Careers -> https://www.indiaalliance.org/career
+10 years of India Alliance -> https://10years.indiaalliance.org/
+Contact Us -> https://www.indiaalliance.org/contact
+Login to IASys -> https://grants.indiaalliance.org/Login.aspx
+For Applicants -> https://www.indiaalliance.org/phase-iii
+Workshops & outreach -> https://www.indiaalliance.org/workshops-outreach
+India EMBO Lecture Courses -> https://www.indiaalliance.org/india-embo-lecture-courses
+About Public Engagement -> https://www.indiaalliance.org/public-engagement
+India Science Media Fellowships -> https://www.indiaalliance.org/india-science-media-fellowships
+Science Communication Workshops -> https://www.indiaalliance.org/science-communication-workshop
+Leadership Courses -> https://www.indiaalliance.org/leadership-course
+Developing Indian Physician Scientist Workshop -> https://www.indiaalliance.org/developing-indian-physician-scientist-workshops
+News -> https://www.indiaalliance.org/news
+Publications -> https://www.indiaalliance.org/publications
+Funded Areas -> https://www.indiaalliance.org/about-us/funded-areas
+Awardee’s Corner -> https://indiaalliance.org/fellows-corner
+Research Portfolio -> https://www.indiaalliance.org/funding-portfolio
+A Year in Rewind: Retrospective 2026 -> https://www.indiaalliance.org/stories_of_science/retrospective-twenty-six
+Understanding RNA Through Different Biological Lenses -> https://www.indiaalliance.org/stories_of_science/rna-series-summary
+Understanding RNA Localisation in Skeletal Muscle -> https://www.indiaalliance.org/stories_of_science/rna-series-dhananjay-chaturvedi
+Exploring the Role of Long Non-coding RNAs in Diabetic Wound Healing -> https://www.indiaalliance.org/stories_of_science/rna-series-sadhan-das
+Understanding the ‘Pause’ and ‘Release’ Machinery Behind RNA Production -> https://www.indiaalliance.org/stories_of_science/rna-series-debabrata-biswas
+(no text) -> https://www.facebook.com/IndiaAlliance
+(no text) -> https://twitter.com/India_Alliance
+(no text) -> https://www.youtube.com/user/WTDBTIndiaAlliance
+(no text) -> https://www.linkedin.com/in/indiaalliance
+The Indian Express | Rahul Gajbhiye | CPH Intermediate Fellow -> https://www.indiaalliance.org/event/the-indian-express-rahul-gajbhiye
+DBT/WT India Alliance Conclave 2026: Milestones to Momentum -> https://www.indiaalliance.org/event/fourteen-conclave-ia
+Disclaimer -> https://www.indiaalliance.org/disclaimer
+IP Policy -> https://www.indiaalliance.org/ip-policy
+Privacy Policy -> https://www.indiaalliance.org/privacy
+Data Protection Policy -> https://www.indiaalliance.org/data-protection-policy
+Wellcome Open Research -> https://wellcomeopenresearch.org/gateways/ia/about-this-gateway
+COVID-19 Resource Hub -> https://indiaalliance.org/news/india-alliance-covid-nineteen-resource-hub

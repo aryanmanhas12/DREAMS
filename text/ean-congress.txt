@@ -1,0 +1,505 @@
+url: https://www.ean.org/congress2027/abstracts/public-submission-instructions
+final: https://www.ean.org/congress2027/abstracts/public-submission-instructions
+status: 200
+source: html
+read: 2026-12-30T03:20:28.044Z
+chars: 11138
+
+Toggle Navigationn
+
+EAN
+
+EAN
+back
+Home
+
+Home
+back
+About Us
+Members
+Organisation
+Partners and Collaborators
+Media & Press
+Research
+
+Research
+back
+Resources
+EAN Guidelines
+Programmes and Funding
+EANcore COVID-19
+Projects
+Learn
+
+Learn
+back
+eLearning
+Career development
+Educational Events
+Fellowships and Funding
+Meet
+
+Meet
+back
+Congresses
+Awardees
+Gallery
+Videos
+Join
+
+Join
+back
+Apply
+Renew
+About
+Advocacy
+
+Advocacy
+back
+Key Projects & Activities
+Statements & Publications
+Congress 2027
+
+Congress 2027
+back
+About
+
+About
+back
+About
+Register
+
+Register
+back
+Register
+Programme
+
+Programme
+back
+Programme
+Abstracts
+
+Abstracts
+back
+Abstracts
+Industry
+
+Industry
+back
+Industry
+eanNews
+eanCampus
+Eur J Neurol
+Brain Health Mission
+
+Brain Health Mission
+back
+About
+Participate
+
+Participate
+back
+Participate
+Activities & Events
+
+Activities & Events
+back
+Activities & Events
+Resources
+
+Resources
+back
+Resources
+
+My EAN
+
+Logout
+
+My EAN
+
+About
+
+About
+
+EAN President Kailash Bhatia's Welcome Letter 2027
+Committees
+Congress Quiz
+General Information
+Healthy Event
+Press
+Support & Assistance
+Sustainability
+Travel Information
+Register
+
+Register
+
+Registration
+General Terms and Conditions
+Programme
+
+Programme
+
+Congress Platform
+Preliminary Programme
+Named Lectures
+Overarching Theme
+Session Descriptions
+Abstracts
+
+Abstracts
+
+Public Submission Instructions (current)
+Oral Presentations
+Poster Presentations
+Poster Display
+Bursaries
+Tournament Finals
+Best Poster Award
+Poster Area
+Congress Abstract Book
+Certificates
+Copyright Terms & Requests
+FAQs
+Industry
+
+Industry
+
+Get Involved
+Important Information
+Industry Compliance
+Support & Assistance
+
+Main Search
+
+Congress 2027
+Abstracts
+Abstracts
+Public Submission Instructions
+
+Public Submission Instructions
+
+Abstract Submission
+
+Abstract Submission is now open!
+
+The EAN has long been known as Europe’s Home of Neurology, and this year the EAN Congress 2027 brings together the global neurology community in Gothenburg, Sweden, from 12–15 June, under the theme Transforming Neurology: Embracing Every Brain.
+
+The Congress is a unique opportunity for us to share our latest research, exchange scientific insights, and connect with colleagues from around the world!
+If you're eager to present your groundbreaking research through an oral or poster presentation or poster display , this year's event is the ideal opportunity to share your new discoveries, inspire new ideas and foster collaboration with our dedicated neurology community.
+Don't miss out on this opportunity to be a part of something truly impactful!
+
+Important points to remember
+
+Keep your MyEAN profile up to date. Log in or create an account here .
+Review the submission requirements carefully. Please familiarise yourself with the submission deadlines, guidelines, and available topics before submitting your abstract.
+Abstracts must be submitted online via the EAN 2027 Abstract Submission Portal.
+Ensure the presenting author is registered. If your abstract is accepted, the designated presenting author must be registered for the Congress.
+
+Important Dates
+
+Public Abstract Submission Opening
+
+Thursday 29 October 2026
+
+Abstract Submission Deadline
+
+Thursday 14 January 2027, 23:59 CET
+
+Abstract Review
+
+Mid-February 2027
+
+Notification of Acceptance/Rejection
+
+Mid-March 2027
+
+Presenting Author Registration Deadline
+
+Wednesday 14 April 2027
+
+Abstract Modification Deadline
+
+Wednesday 14 April 2027
+
+Late-breaking Abstract Submission Opening
+
+Thursday 1 April 2027
+
+Presentation Upload Opening
+
+Mid-May 2027
+
+Late-breaking Abstract Submission Deadline
+
+Wednesday 5 May 2027, 23:59 CEST
+
+Notification of Late-Breaking Acceptance/Rejection
+
+Mid-May 2027
+
+Presentation Upload Deadline
+
+Wednesday 9 June 2027, 23:59 CEST
+
+Lift of Abstract Embargo
+
+Friday 11 June 2027 18:30 CEST
+
+EAN 2027 Congress
+
+Saturday 12 June - Tuesday 15 June 2027
+
+EAN 2027: Guidelines for Abstract Submission
+
+General Submission Information
+
+Abstracts must be submitted through an active  MyEAN profile . Abstracts submitted via email will not be accepted.
+All co-authors' affiliations must be stated during the abstract submission. By submitting an abstract, the submitter gives full consent on behalf of all co-authors to provide their data.
+Abstracts must be submitted and presented in English. Ensure that your abstract does not contain spelling, grammatical or scientific errors, as it will be reproduced as submitted.
+Abstracts must contain new and original information that has not published elsewhere prior to 11 June 2027, 18:30 CEST.
+During abstract submission, authors must select one preferred presentation type:
+
+Oral presentation
+Poster presentation
+Poster or Oral presentation
+Poster Display - Submitters wishing to present their contributions as a Poster Display must select "Poster Virtual" during abstract submission.
+
+Abstract Text Guidelines
+
+Abstracts must be structured under the given headings:
+
+Introduction
+Methods
+Results
+Conclusion
+Disclosures - In the interest of transparency, disclose all relationships/activities/interests related to your manuscript
+Abstract titles may contain a maximum of 25 words and 150 characters including spaces. Abstract text (Introduction, Methods, Results and Conclusion) cannot exceed 250 words in total and 1500 characters per section.
+All abbreviations used must be written out at first use.
+Simplify complex mathematical formulas. Avoid symbols (Greek, mathematical, etc.). E.g. Instead of IFN-ß, use IFN-beta; instead of 10², use 10^2; instead of x≥2, use x>=2.
+A maximum of 3 images can be inserted per abstract. Images can only be submitted in JPG, JPEG or PNG format. The maximum size of all figures/tables is 10 MB. EAN may adjust tables or figures to fit for final publication. Tables must be submitted as a separate graphic file. Tables and images do not affect word count.
+If your research has been granted any commercial or institutional support, you will be asked to list these under Disclosures in the submission process. Prepare a one-sentence statement for this purpose. Disclosure text may contain a maximum of 3000 characters.
+
+Submission System Information
+
+Abstracts that are submitted or are currently under review cannot be edited directly through the submission portal. To request a correction, contact abstracts(at)ean.org and provide the relevant abstract ID (A-##-#####).
+Submitters may request modifications until Wednesday, April 14. Beyond this deadline, no further changes will be accepted, and abstracts will be published exactly as submitted.
+During the standard abstract submission, the bursary and tournament (basic or clinical research) application options are available only if the indicated presenting author is an active Resident and Research Member (RRFS) or Student Member at EAN. The bursary and tournaments options are not available for late-breaking abstract submissions.
+Presenting authors must have active MyEAN accounts under the submitted email address. Every presenting author can present a maximum of 3 abstracts. The submission system will alert the submitter if the selected presenting author has already been assigned 3 abstracts.
+Within one hour of submission, only the submitter will receive a confirmation email containing a unique abstract ID. If the confirmation email is not received within this timeframe, please contact abstracts(at)ean.org. The submitter is responsible for informing all authors about the abstract submission and review status. In the submission system, “Stage” is the stage of submission, and “Status” is the status of abstract review. Make sure to include the abstract ID in all communications with EAN Head Office.
+
+The Use of Artificial Intelligence (AI)
+
+Where authors use generative AI and AI-assisted technologies in the writing process, these technologies should only be used to improve readability and language of the work. Applying the technology should be done with human oversight and control and authors should carefully review and edit the result, because AI can generate authoritative-sounding output that can be incorrect, incomplete, or biased. The authors are ultimately responsible and accountable for the contents of the work.
+Authors should disclose the use of AI and AI-assisted technologies by ticking the relevant checkbox during the abstract submission process.
+Authors should not list AI and AI-assisted technologies as an author or co-author, nor cite AI as an author. Authorship implies responsibilities and tasks that can only be attributed to and performed by humans. Authors are also responsible for ensuring that the work is original.
+
+Abstract Review and Decision
+
+All submitted abstracts will be screened using anti-plagiarism software, then reviewed by the Ethics and Quality Task Force to determine eligibility for further consideration. Shortlisted abstracts will be evaluated by an expert panel of reviewers and the Programme Committee, who will make the final decision on inclusion in the annual EAN Congress Programme.
+Only the abstract submitter will receive a notification regarding the outcome of the abstract review. The submitter is responsible for informing all authors, co-authors, and designated presenters about the stage and status of the abstract.
+Once an abstract is accepted, the presenting author must register for the congress. A penalty may be incurred if the presenting author, indicated at submission, does not register for congress, or does not attend the session for which (s)he has been scheduled. Not registering in time risks the omission of your accepted abstract from the Congress Programme.
+
+FAQs
+
+In case of any questions, head over to FAQs .
+
+Abstract Submission
+
+Submit now!
+
+Bursary Applications
+
+Students and RRFS members from EAN Institutional or Corresponding Member countries can apply for a bursary covering free registration and up to 4 nights' stay.
+Learn more
+
+Presentation Types
+
+Overview of presentation types
+
+Abstract Topics
+
+Ageing and dementia
+Autonomic nervous system diseases
+Cerebrovascular diseases
+Child neurology/developmental neurology
+Clinical neurophysiology
+Cognitive neurology/neuropsychology
+Coma and chronic disorders of consciousness
+Education in neurology
+Environmental Neurology/Climate Change
+Epilepsy
+Ethics in neurology
+Headache
+Higher cortical functions
+History of neurology
+Infectious diseases
+Motor neurone diseases
+Movement disorders
+MS and related disorders
+Muscle and neuromuscular junction disorder
+Neurocritical care
+Neuroepidemiology
+Neurogenetics
+Neuroimaging
+Neuroimmunology
+Neuroinformatics
+Neurological manifestation of systemic diseases
+Neurology and arts
+Neuro-oncology
+Neuro-ophthalmology/ neuro-otology
+Neuropathies
+Neurorehabilitation
+Neurosonology
+Neurotoxicology/occupational neurology
+Neurotraumatology
+Pain
+Palliative care
+Peripheral nerve disorders
+Sleep-wake disorders
+Spinal cord and root disorders
+
+Copyright © 2026 European Academy of Neurology
+Vienna, Austria
+
+Login
+Imprint
+Quality Standards
+Terms & Privacy
+Accessibility
+Sitemap
+
+Follow us
+
+About
+
+About
+Register
+
+Register
+Programme
+
+Programme
+Abstracts
+
+Abstracts
+Industry
+
+Industry
+
+Contact
+European Academy of Neurology
+
+Breite Gasse 4/7
+
+1070 Vienna
+
+Austria
+
+Tel.: +43 1 889 05 03
+
+Fax.: +43 1 889 05 03 13
+
+Email: headoffice@ean.org
+(ZVR-120490024)
+
+---- links on the page ----
+EAN -> https://www.ean.org/
+Home -> https://www.ean.org/home
+About Us -> https://www.ean.org/home/about-us
+Members -> https://www.ean.org/home/members
+Organisation -> https://www.ean.org/home/organisation
+Partners and Collaborators -> https://www.ean.org/home/partners-and-collaborators
+Media & Press -> https://www.ean.org/home/media-press
+Research -> https://www.ean.org/research
+Resources -> https://www.ean.org/research/resources
+EAN Guidelines -> https://www.ean.org/research/ean-guidelines
+Programmes and Funding -> https://www.ean.org/research/programmes-and-funding
+EANcore COVID-19 -> https://www.ean.org/research/eancore-covid-19
+Projects -> https://www.ean.org/research/projects
+Learn -> https://www.ean.org/learn
+eLearning -> https://www.ean.org/learn/elearning
+Career development -> https://www.ean.org/learn/career-development
+Educational Events -> https://www.ean.org/learn/educational-events
+Fellowships and Funding -> https://www.ean.org/learn/fellowships-and-funding
+Meet -> https://www.ean.org/meet
+Congresses -> https://www.ean.org/meet/congresses
+Awardees -> https://www.ean.org/meet/awardees
+Gallery -> https://www.ean.org/meet/gallery
+Videos -> https://www.ean.org/meet/videos
+Join -> https://www.ean.org/join
+Apply -> https://www.ean.org/join/apply
+Renew -> https://www.ean.org/join/renew
+About -> https://www.ean.org/join/about
+Advocacy -> https://www.ean.org/ean/advocacy
+Key Projects & Activities -> https://www.ean.org/ean/advocacy/key-projects-activities
+Statements & Publications -> https://www.ean.org/ean/advocacy/statements-publications
+Congress 2027 -> https://www.ean.org/congress2027
+About -> https://www.ean.org/congress2027/about
+About -> https://www.ean.org/congress2027/about/about
+Register -> https://www.ean.org/congress2027/register
+Register -> https://www.ean.org/congress2027/register/register
+Programme -> https://www.ean.org/congress2027/programme
+Programme -> https://www.ean.org/congress2027/programme/programme
+Abstracts -> https://www.ean.org/congress2027/abstracts
+Abstracts -> https://www.ean.org/congress2027/abstracts/abstracts
+Industry -> https://www.ean.org/congress2027/industry
+Industry -> https://www.ean.org/congress2027/industry/
+eanNews -> https://www.eanpages.org/
+eanCampus -> https://www.ean.org/eancampus
+Eur J Neurol -> https://www.ean.org/eur-j-neurol
+Brain Health Mission -> https://www.ean.org/brain-health-mission
+About -> https://www.ean.org/brain-health-mission/about
+Participate -> https://www.ean.org/brain-health-mission/participate
+Participate -> https://www.ean.org/brain-health-mission/participate/
+Activities & Events -> https://www.ean.org/brain-health-mission/activities-events
+Activities & Events -> https://www.ean.org/brain-health-mission/activities-events/activities-events
+Resources -> https://www.ean.org/brain-health-mission/resources
+Resources -> https://www.ean.org/brain-health-mission/resources/resources
+My EAN -> https://my.ean.org/s/mycontact
+Logout -> https://www.ean.org/logout?logintype=logout&cHash=e3b2dbf854fa20d9d11411e576f69ac4
+My EAN -> https://www.ean.org/auth
+EAN President Kailash Bhatia's Welcome Letter 2027 -> https://www.ean.org/congress2027/about/about/ean-president-kailash-bhatias-welcome-letter-2027
+Committees -> https://www.ean.org/congress2027/about/committees
+Congress Quiz -> https://www.ean.org/congress2027/about/congress-quiz
+General Information -> https://www.ean.org/congress2027/about/general-information
+Healthy Event -> https://www.ean.org/congress2027/about/about/healthy-event
+Press -> https://www.ean.org/congress2027/about/press
+Support & Assistance -> https://www.ean.org/congress2027/about/support-assistance
+Sustainability -> https://www.ean.org/congress2027/about/sustainability
+Travel Information -> https://congress.austropa-interconvention.at/ean2027
+Registration -> https://www.ean.org/congress2027/register/registration
+General Terms and Conditions -> https://www.ean.org/congress2027/register/general-terms-and-conditions
+Congress Platform -> https://www.eanvirtualcongress.org/programme
+Preliminary Programme -> https://www.ean.org/congress2027/programme/preliminary-programme
+Named Lectures -> https://www.ean.org/congress2027/programme/named-lectures
+Overarching Theme -> https://www.ean.org/congress2027/programme/overarching-theme
+Session Descriptions -> https://www.ean.org/congress2027/programme/session-descriptions
+Public Submission Instructions (current) -> https://www.ean.org/congress2027/abstracts/public-submission-instructions
+Oral Presentations -> https://www.ean.org/congress2027/abstracts/oral-presentations
+Poster Presentations -> https://www.ean.org/congress2027/abstracts/poster-presentations
+Poster Display -> https://www.ean.org/congress2027/abstracts/poster-display
+Bursaries -> https://www.ean.org/congress2027/abstracts/bursaries
+Tournament Finals -> https://www.ean.org/congress2027/abstracts/tournament-finals
+Best Poster Award -> https://www.ean.org/congress2027/abstracts/best-poster-award
+Poster Area -> https://www.ean.org/congress2027/abstracts/poster-area
+Congress Abstract Book -> https://www.ean.org/congress2027/abstracts/congress-abstract-book
+Certificates -> https://www.ean.org/congress2027/abstracts/certificates
+Copyright Terms & Requests -> https://www.ean.org/congress2027/abstracts/copyright-terms-requests
+FAQs -> https://www.ean.org/congress2027/abstracts/faqs
+Get Involved -> https://www.ean.org/congress2027/industry/get-involved
+Important Information -> https://www.ean.org/congress2027/industry/important-information
+Industry Compliance -> https://www.ean.org/congress2027/industry/industry-compliance
+Support & Assistance -> https://www.ean.org/congress2027/industry/support-assistance
+here -> https://www.ean.org/my-ean
+Submit now! -> https://my.ean.org/s/abstracts
+Overview of presentation types -> https://www.ean.org/fileadmin/user_upload/ean/Congress-2027/Abstracts/Overview_of_Presentation_Types_2027.pdf
+Imprint -> https://www.ean.org/imprint
+Quality Standards -> https://www.ean.org/home/about-us/quality-standards
+Terms & Privacy -> https://www.ean.org/terms-privacy
+Accessibility -> https://www.ean.org/accessibility
+Sitemap -> https://www.ean.org/sitemap
+(no text) -> https://www.facebook.com/eaneurology/
+(no text) -> https://www.instagram.com/eaneurology/?hl=en
+(no text) -> https://www.linkedin.com/company/european-academy-of-neurology/
+(no text) -> https://bsky.app/profile/ean.org
