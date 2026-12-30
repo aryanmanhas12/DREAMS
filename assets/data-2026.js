@@ -30,7 +30,7 @@ window.DB.funding.push(
     stages: ["grad", "pg"], funding: "full",
     money: "Tuition, accommodation, monthly stipend, health insurance, return airfare and a year of Turkish language teaching — all of it, not a contribution towards it",
     duration: "2 years (masters) · 4 years (doctorate), plus the language year",
-    window: "One annual round on tbbs.turkiyeburslari.gov.tr. The 2026 round ran from 10 January to 20 February; expect similar dates in 2027",
+    window: "One annual round on tbbs.turkiyeburslari.gov.tr. The 2026 round ran from 10 January to 20 February, and the 2027 dates had not been posted on 29 December 2026. A separate joint call with the Islamic Development Bank is up for 2027",
     deadlineMonths: [1, 2],
     url: "https://turkiyeburslari.gov.tr/",
     why: "One of the few genuinely full scholarships anywhere that names medical sciences as an eligible field and does not require a language test to apply. Turkish medical faculties are strong in transplant surgery, cardiology and emergency medicine, and Türkiye's own health system reform is one of the most studied in the world, which makes it a real subject to work on rather than just a place to hold a degree. It is also the rare fully funded route where placement is done for you: you rank up to twelve programmes and the committee assigns one.",
@@ -120,8 +120,9 @@ window.DB.research.push(
     stages: ["pg"], funding: "full",
     money: "Return airfare, a monthly stipend, medical insurance, an Indonesian language course and support for your project's fieldwork at home · free to apply",
     duration: "6 months, in person",
-    window: "The 2026/27 call opened 17 Dec 2025 and closed 30 Jan 2026. The next round has not been posted; a similar timing would mean drafting over December 2026",
-    deadlineMonths: [12, 1],
+    window: "No call is open. The 2026/27 round closed on 30 January 2026, and TDR had not announced another when its pages were read on 29 December 2026",
+    deadlineMonths: [],
+    noOpenCall: true,
     url: "https://tdr.who.int/docs/librariesprovider10/calls-for-applications/ir-leadership-fellowship-call-for-applications-december-2026.pdf",
     checked: "2026-09",
     why: "Implementation research asks why a treatment that works in a trial does not work in a district, which is the most common frustration of anyone who has done a rural posting. This fellowship trains you to lead it, and it is restricted to low- and middle-income countries in three WHO regions, South-East Asia among them, so an Indian applicant is inside a small pool. It is a mid-career step, not a first one: read the degree rules before planning around it.",
@@ -133,9 +134,9 @@ window.DB.research.push(
     ],
     steps: [
       "Check the degree rules first. With an MBBS alone you do not qualify for either stream; this is the fellowship to aim for after an MPH.",
+      "If you still need the master's, look at TDR's postgraduate training scheme. It pays for a degree in implementation research at partner universities, which in Asia are BRAC in Dhaka and Gadjah Mada in Yogyakarta, and each university runs its own call.",
       "Bring a real problem. The strongest applications name one specific failure in one specific place, such as a stockout, a follow-up rate or a referral that never happens, rather than a topic.",
-      "Get your employer's study-leave letter early. Six months away needs protected time, and departments agree to it far more slowly than you expect.",
-      "The host university changes between rounds, so confirm where the next cohort sits and whether the dates hold when the new call appears."
+      "Get your employer's study-leave letter early. Six months away needs protected time, and departments agree to it far more slowly than you expect."
     ],
     zeroCost: true, indiaSpecific: false, competitiveness: "high", workExp: 3
   },
@@ -148,7 +149,7 @@ window.DB.research.push(
     stages: ["grad", "pg"], funding: "full",
     money: "New Delhi PhD: paid by the JRF you bring · Falaschi PhD: €1,500/month in Trieste, US$1,122 in New Delhi, ZAR 16,500 in Cape Town, plus tuition, travel and health insurance · free to apply",
     duration: "3 years PhD with a possible fourth · 1–12 months (short-term) · postdoctoral fellowships separately",
-    window: "New Delhi PhD: yearly call, the 2026 one closed 30 May with interviews 22–24 June. Falaschi: the next round opens January 2027 and closes 31 March 2027; a September round (expression of interest by mid-August) covers short-term and postdoctoral places only",
+    window: "No call was open on 29 December 2026. New Delhi PhD: yearly call, and the 2026 one closed on 30 May. Falaschi: ICGEB had announced a round from January to 31 March 2027 and has since taken the dates off its page, so check it in January",
     deadlineMonths: [1, 2, 3, 4, 5, 7, 8],
     url: "https://www.icgeb.org/fellowship/",
     checked: "2026-09",
@@ -164,7 +165,7 @@ window.DB.research.push(
       "Sit ICMR-JRF first. The New Delhi PhD takes MBBS graduates only with a valid JRF-level fellowship, and that fellowship is what pays you.",
       "Watch ICGEB's fellowship page in spring for the ICGEB-JNU announcement. In 2026 it ran two streams, Human Health & Industrial Biotechnology and Plant Science, and closed on 30 May.",
       "Before the interview, read the New Delhi group pages and pick two or three groups whose published work you can discuss in detail.",
-      "For Trieste or Cape Town, the Falaschi round opens in January and closes 31 March. Write to the fellowships office to ask whether your MBBS meets the degree rule, and allow two months for the group leader's statement, which is the step that usually fails.",
+      "For Trieste or Cape Town, write to the fellowships office now to ask whether your MBBS meets the degree rule and when the next Falaschi round opens. Allow two months for the group leader's statement, which is the step that usually fails.",
       "Once you are enrolled in a PhD in any member state, the September round (expression of interest by mid-August, full application by 30 September) funds short stays in an ICGEB lab."
     ],
     zeroCost: true, indiaSpecific: false, competitiveness: "high", workExp: 0
@@ -178,9 +179,9 @@ window.DB.research.push(
     stages: ["grad", "pg"], funding: "partial",
     money: "Fellowships are stipended; short courses are paid but cost a fraction of the European equivalents",
     duration: "Weeks (courses) to 1–2 years (fellowships)",
-    window: "Courses run through the year; fellowship and internship calls are posted as they open",
+    window: "Field experience (their word for an internship) is applied for online, with a separate form for international students. Courses run through the year and fellowship calls are posted as they open",
     deadlineMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    url: "https://www.icddrb.org/knowledge-sharing/education-and-training/internship",
+    url: "https://training.icddrb.org/internship",
     why: "The most consequential public health research institute in South Asia, and the one an Indian medical graduate can most easily reach. A short flight, no visa ordeal, and disease patterns that are actually the ones you will spend your career on. Oral rehydration solution was proven here, and the Matlab field site is the longest-running demographic surveillance system in the developing world. If you want field epidemiology rather than a lecture about it, this is a far better use of a year than a European summer school, and it costs a fraction as much.",
     reqs: [
       "Fellowships: within about three years of your last degree. A recent MBBS or a masters both qualify",
@@ -189,9 +190,9 @@ window.DB.research.push(
     ],
     steps: [
       "Start with a short course if you are still studying. They are open-enrolment, genuinely taught by working researchers, and they put your name in front of the people who run the fellowships.",
-      "For the research fellowship, the three-year window after your last degree is the constraint that catches people — if you are in your internship year, diarise this now rather than discovering it after your MD.",
-      "Ask about the Matlab field site specifically. Fieldwork there is the part of this that no other institution in the region can offer, and it is what makes the year legible on an application afterwards.",
-      "Costs are in taka and are low by international standards, but funding is not automatic for every route. Confirm what your specific programme covers before booking anything."
+      "For an internship, read the internship guidelines on the training site before you apply. International students use their own form and pay online, so find the fee first.",
+      "For the research fellowship, the three-year window after your last degree is the constraint that catches people. If you are in your internship year, diarise this now rather than discovering it after your MD.",
+      "Ask about the Matlab field site specifically. Fieldwork there is the part of this that no other institution in the region can offer, and it is what makes the year legible on an application afterwards."
     ],
     indiaSpecific: false, competitiveness: "medium", workExp: 0
   },

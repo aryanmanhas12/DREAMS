@@ -111,8 +111,12 @@ for (const c of counted) {
    closed", both under a "Window open now" badge, because the prose and
    deadlineMonths were edited separately. This catches the plain cases. */
 {
-  const month = new Date().getMonth() + 1;
-  const next = (month % 12) + 1;
+  // Ask the badge itself, not the month list: a round with a closing day
+  // shuts mid-month, and this used to call it open until the month ended.
+  const { urgencyFor } = require("./lib/data");
+  const { staleReason, passedThisMonth, datesIn } = require("./lib/dates");
+  const now = new Date(), nextMonth = new Date(now.getFullYear(), now.getMonth() + 1, 1, 12);
+  const openNow = urgencyFor(now), openNext = urgencyFor(nextMonth);
   const CLOSED = /\b(has closed|have closed|is closed|currently closed|now closed|not (?:yet )?been published|had not been published|had not opened|has not opened|no (?:round|call) (?:is )?(?:open|published))\b/i;
   const closedHit = (i) => {
     const w = String(i.window || "");
@@ -129,12 +133,23 @@ for (const c of counted) {
     if (i.noOpenCall || dm.length >= 12) continue;
     const hit = closedHit(i);
     if (!hit) continue;
-    if (dm.includes(month)) E(`"${i.id}" is marked open this month but its window says "${hit}" — set noOpenCall or fix deadlineMonths`);
+    if (openNow(i) === "open") E(`"${i.id}" is marked open this month but its window says "${hit}" — set noOpenCall or fix deadlineMonths`);
     // The same contradiction one month early. A window written in November
     // as "had not opened" with December in its months turned into "open now
     // over a closed call" on 1 December (Stipendium Hungaricum and PRS's
     // LAMP, 2026), and nothing warned until the month had turned.
-    else if (dm.includes(next)) W(`"${i.id}" will read "open now" next month while its window says "${hit}": re-read the page and rewrite the window before the month turns`);
+    else if (openNext(i) === "open") W(`"${i.id}" will read "open now" next month while its window says "${hit}": re-read the page and rewrite the window before the month turns`);
+  }
+  // "Open now" over a window whose every date is behind us. In December 2026
+  // five entries read that way for up to seven weeks (Swiss Excellence shut
+  // on 10 November and said open until the new year), because the months ran
+  // on past the closing date and only the worklist, not the build, noticed.
+  for (const i of items) {
+    if (i.noOpenCall || (i.deadlineMonths || []).length >= 12 || openNow(i) !== "open") continue;
+    const stale = staleReason(i, now), passed = passedThisMonth(i, now);
+    if (stale) E(`"${i.id}" reads "open now" but ${stale}. Fix deadlineMonths, or add closes`);
+    else if (passed && !datesIn(i.window).some((x) => x.d >= now))
+      E(`"${i.id}" reads "open now" but its window says it closed on ${passed}. Drop this month from deadlineMonths, or add closes`);
   }
 }
 

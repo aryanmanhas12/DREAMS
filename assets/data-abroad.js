@@ -31,16 +31,17 @@ window.DB.research.push(
     stages: ["clin", "intern"], funding: "full",
     money: "¥2,400 per working day, one round-trip flight and furnished accommodation · ¥5,000 application fee, non-refundable",
     duration: "4–6 months (minimum 120 days)",
-    window: "Two cycles a year, closing on 15 April (for an autumn start) and 15 October (for a spring start), 23:59 Japan time. The spring 2027 cycle has closed, so the next to close is the one for autumn 2027",
-    deadlineMonths: [10, 4],
-    url: "https://www.oist.jp/research-internship-program",
+    window: "Two cycles a year. The autumn 2027 cycle closes on 15 April 2027 at 23:59 Japan time, with results in mid-June and placements between 1 October 2027 and 31 March 2028. The spring cycle closes each 15 October",
+    deadlineMonths: [4, 10],
+    closes: "2027-04-15",
+    url: "https://www.oist.jp/admissions/research-internship/apply-research-internship",
     checked: "2026-09",
     why: "A fully funded four-to-six-month placement in a real laboratory, open to undergraduates, at an English-language graduate university with world-class neuroscience and computational biology. Two intakes a year rather than one, so missing a deadline costs six months instead of twelve. The catch that filters most Indian applicants is not academic: it is that you need written permission from your medical college to be away for four months, and that has to be negotiated long before the deadline.",
     reqs: [
-      "In the final two years of an undergraduate or master's programme, or graduated within the past year. For MBBS that means the later professional years, and a recent graduate can still apply",
+      "In the last two years of a bachelor's degree, in any year of a master's, or already graduated. For MBBS that means the later professional years, and a recent graduate can still apply",
       "Formal written permission from your medical college. This is the real gate; start it early",
       "English proficiency; TOEFL and IELTS are optional, not required",
-      "Statement of purpose of no more than 250 words — the limit is strict",
+      "Statement of purpose of no more than 250 words. The limit is strict",
       "One to three recommendation letters, uploaded by the referees themselves through the portal",
       "Passport, transcripts, enrolment certificate and CV, all as PDFs"
     ],
@@ -524,23 +525,23 @@ window.DB.research.push(
     org: "International Agency for Research on Cancer (IARC), the WHO cancer agency",
     type: "conference", country: "France", city: "Lyon, after an online phase",
     fields: ["onco", "pubhealth", "global"],
-    stages: ["pg"], funding: "partial",
-    money: "Scholarships for applicants working at institutions in low- and middle-income countries; each call sets what they cover",
-    duration: "An online phase, then one week in person at IARC in Lyon",
-    window: "Runs every two years. The 2025 call ran from 6 November 2024 to 6 January 2025, so the 2027 call is due around November 2026; it had not been posted at the last check, so confirm on IARC's page before planning",
-    deadlineMonths: [12, 1],
-    url: "https://learning.iarc.fr/",
+    stages: ["grad", "pg"], funding: "partial",
+    money: "€450 for someone at an Indian institution, or €200 for an enrolled student. A few IARC scholarships for people at institutions in low- and lower-middle-income countries can cover the fee and the trip",
+    duration: "2 to 4 weeks online in May and June 2027, then five days in Lyon: 21–25 June (prevention) or 28 June–2 July (epidemiology)",
+    window: "The 2027 call is open and results come from mid-February. IARC's page gives no closing date, and another site lists 10 January 2027, so send yours before then",
+    deadlineMonths: [11, 12, 1],
+    url: "https://training.iarc.who.int/summer-school-in-lyon-calls",
     checked: "2026-09",
-    why: "WHO's cancer research agency trains epidemiologists, statisticians, physicians and oncologists in the methods behind cancer registries, screening and prevention, and it funds people from institutions in low- and middle-income countries to come. For an Indian MD in community medicine, pathology, radiotherapy or oncology, it is a funded week at the institution that publishes the carcinogen classifications.",
+    why: "WHO's cancer research agency teaches epidemiology and prevention to the people who will run cancer registries and screening, and keeps scholarships for applicants from countries such as India. The school runs every two years, so the next chance after this is 2029.",
     reqs: [
-      "Aimed at working epidemiologists, statisticians, physicians, oncologists and public health specialists",
-      "Scholarships go to applicants working at institutions in low- and middle-income countries, which includes India",
-      "Two modules were offered in 2025: Introduction to Cancer Epidemiology, and Implementing Cancer Prevention and Early Detection"
+      "Physicians, postgraduate students, epidemiologists, statisticians, cancer registry staff and public health specialists",
+      "A certificate from the free WHO Academy course that goes with your module, uploaded with the application",
+      "A signed letter of support from your supervisor or institution, and a second letter if you want the scholarship"
     ],
     steps: [
-      "Check IARC's learning site from October 2026. If the pattern holds, the call opens in November and closes in early January.",
-      "Pick the module that matches your work: epidemiology if you are near a registry or a cohort, prevention and early detection if you run or evaluate screening.",
-      "Ask your head of department now for the release letter. A week in Lyon in term time is agreed far more easily in advance than at selection."
+      "Finish the free WHO Academy course for your module first. Without its certificate the form cannot be completed.",
+      "Pick one module: epidemiology if you are near a registry or a cohort, prevention and early detection if you run or evaluate screening.",
+      "Get both letters from your head of department in one visit: the letter of support, and the request for an IARC scholarship."
     ],
     zeroCost: false, indiaSpecific: false, competitiveness: "high", workExp: 1
   },
@@ -602,5 +603,5 @@ Object.assign(window.DB.impact, {
   "who-youth-video":    { t: 3, odds: "One winner and up to six runners-up worldwide", effort: "A weekend of filming and a week of editing", note: "Free, open from first year, and ends in a WHO certificate and webinar slot. Keep a film ready; the window is about six weeks." },
   "un-young-leaders":   { t: 4, odds: "17 places, 33,000+ applicants in 2025", effort: "Years of real work, then one application", note: "Recognition, not funding, and a long shot. Worth knowing so a health or mental-health project is mature when the next call opens." },
   "unv-international":  { t: 2, odds: "Competitive per post; posted all year", effort: "A strong profile, then an application per post", note: "Paid, insured UN field work with medicine a listed category. Youth posts take people with under two years of experience." },
-  "iarc-summer-school": { t: 3, odds: "Competitive; LMIC applicants funded", effort: "15 hrs when the call opens", note: "A funded week at WHO's cancer agency. Biennial, so the 2027 call is the one to watch from November 2026." }
+  "iarc-summer-school": { t: 3, odds: "Limited places; scholarships go to low-income countries first", effort: "15 hrs, including the online course", note: "A week at WHO's cancer agency with a reduced fee for India. It runs every second year, and this is the year." }
 });

@@ -60,18 +60,24 @@ window.DB.research = [
     type: "research", country: "India", city: "Bengaluru",
     fields: ["neuro", "biochem", "genomics", "compbio"],
     stages: ["pre", "clin"], funding: "stipend",
-    money: "≈ ₹10,000/month for 2 months + travel allowance · free to apply",
+    money: "₹12,500 a month for two months, plus travel support",
     duration: "2 months",
-    window: "The 2026 round closed on 31 January 2026 and the 2027 call is expected around December. The page also lists GRIP, a longer internship open to final-year MBBS students",
+    window: "Applications for summer 2027 are open until 15 January 2027. Placements run for two months between April and July. A separate fellowship for students from the North-East has the same closing date",
     deadlineMonths: [12, 1],
-    url: "https://www.jncasr.ac.in/academics",
+    closes: "2027-01-15",
+    url: "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp",
     checked: "2026-10",
     why: "A genuine molecular neuroscience laboratory, open to MBBS years 1–3, with travel paid. For a medical student who wants to find out whether bench science is actually for them, this is a two-month, zero-risk experiment.",
-    reqs: ["MBBS year 1–3", "Strong academic record", "Free to apply"],
+    reqs: [
+      "MBBS students in first, second or third year. Medicine is named in the eligibility list",
+      "At least 65% in Class X, in Class XII and in your main subjects, and 60% so far in MBBS",
+      "The chemistry and chemical biology streams also need mathematics in Class X and Class XII"
+    ],
     steps: [
-      "Apply in December or January for a summer placement.",
+      "Apply online before 15 January, and pick the life-science stream unless you took mathematics in Class XII.",
       "Name the laboratory you want. JNCASR's neuroscience and molecular biology units are small and specific.",
-      "Ask for accommodation on campus. It is usually available and cheap."
+      "Check the two months against your college calendar before you accept. April to July is term time in many medical colleges, and you will need written leave.",
+      "Final-year students should look at GRIP instead, the longer internship on the same page that names MBBS."
     ],
     zeroCost: true, indiaSpecific: true, competitiveness: "medium", workExp: 0
   },
@@ -140,22 +146,28 @@ window.DB.research = [
   },
   {
     id: "medengage",
-    name: "MedEngage Research Grant & IAP Research Grant",
-    org: "MedEngage · Indian Academy of Pediatrics",
+    name: "MedEngage scholarship and research grant, and the IAP research grant",
+    org: "Metropolis Foundation (MedEngage) · Indian Academy of Pediatrics",
     type: "research", country: "India", city: "Your own college",
     fields: ["clinical", "pubhealth", "repro"],
     stages: ["pre", "clin", "intern"], funding: "stipend",
-    money: "MedEngage ≈ ₹30,000 · IAP ≈ ₹10,000 · free to apply",
+    money: "MedEngage lists ₹30,000 for its research grant and for its MBBS scholarship, and ₹40,000 for students from Aspirational Districts. IAP is about ₹10,000. Free to apply",
     duration: "Project-length",
-    window: "MedEngage Nov–Dec · IAP around August",
-    deadlineMonths: [8, 11, 12],
+    window: "MedEngage 2026–27 is open: research grants close on 7 January 2027 and scholarships on 15 January 2027. Results come in February. IAP's grant opens around August",
+    deadlineMonths: [8, 11, 12, 1],
+    closes: "2027-01-15",
     url: "https://med-engage.com/",
     why: "Smaller grants, far less competition, and open to all MBBS years including interns, which matters because ICMR STS locks out third and final year. If you missed STS, these are the alternatives that keep your research record moving.",
-    reqs: ["MBBS any year, interns included", "A guide and a project", "Free to apply"],
+    reqs: [
+      "MBBS in any year, internship, or MD/MS/DNB training at a recognised medical college in India, government or private",
+      "Research grant: a faculty mentor, an idea in up to 500 words on their template, a budget and proof of enrolment. Laboratory diagnostics is excluded",
+      "Scholarship: judged on merit and need, with priority for students from Aspirational Districts"
+    ],
     steps: [
-      "Reuse the ICMR STS proposal you already wrote. Reformatting takes an afternoon.",
-      "IAP's grant is paediatrics-specific; MedEngage is open across specialties.",
-      "Small grants still count on a CV as funded research. The word 'funded' is what a reviewer sees."
+      "Read the research timeline before you apply. The project has to finish, with its report and manuscript, before 31 March 2027, so it suits work that is already under way.",
+      "Reuse the ICMR STS proposal you already wrote. Cutting it to 500 words takes an afternoon.",
+      "Go for the scholarship as well if you can show need. It is a separate form with a later date.",
+      "IAP's grant is for paediatrics only; MedEngage is open across specialties."
     ],
     zeroCost: true, indiaSpecific: true, competitiveness: "accessible", workExp: 0
   },
@@ -377,7 +389,7 @@ window.DB.research = [
     stages: ["clin", "intern", "grad", "pg"], funding: "partial",
     money: "Travel awards of $1,000–2,500; IBRO explicitly funds researchers from lower-income countries",
     duration: "4–6 days",
-    window: "Abstract deadlines usually 5–7 months before the meeting",
+    window: "Abstract deadlines fall 5–7 months before each meeting. IBRO's Exchange Fellowships take applications from 15 January to 15 April 2027, for PhD students and early-career researchers in neuroscience. IBRO's World Congress is in Cape Town, 13–16 September 2027",
     deadlineMonths: [1, 2, 3, 4, 5, 10, 11, 12],
     url: "https://ibro.org/grants/",
     why: "You do not attend these by paying. You attend them by submitting an abstract and applying for the travel award in the same breath. IBRO in particular exists to fund neuroscientists from countries like India, and its schemes are chronically under-applied.",
@@ -399,7 +411,7 @@ window.DB.research = [
     stages: ["clin", "intern", "grad", "pg"], funding: "partial",
     money: "In-person scholarships can cover travel, accommodation, a daily allowance and registration; sponsored registrations cover the fee only",
     duration: "3–5 days",
-    window: "Scholarship deadlines fall 4–8 months before each meeting, usually alongside or just after the abstract deadline",
+    window: "Next to close: HIV Science 2027 in Geneva, with abstracts and scholarships both due on 20 January 2027 (it has its own entry here). The Union's next lung health conference is in Bali in 2027 and its abstract dates are not up yet",
     deadlineMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
     url: "https://www.iasociety.org/scholarships",
     checked: "2026-09",

@@ -1,10 +1,10 @@
 /* Meetings that take an abstract from a student, and the way onto a review team.
 
    Added December 2026. Every rule, fee and date below was read on the
-   organiser's own page between 24 and 29 December 2026.
+   organiser's own page between 24 and 30 December 2026.
 
-   takes: what the call accepts, for the "Takes abstracts" filter in Browse and
-   the /abstract-calls/ page.
+   takes: what the call accepts, for the "Takes an abstract" and "Takes a
+   systematic review" filters in Browse and the /conferences/ page.
      "abstract"  a student can send an abstract
      "review"    the rules say in writing that a systematic or literature
                  review counts (or, for Cochrane Engage, the work IS a review)
@@ -23,7 +23,7 @@ window.DB.research.push(
     takes: ["abstract", "review"],
     money: "Registration for a medical student who is not a member is $345 until 27 January 2027 and $378 until 31 March, in person or online. Travel and the visa are yours to pay",
     duration: "5 days: 1–5 May 2027",
-    window: "Poster submissions for the May 2027 meeting close on 8 January 2027 at 5 pm US Eastern time",
+    window: "Poster submissions for the May 2027 meeting close on 8 January 2027 at 5 pm US Eastern time. APA's page calls that day a Thursday and it is a Friday, so finish by the 7th",
     deadlineMonths: [12, 1], closes: "2027-01-08",
     url: "https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines",
     why: "Its rules accept a literature review by name, so a student with no ward data can still enter. The review has to state its methods, databases and keywords, and say what it adds to what is already known.",
@@ -200,6 +200,34 @@ window.DB.research.push(
       "The rules do not say whether a review of published studies counts as research. Ask congress.posters@rcpsych.ac.uk before you write one up for them.",
       "Work you have already presented somewhere can go in, but it cannot then be printed in the supplement.",
       "Declare any AI help. The form asks, and the publisher's policy applies."
+    ],
+    zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0
+  },
+  {
+    id: "eshg-conference",
+    name: "European Human Genetics Conference (ESHG 2027)",
+    org: "European Society of Human Genetics",
+    type: "conference", country: "Netherlands", city: "Rotterdam, and online",
+    fields: ["genomics", "clinical", "neuro", "psych", "onco"],
+    stages: ["pre", "clin", "intern", "grad", "pg"], funding: "partial",
+    takes: ["abstract"],
+    money: "From a lower-middle-income country the fee is €55 online or €155 in person (€30 or €130 for members). Ten fellowships kept for Asia add free registration and €600 towards travel",
+    duration: "4 days: 12–15 June 2027",
+    window: "Abstracts and fellowship requests both close on 4 February 2027 at 23:59 Central European Time. Results come in early April",
+    deadlineMonths: [12, 1, 2], closes: "2027-02-04",
+    url: "https://2027.eshg.org/abstracts/",
+    why: "A full European congress you can present at from India. E-posters can be presented online, the online fee is €55, and accepted abstracts are printed in a supplement of the European Journal of Human Genetics.",
+    reqs: [
+      "Results and a clear structure. Abstracts without results are rejected",
+      "One abstract as presenting author; you can be a co-author on any number",
+      "The subject is human genetics, which here includes psychiatric and neurological conditions, cancer, genetic counselling, ethics and education",
+      "Fellowship: a student or early-career investigator who joins ESHG for 2027 and ticks the fellowship box inside the abstract form"
+    ],
+    steps: [
+      "Ask for the e-poster format when you submit if you plan to stay in India. Talks and printed posters need you in Rotterdam.",
+      "Have proof of your current studies ready as a PDF before you open the form. The fellowship step asks for it.",
+      "Check that India is on their reduced-fee list before you pay.",
+      "Work presented before is allowed if you declare it. Ask conference@eshg.org whether a systematic review counts as results; the rules do not say."
     ],
     zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0
   },
@@ -395,6 +423,7 @@ Object.assign(window.DB.impact = window.DB.impact || {}, {
   "hiv-science-scholarship": { t: 1, odds: "Limited and highly competitive, by the organisers' own words", effort: "10 hrs and one good letter", note: "The only call here that can pay for all of it: flight, hotel, food and registration. Worth it if you have real HIV work behind you, even a small amount." },
   "nsrf-utmb": { t: 3, odds: "Not published; more than 200 presentations a year", effort: "8 hrs for a 250-word abstract", note: "A student forum with cash prizes and a gentle audience. The flight and visa cost more than the line on a CV is worth, unless you are already in the US that month." },
   "rcpsych-congress": { t: 2, odds: "Not published; bursaries are limited", effort: "10 hrs for 400 words", note: "An audit or a service evaluation counts, the best 500 abstracts are printed, and you need to attend for one day only." },
+  "eshg-conference": { t: 3, odds: "Not published; ten fellowships for Asia", effort: "10 hrs, plus the results you already have", note: "The cheapest international congress on this list if you present online. It needs real genetics data, so it suits a student already on a genetics project." },
   "anzahpe-conference": { t: 3, odds: "Not published", effort: "12 hrs for the abstract, more for the review behind it", note: "A named slot for reviews and a student rate with no paperwork. It earns its place if you are in Australia in July anyway." },
   "cdic-australia": { t: 4, odds: "Uncertain until they confirm that work from abroad is accepted", effort: "One email, then 8 hrs", note: "Right month and right subject for an infectious-disease project. Ask before you write." },
   "uq-visiting-elective": { t: 3, odds: "Limited places, and the school says so twice", effort: "15 hrs of forms, about AUD 1,100 before travel", note: "A real clinical elective in June or July without being in the final year. It shows you the Australian system; it does not shorten the AMC route." },

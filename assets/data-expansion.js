@@ -18,7 +18,7 @@ window.DB.study.push(
     stages: ["grad", "pg"], funding: "full",
     money: "Paid on the Swiss National Science Foundation doctoral scale, among the highest in the world",
     duration: "Typically 4 years",
-    window: "Two rounds a year. Autumn: opened 1 September, closes 15 November 2026, interviews 20–21 January 2027 in Basel. Spring: opens 15 February, closes 1 May, interviews in June. Referees get one more week after each deadline",
+    window: "Two rounds a year. The autumn 2026 round closed on 15 November, with interviews on 20–21 January 2027 in Basel. The spring round opens on 15 February and closes on 1 May 2027, with interviews in June. Referees get one more week after each deadline",
     deadlineMonths: [2, 3, 4, 9, 10, 11],
     url: "https://www.fmi.ch/education-careers/programs/",
     checked: "2026-11",
@@ -155,7 +155,7 @@ window.DB.study.push(
   {
     id: "dual-degrees",
     name: "Dual and combined degrees: MD-MPH, MPH-MBA, MSc + integrated PhD",
-    org: "Harvard, Hopkins, LSHTM-Imperial, Melbourne, Duke-NUS",
+    org: "Emory, Harvard, Hopkins, LSHTM-Imperial, Melbourne, Duke-NUS",
     type: "masters", country: "Global", city: "Various",
     fields: ["pubhealth", "systems", "global", "compbio"],
     stages: ["grad", "pg"], funding: "partial",
@@ -163,7 +163,7 @@ window.DB.study.push(
     duration: "2–6 years",
     window: "Follows the host institution's main cycle",
     deadlineMonths: [9, 10, 11, 12, 1],
-    url: "https://publichealth.jhu.edu/academics/dual-degree-programs",
+    url: "https://sph.emory.edu/degrees-programs/dual-degrees",
     why: "Combined degrees compress two qualifications into less time than taking them separately, and the integrated masters-plus-doctorate routes in Europe are fully funded throughout. The MPH-MBA combination in particular is what health-systems leadership roles at WHO, the Gates Foundation and large NGOs actually recruit for.",
     reqs: ["Meet the entry requirements of both component programmes", "Usually applied for at the point of entry rather than added later", "Integrated PhD routes need a research proposal"],
     steps: [
@@ -201,21 +201,21 @@ window.DB.study.push(
     type: "masters", country: "Baltics", city: "Vilnius, Tartu, Riga",
     fields: ["biochem", "compbio", "pubhealth", "neuro"],
     stages: ["grad", "pg"], funding: "partial",
-    money: "Lithuanian state scholarships: tuition plus roughly €592/month for eligible nationals",
+    money: "Vilnius University waives the full tuition for five non-EU master's students a year. You pay your own living costs",
     duration: "2 years",
-    window: "Applications typically Feb–May",
-    deadlineMonths: [2, 3, 4, 5],
+    window: "Vilnius University's fee waivers for 2027 close on 1 April 2027. The Lithuanian state's calls close around mid-April",
+    deadlineMonths: [2, 3, 4],
     url: "https://studyin.lt/scholarships/",
     why: "Very low cost of living, English-taught programmes, EU degrees, and almost no competition from Indian applicants. Tartu in Estonia has a genuinely strong bioinformatics and genomics group — Estonia runs one of the world's most advanced national biobanks relative to its size.",
     reqs: [
-      "Check the eligible-nationality list carefully — India has NOT consistently appeared on the Baltic state scholarship lists, so verify before planning",
-      "University-level scholarships are a separate and often more accessible route",
+      "Vilnius waiver: a citizen of a country outside the EU and EEA, applying for a full-time master's taught in English, chosen on entrance score and a short interview",
+      "The Lithuanian state scholarship for a full master's does not list India. Its one-semester study grants do, with at most five for each country",
       "English-taught programmes throughout"
     ],
     steps: [
-      "Verify India's eligibility for the current cycle on the national agency site before investing time. This is the one thing that decides whether the route exists for you.",
-      "Even without a state scholarship, tuition of €3,000–6,000 a year with low living costs beats a part-funded UK place on total cost.",
-      "The University of Tartu's genomics and biobank work is the standout scientific reason to look here."
+      "Apply to Vilnius for the master's and tick the box for the Tuition Fee Waiver in the same form. There is no separate application.",
+      "If you are still studying, look at the one-semester grant instead. India was on its list for 2026–27, and that call closed on 17 April 2026.",
+      "The University of Tartu in Estonia runs the standout genomics and biobank work in the region. Its scholarships are separate, so check them on its own site."
     ],
     zeroCost: false, indiaSpecific: false, competitiveness: "accessible", workExp: 0
   }
@@ -342,18 +342,20 @@ window.DB.research.push(
     type: "conference", country: "Global", city: "Rotating",
     fields: ["neuro", "genomics", "compbio", "psych"],
     stages: ["intern", "grad", "pg"], funding: "partial",
-    money: "Trainee travel awards and heavily reduced registration; some meetings offer free virtual attendance",
+    money: "Trainee travel awards and reduced registration. OHBM presenters have to attend in person",
     duration: "4–5 days",
-    window: "OHBM 2027 meets in Toronto, 26–30 June 2027, with abstracts due in December 2026. ASHG and ESHG abstracts are usually due 4 to 6 months before their meetings",
-    deadlineMonths: [1, 2, 3, 10, 11, 12],
+    window: "OHBM 2027 meets in Toronto, 26–30 June 2027. Its abstract call closed on 14 December 2026, results come in February and registration opens in January. ESHG's 2027 call is still open and has its own entry here",
+    deadlineMonths: [11, 12],
+    closes: "2026-12-14",
     url: "https://humanbrainmapping.org/ohbm-2027/",
     checked: "2026-10",
     why: "These are where psychiatric imaging and genetics are actually argued out. OHBM has an active and welcoming trainee community, runs an educational course alongside the main meeting, and its abstract acceptance rate is high, which makes it a realistic first international presentation.",
     reqs: ["An abstract", "Trainee membership, which is cheap", "Travel award applications are separate and earlier"],
     steps: [
+      "Put next year's call in your calendar now. OHBM's opened on 2 November 2026 and closed six weeks later.",
       "OHBM's educational day is worth attending on its own and is included in registration.",
-      "Virtual attendance is often dramatically cheaper and sometimes free — check before assuming you cannot go.",
-      "Submit the abstract first; the travel award follows the abstract in almost every case."
+      "Submit the abstract first; the travel award follows the abstract in almost every case.",
+      "Plan for the trip before you submit. OHBM does not take remote presentations, so a poster in Toronto means a Canadian visa and a flight."
     ],
     zeroCost: false, indiaSpecific: false, competitiveness: "medium", workExp: 0,
     takes: ["abstract"]
@@ -423,8 +425,8 @@ Object.assign(window.DB.impact, {
   "cajal":             { t: 2, odds: "Moderate; IBRO stipends under-applied", effort: "2–3 weeks", note: "Two weeks of doing rather than watching. Signals hands-on competence in a way no online certificate can." },
   "cshl-courses":      { t: 2, odds: "Competitive, small cohorts", effort: "1–3 weeks", note: "These courses trained a substantial share of the people currently leading genomics and computational neuroscience." },
   "dual-degrees":      { t: 2, odds: "Varies", effort: "Varies", note: "Ask whether it can be added later — at most institutions it cannot, and that decision is made once, at entry." },
-  "ohbm-ashg":         { t: 2, odds: "High abstract acceptance", effort: "20 hrs", note: "A realistic first international presentation. Virtual attendance is often dramatically cheaper or free." },
+  "ohbm-ashg":         { t: 2, odds: "High abstract acceptance", effort: "20 hrs", note: "A realistic first international presentation if you can travel: OHBM presenters have to be there in person." },
   "czech-charles":     { t: 3, odds: "Accessible", effort: "15 hrs", note: "India has featured on the Václav Havel eligibility list. Learn Czech and public university tuition drops to zero entirely." },
   "erasmus-traineeship": { t: 3, odds: "Host-dependent", effort: "Low, once a host says yes", note: "Most Indian students assume this is EU-only. When a European lab wants you, ask their international office about mobility funding. The answer is yes more often than you would guess." },
-  "baltics":           { t: 3, odds: "Low competition, but verify eligibility", effort: "15 hrs", note: "India has NOT consistently appeared on Baltic state scholarship lists. Verify before planning, but Tartu's genomics work is a real scientific draw regardless." }
+  "baltics":           { t: 3, odds: "Five waivers a year at Vilnius", effort: "15 hrs", note: "A full fee waiver open to any non-EU citizen, in a country most Indian applicants never consider. The state master's scholarship leaves India out, so skip that one." }
 });

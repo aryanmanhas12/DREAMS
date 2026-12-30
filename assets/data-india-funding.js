@@ -45,16 +45,16 @@ window.DB.funding.push(
     type: "fellowship", country: "India", city: "Any recognised institution",
     fields: ["biochem", "genomics", "infect", "pubhealth", "neuro"],
     stages: ["grad", "pg"], funding: "full",
-    money: "₹37,000–42,000/month plus HRA and an annual contingency grant",
+    money: "₹37,000 a month, then ₹42,000 after two years, plus HRA and ₹30,000 a year for contingencies",
     duration: "5 years of doctoral support",
-    window: "DBT-BET around Feb–Apr · ICMR-JRF around Mar–Jul",
+    window: "DBT-BET took applications in March and April in 2026 · ICMR-JRF runs around March to July",
     deadlineMonths: [2, 3, 4, 5, 6, 7],
-    url: "https://dbtindia.gov.in/",
+    url: "https://rcb.res.in/BET/",
     why: "These are the examinations that turn an Indian PhD from something you pay for into something that pays you. A DBT or ICMR fellowship is portable. You take it to whichever institution accepts you, which inverts the usual power dynamic when approaching a supervisor. Very few medical students sit these because nobody tells them they are eligible.",
     reqs: [
-      "MBBS holders are eligible for ICMR-JRF; DBT-BET is open to postgraduates in life sciences and to medical graduates",
-      "Written examination followed by an interview",
-      "The fellowship is portable across institutions"
+      "DBT-BET names MBBS among its qualifying degrees, with 60% marks (55% for SC, ST and differently abled candidates). ICMR-JRF takes MBBS holders too",
+      "DBT-BET age limit 28, raised to 31 for OBC (non-creamy layer) and 33 for SC, ST, differently abled and women candidates",
+      "A computer-based test decides DBT-BET. The fellowship is portable across institutions"
     ],
     steps: [
       "Sit ICMR-JRF if your interest is biomedical and clinical; DBT-BET if it is molecular and biotechnological.",
@@ -123,7 +123,7 @@ window.DB.research.push(
     duration: "2–4 weeks per rotation",
     window: "Apply 6–12 months ahead; VSLO opens in the spring",
     deadlineMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-    url: "https://students-residents.aamc.org/visiting-student-learning-opportunities/visiting-student-learning-opportunities",
+    url: "https://students-residents.aamc.org/visiting-student-learning-opportunities/visiting-student-learning-opportunities-vslo",
     why: "US clinical experience is close to mandatory for matching into an American residency, and it is dramatically easier to arrange while you are still enrolled than after you graduate. A hands-on elective, where you are part of the team, is worth far more than a passive observership, and the letter of recommendation is the actual product, not the certificate.",
     reqs: [
       "Currently enrolled at a medical school listed in the World Directory of Medical Schools",
@@ -132,7 +132,7 @@ window.DB.research.push(
     ],
     steps: [
       "Do this DURING MBBS, not after. Hands-on electives are largely closed to graduates, and that single fact reshapes the whole USMLE timeline.",
-      "Apply through VSLO where possible; many institutions also accept direct applications with lower fees.",
+      "VSLO only takes students whose own medical school takes part in it, so ask your dean's office first. If yours does not, apply straight to each hospital's visiting-student office; many accept that, often for a lower fee.",
       "The goal is a strong, specific letter of recommendation from a US faculty member. Say so to yourself at the outset. It changes how you behave on the rotation.",
       "Be alert to cost. Agencies charge several times what the institution charges for the same placement. Apply directly."
     ],
@@ -187,7 +187,7 @@ window.DB.research.push(
 window.DB.impact = window.DB.impact || {};
 Object.assign(window.DB.impact, {
   "pmrf":          { t: 2, odds: "Via lateral entry, after four PhD courses at 8.5", effort: "A PhD admission first, then the application", note: "The best-paid doctorate in India. Direct entry does not name MBBS; lateral entry has no degree-stream rule, so it is reachable from inside a PhD at a granting institute." },
-  "dbt-jrf":       { t: 2, odds: "Exam-dependent, roughly 5–10 %", effort: "Months of exam preparation", note: "Turns an Indian PhD from something you pay for into something that pays you. Portable across institutions, which inverts the conversation with a prospective supervisor." },
+  "dbt-jrf":       { t: 2, odds: "Exam-dependent, roughly 5–10 %", effort: "Months of exam preparation; the DBT-BET fee is ₹1,300, or ₹650 in reserved categories", note: "Turns an Indian PhD from something you pay for into something that pays you. Portable across institutions, which inverts the conversation with a prospective supervisor." },
   "gulf-research": { t: 2, odds: "Moderate — few Indian medical applicants", effort: "15 hrs", note: "KAUST's visiting programme is fully funded including flights, four hours from India, and frequently converts into a doctoral offer." },
   "us-electives":  { t: 2, odds: "Open, but costly", effort: "$1,500–4,000 per rotation", note: "Do it DURING MBBS. Hands-on electives are largely closed to graduates, and that one fact reshapes the entire USMLE timeline. Apply directly, never through an agency." },
   "inspire":       { t: 2, odds: "Moderate", effort: "25 hrs", note: "The Faculty scheme gives an independent position and a grant without waiting for a conventional vacancy. One of the few genuine ladders for building a research career inside India." },

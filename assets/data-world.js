@@ -385,10 +385,11 @@ window.DB.study.push(
     fields: ["infect", "global", "pubhealth", "clinical"],
     stages: ["grad", "pg"], funding: "partial",
     money: "≈ ₹2–4 lakh a year total including living costs. The cheapest credible international option on this site",
-    duration: "6-month diploma or 2-year MSc",
-    window: "Main intake applications close around March–May",
-    deadlineMonths: [1, 2, 3, 4, 5],
-    url: "https://www.tm.mahidol.ac.th/eng/",
+    duration: "5-month diploma or 2-year MSc",
+    window: "Applications for the first semester of 2027 close on 31 May 2027",
+    deadlineMonths: [12, 1, 2, 3, 4, 5],
+    closes: "2027-05-31",
+    url: "https://www.tm.mahidol.ac.th/bstm/applying/",
     why: "Tropical medicine taught in the tropics, by a faculty that runs its own hospital for tropical disease and long-running field sites on the Thai–Myanmar border. Four hours from India, cheaper than most Indian private programmes, and the clinical material is the disease you will actually meet in an Indian district hospital rather than the imported-case teaching a European course gives you.",
     reqs: [
       "MBBS or an equivalent medical degree for the clinical diploma",
@@ -396,7 +397,7 @@ window.DB.study.push(
       "The MSc requires a research proposal; the diploma does not"
     ],
     steps: [
-      "Choose the diploma first if you are unsure. Six months, low cost, and it tells you whether the field is yours before you commit two years.",
+      "Choose the diploma first if you are unsure. Five months, low cost, and it tells you whether the field is yours before you commit two years.",
       "Ask about attachment to the Shoklo Malaria Research Unit or the border field sites. That fieldwork is the real value and it is not automatic.",
       "Thai student visas are straightforward but must be applied for from India before travel, not converted on arrival."
     ],
@@ -689,9 +690,9 @@ window.DB.funding.push(
     stages: ["grad", "pg"], funding: "partial",
     money: "Funded doctoral positions are salaried employment; taught masters now carry real fees for non-EU students",
     duration: "1–2 years taught, 3–4 for a salaried doctorate",
-    window: "Doctoral vacancies advertised year-round; masters close ~December–March",
-    deadlineMonths: [11, 12, 1, 2, 3],
-    url: "https://www.uib.no/en/cih",
+    window: "Copenhagen's MSc in Global Health takes fee-paying applicants from 15 November to 15 January at 23:59 CET, and replies by 12 March. Doctoral vacancies are advertised all year",
+    deadlineMonths: [11, 12, 1],
+    url: "https://www.ku.dk/studies/masters/global-health",
     why: "The Nordic doctorate is an employment contract — a salary, a pension and parental leave — rather than a studentship, which is a materially different life from a stipend in London. Bergen's Centre for International Health has worked with South Asian partners for decades. The correction worth reading carefully is below.",
     reqs: [
       "A medical or health-sciences degree",
@@ -699,10 +700,10 @@ window.DB.funding.push(
       "Doctoral posts are advertised jobs with named projects. You apply to a vacancy, not to a department"
     ],
     steps: [
-      "Correct your assumptions about cost first. Norway charged non-EU students nothing for decades and began charging tuition in autumn 2023, and a great deal of advice online has not caught up. Check current fees on the university's own page before anything else.",
-      "Target the salaried doctoral vacancies rather than the taught masters. That is where the Nordic advantage now sits for a non-EU applicant.",
-      "Watch the financial requirement for the residence permit. Proving you hold the required living costs stops more applicants than admissions does.",
-      "Take the winter dark seriously when choosing between Bergen, Copenhagen and Stockholm. It is a real variable, not a joke."
+      "For a taught master's, look at Copenhagen. A medical degree is on its list of qualifying degrees. Bergen takes no self-funded international students until at least 2031.",
+      "Correct your assumptions about cost first. Norway began charging non-EU students in autumn 2023, and a great deal of advice online has not caught up. Check current fees on the university's own page before anything else.",
+      "Target the salaried doctoral vacancies if money decides it. That is where the Nordic advantage now sits for a non-EU applicant.",
+      "Watch the financial requirement for the residence permit. Proving you hold the required living costs stops more applicants than admissions does."
     ],
     indiaSpecific: false, competitiveness: "medium", workExp: 0
   }
