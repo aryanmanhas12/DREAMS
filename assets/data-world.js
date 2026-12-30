@@ -470,6 +470,7 @@ window.DB.research.push(
     deadlineMonths: [11, 12],
     closes: "2026-12-30",
     url: "https://fchampalimaud.org/champalimaud-research/education/indp",
+    checked: "2026-12",
     why: "One of the best-funded neuroscience institutes in Europe, built deliberately as an international programme, teaching in English, on the Lisbon waterfront. The structure is the thing worth noticing: a year of rotations before you choose a laboratory, which means you are not gambling five years on a supervisor you met once over a video call. A medical degree is a real advantage in this pool rather than an oddity.",
     reqs: [
       "A Master's degree, or a degree of four years or more. Medicine is named among the backgrounds they take",

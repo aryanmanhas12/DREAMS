@@ -47,7 +47,7 @@ window.DB.funding = [
     deadlineMonths: [9, 10, 11, 12],
     closes: "2026-12-10",
     url: "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
-    checked: "2026-10",
+    checked: "2026-12",
     why: "Explicitly designed for people from lower- and middle-income Commonwealth countries who cannot otherwise afford UK study, which means, unusually, that limited financial means is an advantage rather than something to hide. Health and wellbeing is one of its six named priority themes.",
     reqs: [
       "Indian citizenship, resident in India",

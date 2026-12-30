@@ -3596,8 +3596,9 @@
         return;
       }
       el.textContent = pair[1]
-        ? "Entries last checked against their official pages in " + meta.reviewedLabel + ". " + (meta.scope || "")
-        : "Last checked " + meta.reviewedLabel + " — confirm any date below on the official page before you plan around it.";
+        // meta.scope counts what was re-read; a bare "last checked" claimed it for every entry.
+        ? (meta.scope || "This index was last reviewed in " + meta.reviewedLabel + ".")
+        : "This index was last reviewed in " + meta.reviewedLabel + ". Confirm any date below on the official page before you plan around it.";
     });
   }
 

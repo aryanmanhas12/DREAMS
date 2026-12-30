@@ -15,7 +15,8 @@ git push (any claude/** branch)  a fresh machine read of every official page, on
                              (≈5 min), without publishing; --trigger does it from main
 node tools/find.js <q>       where an entry lives, its badge today, and what its page says now
 node tools/read.js <id>      the official page itself, full text and links, as the sweep saved it
-node tools/set.js <id> window="…" months=1,2 [nocall=true url=… money=…] --stamp
+node tools/set.js <id> window="…" months=1,2 [closes=2027-01-15 nocall=true url=… money=…] --stamp
+node tools/patch.js edits.js [--dry]     any field of many entries, checked, all or nothing
 node tools/stamp.js <ids>    verified as it stands; saves the page baseline (--accept, --seed)
 node tools/refresh.js        review stamp, pages, sitemap, share-card counts, cards, bundle
 node tools/verify.js         every check with a pass/fail summary (--quick: data + SEO)
@@ -875,12 +876,67 @@ The owner asked for the newly added skills to be used and the data re-updated.
   equivalent qualifies for Global Health) were confirmed. From the publish's own sweep: the NL
   Scholarship's 2027-28 round is open, and Stipendium Hungaricum's 2027/28 round had not
   opened on 3 November, so November is out of its months.
-- **A 404 in the sweep is not proof of a dead link either.** OIST's internship page answered
-  404 to GitHub's runner and 200 to Composio's host the same day. Confirm from a second host
-  before you touch a URL.
+- **CORRECTED in December: a 200 is not proof of a live link.** This bullet used to say OIST's
+  internship page was fine because it answered 404 to GitHub's runner and 200 to Composio's
+  host. The 200 page's body said "removed or changed": the link was dead. Read the body on the
+  second host, not its status (`isGone()` in `tools/lib/page.js` does this for the sweep now).
 - **Still unread on 4 November:** JHU (403 to curl, and r.jina.ai returns only navigation),
   the Max Planck doctoral page (503), Otago's scholarships (403), and the remaining tier-2
   ACT NOW pages, because Composio calls began to need the owner's approval midway through.
+
+## The December 2026 recheck: what was wrong, including in the tools
+
+The owner asked for everything to be rechecked and for errors in earlier commands and output to
+be found. These are the ones that matter for next time.
+
+- **Five badges said "open now" over closed rounds**, Swiss Excellence for seven weeks. The month
+  list ran on past the closing day, the worklist noticed and the build did not. Rounds now carry
+  `closes: "YYYY-MM-DD"` (the one official last day; the badge shuts on it and the window must
+  name it), and `check.js` fails when a badge reads open while every date in its window has
+  passed. The date reading is shared in `tools/lib/dates.js`. **Run the comparison that found
+  them each month:** every open entry's window beside the January-to-March dates on its saved
+  page. It also turned up two open calls the site did not have (JNCASR, MedEngage).
+- **"0 dead links" on 14 December was wrong.** Four official links answered 200 or 403 with a
+  page saying "not found". `isGone()` reads the title and the first lines, and `check.js` pins it
+  to samples.
+- **The sweep hid its own failure.** r.jina.ai refused every request from GitHub's runner, so 64
+  pages went unread and nothing said so. Script-rendered and walled pages now go through the
+  runner's own Chrome and PDFs through `pdftotext`; the reader is the last resort and a refusal is
+  reported. First run: 42 pages by Chrome, 3 PDFs, 194 of 205 read. From Composio's host the
+  reader still works, but that host is recycled every few hours and its files go with it.
+- **A saved page is the default view.** Melbourne's MPH shows Australian applicants' dates until
+  you switch it, and 12 February was nearly published as India's deadline. If a page has a
+  domestic/international switch, say which view a date came from.
+- **Who nominates matters as much as when.** The entry sent Indians applying for Stipendium
+  Hungaricum to the Ministry of Education; the official list of sending partners names the UGC.
+- **Eligibility and money were wrong again**, not only dates: Europubhealth+'s scholarship goes to
+  under 1% of applicants (the site said about 8%), DBT-BET has no interview, Lithuania's master's
+  scholarship leaves India out while Vilnius University waives fees for any non-EU citizen, and
+  OHBM presenters must attend in person.
+- **`takes`** says what a call accepts: `["abstract"]`, `["abstract", "review"]` or `["review"]`.
+  "review" is set only where the organiser's rules name reviews. It drives two Browse filters
+  drawn from the one `FILTERS` table in `app.js`, the search words (poster, systematic review,
+  meta-analysis), a line on the card, and the groups on `/conferences/`. A separate
+  `/abstract-calls/` page was considered and dropped because it would have repeated that page.
+  The meetings themselves are in `assets/data-abstracts.js`.
+- **Leads that are not opportunities:** WASET, conferenceindex and allconferencealert list
+  conference mills. Cochrane's International Mobility link now lands on its Learn page, and
+  Orygen's youth mental health fellowship does not take applicants from India.
+- **Playwright's Chromium moved folders** (`chrome-linux64`), and `tools/lib/browser.js` was
+  working only through a fallback. `chromePath()` knows both layouts and the plain `chromium` link.
+- **A newer Chromium writes worse PNGs.** The same share card, pixel for pixel, went from 238 KB
+  to 328 KB and hit the 300 KB limit. The limit was right and stays: `tools/lib/png.js`
+  re-encodes losslessly in plain Node and refuses its own output if one pixel differs.
+- **Three sentences on the live site claimed more checking than was done.** Every category page
+  said its entries were "last checked against their official pages in October 2026", the footer
+  said the same of the whole index, and the review note said the rest "carry the date of their
+  last check", which no page shows. All three now state counts taken from the `checked` stamps, or
+  nothing. When a sentence describes the project's own diligence, render it from data like any
+  other number.
+- **`.doc-page p` outranked `.ooh-say`'s `margin: 0`**, so a strip of paper hung under Ooh's bubble
+  on two category pages for two months. Every contrast and overflow check passed. `pages.js` now
+  compares the bubble's height with the line inside it. Look at a page after styling a component's
+  ancestor; the checks only know what they were told to measure.
 
 ## Pre-launch checklist — run this before any release, every time
 

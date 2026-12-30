@@ -531,7 +531,7 @@ window.DB.research.push(
     window: "The 2027 call is open and results come from mid-February. IARC's page gives no closing date, and another site lists 10 January 2027, so send yours before then",
     deadlineMonths: [11, 12, 1],
     url: "https://training.iarc.who.int/summer-school-in-lyon-calls",
-    checked: "2026-09",
+    checked: "2026-12",
     why: "WHO's cancer research agency teaches epidemiology and prevention to the people who will run cancer registries and screening, and keeps scholarships for applicants from countries such as India. The school runs every two years, so the next chance after this is 2029.",
     reqs: [
       "Physicians, postgraduate students, epidemiologists, statisticians, cancer registry staff and public health specialists",

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-/* Write the review stamp the page shows ("Entries last checked against their
-   official pages in October 2026. …") from the data itself.
+/* Write the review stamp the page shows ("In October 2026, 56 of 190
+   programmes were re-read on their official pages…") from the data itself.
 
      node tools/meta.js                      (tools/refresh.js runs it first)
      node tools/meta.js --note "Chevening closed on 6 October."
@@ -52,7 +52,9 @@ const rest = items.length - read.length - unchanged.length;
 const scope = [
   `In ${label}, ${read.length} of ${items.length} programmes ${read.length === 1 ? "was" : "were"} re-read on ${read.length === 1 ? "its official page" : "their official pages"}` +
     (unchanged.length ? `, and ${unchanged.length} more ${unchanged.length === 1 ? "was" : "were"} found unchanged since they were last verified.` : "."),
-  rest ? `The other ${rest} carry the date of their last check.` : "",
+  // Until December 2026 this said they "carry the date of their last check",
+  // which no reader could see: the stamp is data and the page never shows it.
+  rest ? `The other ${rest} have not been re-read this month, so confirm their dates on the official page.` : "",
   note
 ].filter(Boolean).join(" ");
 

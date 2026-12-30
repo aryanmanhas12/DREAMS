@@ -17,12 +17,16 @@
 
 const { launch } = require("./lib/browser");
 const { load } = require("./lib/data");
+const { recompress } = require("./lib/png");
 const fs = require("fs");
 const path = require("path");
 
 const ROOT = path.join(__dirname, "..");
 const TMP = path.join(ROOT, "_og-render.html");
 const OUT = path.join(ROOT, "assets/og-image.png");
+// Also when a card is refused: a failed run used to leave this page in the
+// repo root, where the next `git add -A` would have published it.
+process.on("exit", () => { try { fs.unlinkSync(TMP); } catch (e) { /* not written */ } });
 
 /* Count exactly the way app.js counts for the hero: the five opportunity
    pools plus frontiers plus specialty routes, loaded in index.html's order. */
@@ -201,8 +205,9 @@ async function shoot(p, html, out, mustSay) {
     if (!text.includes(String(s))) throw new Error(`${out}: card lost "${s}"`);
   }
 
-  await p.locator("#card").screenshot({ path: out });
-  const d = fs.readFileSync(out);
+  // Chromium's encoder varies by a third between versions; ours does not.
+  const d = recompress(await p.locator("#card").screenshot());
+  fs.writeFileSync(out, d);
   const pw = d.readUInt32BE(16), ph = d.readUInt32BE(20);
   if (pw !== 1200 || ph !== 630) throw new Error(`${out} is ${pw}x${ph}, meta tags declare 1200x630`);
   // WhatsApp, the channel these cards mostly travel on, shows no preview for
@@ -234,6 +239,5 @@ async function shoot(p, html, out, mustSay) {
   }
 
   await browser.close();
-  fs.unlinkSync(TMP);
   console.log(`\n${CATS.length + 1} share cards, ${bytes} KB total`);
 })();

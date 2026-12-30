@@ -606,6 +606,7 @@ window.DB.study = [
     deadlineMonths: [10, 11, 12, 1],
     closes: "2027-01-08",
     url: "https://www.europubhealth.org/application-procedure/",
+    checked: "2026-12",
     why: "Two years of public health across two or three European countries on one degree, open to an MBBS without work experience. The scholarship covers everything, and the programme itself says fewer than 1 in 100 applicants get it, so treat it as one application among several.",
     reqs: ["Bachelor's or MBBS", "English proficiency", "No work experience required for most consortia"],
     steps: [
@@ -722,7 +723,7 @@ window.DB.study = [
     stages: ["grad", "pg"], funding: "partial",
     money: "≈ SGD 50,000 · substantial NUS scholarships for Asian applicants",
     duration: "1 year full-time",
-    window: "For August 2027 entry the school takes applications from 1 August to 15 December 2026. Some programmes close sooner (12 and 15 November 2026 both appear on its page), so check your course's own date",
+    window: "Closed for August 2027 entry. The school took applications from 1 August to 15 December 2026, and its page now says the MPH has closed. Expect the next round from August 2027",
     deadlineMonths: [8, 9, 10, 11, 12],
     closes: "2026-12-15",
     url: "https://sph.nus.edu.sg/",

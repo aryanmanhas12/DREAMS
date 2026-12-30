@@ -99,6 +99,17 @@ const probe = (sels) => {
     }
   }
 
+  /* Ooh's paper sits behind the line it holds, so the two must be the same
+     height. A paragraph margin inside the bubble showed as a cream strip
+     under it for two months, and every colour check still passed. */
+  out.bubble = null;
+  for (const b of document.querySelectorAll(".ooh-bubble")) {
+    const say = b.querySelector(".ooh-say");
+    if (!say) continue;
+    const spare = Math.round(b.getBoundingClientRect().height - say.getBoundingClientRect().height);
+    if (spare > 1) out.bubble = `Ooh's bubble is ${spare}px taller than its line`;
+  }
+
   /* Tap targets: probe elementFromPoint, never the rect. The rect cannot see
      an ::after that grows the hit area, and measuring it reported 36x36 on
      buttons that were genuinely fine. */
@@ -161,6 +172,7 @@ async function styleReady(page) {
         combos++;
         const problems = [];
         if (r.scroll) problems.push("horizontal scroll: " + r.scroll);
+        if (r.bubble) problems.push(r.bubble);
         problems.push(...r.contrast.map((c) => "contrast " + c));
         problems.push(...r.targets.map((t) => "tap target " + t));
         if (problems.length) {

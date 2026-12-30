@@ -395,7 +395,11 @@ function page(p) {
 ${x.items.map(p.render || entryHTML).join("\n\n")}
   </section>`).join("\n\n")
     : list.map(p.render || entryHTML).join("\n\n");
+  /* Counted, not claimed. This line used to say every entry on the page was
+     "last checked against its official page" in the review month, when most
+     had not been re-read since an earlier one. */
   const stamp = (DB.meta && DB.meta.reviewedLabel) || "";
+  const read = stamp ? list.filter((i) => i.checked === DB.meta.reviewed).length : 0;
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -419,7 +423,7 @@ ${jsonld(p, url, list)}
   <h1>${esc(p.h1)}</h1>
   <p class="doc-lede">${esc(p.lede)}</p>
 ${oohHTML(p.ooh)}
-  <p class="doc-small">${list.length} of ${TOTAL} entries in this index match this page.${stamp ? ` Entries last checked against their official pages in ${esc(stamp)}; the official page linked on each one is always the authority.` : ""}</p>
+  <p class="doc-small">${list.length} of ${TOTAL} entries in this index match this page.${read ? ` ${read} of them ${read === 1 ? "was re-read on its official page" : "were re-read on their official pages"} in ${esc(stamp)}.` : ""} Dates move, so the official page linked on each one is always the authority.</p>
 
   <p class="doc-actions">
     <a class="btn btn-primary" href="../">Answer three questions and get a ranked plan</a>

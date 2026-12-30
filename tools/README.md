@@ -22,6 +22,7 @@ node tools/recheck.js                    the worklist (fetches the latest sweep 
 node tools/find.js <id>                  the entry beside what its page says today
 node tools/read.js <id> [--grep re]      the official page itself, as the sweep saved it
 node tools/set.js <id> window="…" months=1,2 --stamp      fix and verify in one line
+node tools/patch.js edits.js [--dry]     any field of many entries, in one checked batch
 node tools/stamp.js <ids>                verified as it stands (--accept: change was irrelevant)
 node tools/refresh.js && node tools/verify.js && tools/ship.sh
 ```
@@ -39,13 +40,21 @@ when each entry was last verified. `recheck.js` compares the two, so:
   moved needs nothing this month;
 - **changed pages come with the diff**, so most can be judged without opening
   the page (`- old line`, `+ new line`);
-- **LINKS** lists official URLs that answer 404 or 410;
+- **LINKS** lists official URLs that answer 404 or 410, or that answer 200 with
+  a page saying it is not there (four links did that for two months in 2026);
 - **ACT NOW**, **STALE**, **NO CALL** and **OLDEST** work as before, minus
   everything already verified or unchanged. An open entry whose window names a
-  closing date earlier this month is always listed, because the badge works by
-  month and keeps saying "open now" until the month ends;
-- pages the sweep cannot read (bot walls, Indian government portals that refuse
-  foreign connections) are listed with `--all` and need a browser.
+  closing date earlier this month is always listed: without a `closes` day the
+  badge works by month and keeps saying "open now" until the month ends;
+- a page that a plain request cannot read goes to the runner's own Chrome, a PDF
+  to `pdftotext`, and only then to the r.jina.ai reader. `latest.json` records
+  how many went each way (`routes`) and how many the reader refused (`reader`).
+  What is still unread is listed with `--all` and needs a browser.
+
+**A saved page is the page's default view.** A site that switches between
+domestic and international applicants saves the domestic one. Melbourne's MPH
+reads "12 February 2027" that way, which is the Australians' deadline. Look for
+such a switch before you believe a date.
 
 For a fresh sweep, push your branch: any `claude/**` branch runs it without
 publishing, in about five minutes (`node tools/sweep.js --trigger` does the
@@ -65,14 +74,23 @@ until the programme office says otherwise. Read the page itself, never a search
 snippet: EMERALD's search description said "applications open" four years after
 its last call.
 
-**Fixing an entry.** `tools/set.js` changes `window`, `months`, `money`,
-`duration`, `url` and `nocall` in one line, checks the result through the real
+**Fixing an entry.** `tools/set.js` changes `window`, `months`, `closes`,
+`money`, `duration`, `url` and `nocall` in one line, checks the result through the real
 loader, restores the file if anything is off, and prints the badge readers will
 see. It refuses an empty month list without `nocall=true`, which would read as
 "Rolling / always open". `--stamp` records the entry as verified and saves its
-page as the new baseline. Anything else (requirements, steps, a new entry, an
-entry MBBS students cannot enter, which moves to `skipList` in
-`data-impact.js`) is a hand edit; the section below covers it.
+page as the new baseline. For anything else, or for many entries at once, write
+the changes in a file in the scratchpad and run `tools/patch.js` on it: it sets
+any field (requirements, steps, the impact line), reloads the index and puts
+every file back if one value failed to arrive or anything else moved. A new
+entry, or one MBBS students cannot enter (which moves to `skipList` in
+`data-impact.js`), is a hand edit; the section below covers it.
+
+**Give a round its closing day.** `closes: "2027-01-15"` is the round's one
+official last day. The badge shuts on it, the calendar export uses it, and the
+window text must name the same day (`check.js` enforces that). Leave it out when
+a round has several deadlines, by course or by country, with one exception: when
+the last of them has passed, that last day is the right value.
 
 **The review stamp writes itself.** `refresh.js` runs `tools/meta.js`, which
 sets the month and the sentence readers see from the `checked` stamps and the
@@ -94,6 +112,11 @@ Rules that have each cost real time when broken:
 - Every entry needs an https link to its **official** page.
 - Before adding anything, find the eligibility rules and search them for the
   degree list.
+- A meeting or call that a student can send work to carries
+  `takes: ["abstract"]`. Add `"review"` only when the organiser's own rules name
+  systematic or literature reviews; when they are silent, say so in the steps.
+  Browse's two filters, the search words and the groups on `/conferences/` all
+  read this field.
 - If the entry's country is new, add it to a region in `ATLAS` in
   `assets/app.js` and give it coordinates in `assets/globe.js`. The data check
   will tell you if you forget.
@@ -124,7 +147,8 @@ does, the Pages source has been switched back to a branch.
 | `node tools/sweep.js --trigger` | a fresh read of every official page, on GitHub (≈5 min; pushing a `claude/**` branch does the same) |
 | `node tools/find.js <q>` | find an entry: file:line, badge, window, link, and what its page says today |
 | `node tools/read.js <id>` | the official page's full text and links as the last sweep saved them (`--grep`, `--links`, `--list`) |
-| `node tools/set.js <id> k=v… [--stamp]` | change window, months, money, duration, url or nocall |
+| `node tools/set.js <id> k=v… [--stamp]` | change window, months, closes, money, duration, url or nocall |
+| `node tools/patch.js edits.js [--dry] [--stamp]` | change any field of many entries in one checked batch |
 | `node tools/stamp.js <ids>` | mark entries as verified this month and save their page baselines |
 | `node tools/meta.js [--note "…"]` | the review stamp readers see (`refresh.js` runs it) |
 | `node tools/refresh.js` | regenerate everything derived from the data |
@@ -138,7 +162,7 @@ The browser checks live in `tools/test/`: `seo`, `font`, `console`, `survey`,
 `tour`, `intro`, `atlas`, `navigate`, `pages`, `sky`, `perf` and `audit`.
 `navigate` covers the Countries view, Deadlines for your year, the search
 box (suggestions, aliases, "did you mean", that no search is ever stored,
-the `/` key), the
+the `/` key), the two "what it takes" filters, the calendar export, the
 home doors, and view addresses with a working Back button; every number it
 reads on screen it also computes from `window.DB` and compares. `intro` is the
 opening: it plays it through at four sizes and fails if it overruns, if the
@@ -150,7 +174,7 @@ browser check seeds sessionStorage `dc-intro` so the opening stays out of
 its way, the same way they seed `dc-tour-seen`. `sky` photographs the
 painted galaxy with the page hidden and fails if any text colour would drop
 under 4.5:1 on its brightest patch, which no CSS-based contrast check can
-see. `perf` runs a phone viewport at 4x CPU and fails if anything requests
+see. `pages` also fails if Ooh's bubble is taller than the line inside it. `perf` runs a phone viewport at 4x CPU and fails if anything requests
 animation frames while the page rests, if a load task runs over 450ms, or if
 a tap takes over 600ms to paint. `verify.js` runs them all; each can also
 run alone with `node tools/test/<name>.js`. When you build a new component with

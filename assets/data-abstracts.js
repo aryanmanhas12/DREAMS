@@ -26,6 +26,7 @@ window.DB.research.push(
     window: "Poster submissions for the May 2027 meeting close on 8 January 2027 at 5 pm US Eastern time. APA's page calls that day a Thursday and it is a Friday, so finish by the 7th",
     deadlineMonths: [12, 1], closes: "2027-01-08",
     url: "https://www.psychiatry.org/psychiatrists/education/meeting-submission-and-guidelines/annual-meeting-submission-guidelines",
+    checked: "2026-12",
     why: "Its rules accept a literature review by name, so a student with no ward data can still enter. The review has to state its methods, databases and keywords, and say what it adds to what is already known.",
     reqs: [
       "Medical students may submit, and are asked to go over the proposal with a faculty mentor first",
@@ -54,6 +55,7 @@ window.DB.research.push(
     window: "Abstracts for the June 2027 congress close on 13 January 2027. Results come in February",
     deadlineMonths: [12, 1], closes: "2027-01-13",
     url: "https://iscoms.com/abstract-submission/",
+    checked: "2026-12",
     why: "An international congress where every talk and poster is a student's own work. It takes systematic reviews and meta-analyses, and it takes preliminary results, so a project from this year can go in before it is finished.",
     reqs: [
       "A current student; one student presents each abstract",
@@ -81,6 +83,7 @@ window.DB.research.push(
     window: "Abstracts for the June 2027 congress close on 14 January 2027 at 23:59 Central European Time",
     deadlineMonths: [12, 1], closes: "2027-01-14",
     url: "https://www.ean.org/congress2027/abstracts/public-submission-instructions",
+    checked: "2026-12",
     why: "Undergraduates can join the academy as student members and present beside neurologists. Useful if neurology is already your subject and you have results in hand; otherwise the lack of a bursary for India makes it an expensive first conference.",
     reqs: [
       "New, original results that are not published before the congress",
@@ -107,6 +110,7 @@ window.DB.research.push(
     window: "Short communications and ePosters close on 19 January 2027 at 23:59 UK time. Decisions come on 2 April",
     deadlineMonths: [12, 1], closes: "2027-01-19",
     url: "https://amee.org/events/amee-2027/abstract-submission/",
+    checked: "2026-12",
     why: "A short communication can be given online, so a student in India can speak at an international conference on medical education with no flight and no visa. If you have ever measured how your batch learns, sleeps or copes, this is a place that wants to hear it.",
     reqs: [
       "The work has to be about educating health professionals. Purely clinical research is turned away",
@@ -133,6 +137,7 @@ window.DB.research.push(
     window: "Scholarship applications and abstracts both close on 20 January 2027 at 23:59 Central European Time. Results come by the end of March",
     deadlineMonths: [12, 1], closes: "2027-01-20",
     url: "https://www.iasociety.org/conferences/hivscience2027/take-part/scholarships",
+    checked: "2026-12",
     why: "One form can pay for the whole trip, and the rules put people from low- and middle-income countries, people under 35, first-time applicants and accepted presenters first. You can apply without an abstract. Mental health, tuberculosis and stigma each have their own abstract category.",
     reqs: [
       "18 or older on 9 July 2027, and working, volunteering or studying in the HIV field",
@@ -162,6 +167,7 @@ window.DB.research.push(
     window: "Submissions for the March 2027 forum opened on 21 December 2026. The page gives two closing dates, 21 January and 22 January 2027, so send it by the 21st",
     deadlineMonths: [12, 1], closes: "2027-01-21",
     url: "https://www.utmb.edu/nsrf",
+    checked: "2026-12",
     why: "Students have run this forum since 1960, and it takes student research from outside the United States. More than 200 presentations fit into one day, so it is a kinder first American conference than a specialist society's meeting.",
     reqs: [
       "Unpublished work that will still be unpublished on the day",
@@ -189,6 +195,7 @@ window.DB.research.push(
     window: "Poster abstracts for the June 2027 congress close on 29 January 2027 at 11:59 pm UK time. Results come in mid-March",
     deadlineMonths: [12, 1], closes: "2027-01-29",
     url: "https://www.rcpsych.ac.uk/events/international-congress/congress/poster-presentations-2027",
+    checked: "2026-12",
     why: "It takes audits, service evaluations, teaching projects and case studies as well as research, which are the kinds of work a student or intern in India can finish. The 500 highest-scoring eligible abstracts are printed in the BJPsych Open supplement.",
     reqs: [
       "Original work in English that is not published, and will not be before the congress",
@@ -216,6 +223,7 @@ window.DB.research.push(
     window: "Abstracts and fellowship requests both close on 4 February 2027 at 23:59 Central European Time. Results come in early April",
     deadlineMonths: [12, 1, 2], closes: "2027-02-04",
     url: "https://2027.eshg.org/abstracts/",
+    checked: "2026-12",
     why: "A full European congress you can present at from India. E-posters can be presented online, the online fee is €55, and accepted abstracts are printed in a supplement of the European Journal of Human Genetics.",
     reqs: [
       "Results and a clear structure. Abstracts without results are rejected",
@@ -244,6 +252,7 @@ window.DB.research.push(
     window: "Abstracts for the July 2027 conference in Sydney close on 5 February 2027 at midnight, Australian Eastern Daylight Time. Authors hear in April",
     deadlineMonths: [12, 1, 2], closes: "2027-02-05",
     url: "https://www.anzahpeconference.com.au/call-for-abstracts",
+    checked: "2026-12",
     why: "It has a format made for reviews: a five-minute Review Presentation for systematic and scoping reviews. The call invites health professional students by name, and the conference is in Sydney in the first full week of July.",
     reqs: [
       "The topic has to be health professions education: teaching, placements, student wellbeing, technology in learning, equity",
@@ -270,6 +279,7 @@ window.DB.research.push(
     window: "Abstracts for the June 2027 conference in Cairns close on 14 February 2027",
     deadlineMonths: [12, 1, 2], closes: "2027-02-14",
     url: "https://www.cdic2027.com/submission",
+    checked: "2026-12",
     why: "It takes practice projects as well as research, written up as the problem, what you did, the results and the lessons. A vaccination drive, an outbreak or an antibiotic audit from an Indian hospital fits that form.",
     reqs: [
       "The call describes its contributors as Australian professionals and does not say whether it takes work from other countries, so ask first",
@@ -295,6 +305,7 @@ window.DB.research.push(
     window: "For 17 May to 9 July 2027, apply between 22 February and 8 March 2027. For 12 July to 3 September 2027, apply between 12 and 26 April 2027",
     deadlineMonths: [2, 3, 4],
     url: "https://medical-school.uq.edu.au/visiting-medical-elective-program",
+    checked: "2026-12",
     why: "Sydney, Melbourne and Tasmania ask for the final or second-to-last year. Queensland asks for one semester of clinical training, which makes a June or July elective in Australia possible earlier in the course.",
     reqs: [
       "Enrolled in a recognised medical degree, with at least one semester of clinical training done",
@@ -325,6 +336,7 @@ window.DB.research.push(
     window: "Abstract and workshop submissions for Kyoto open on 12 January 2027. The closing date was not posted at the last check",
     deadlineMonths: [1, 2],
     url: "https://colloquium-2027.cochrane.org/",
+    checked: "2026-12",
     why: "Cochrane's own meeting, for the people who write systematic reviews and study how to do them well. If you have finished a review, or found a better way to run one, this is the audience that will read your methods closely.",
     reqs: [
       "The 2027 page has not yet said who may submit or how long an abstract can be. Read the call when it opens"
@@ -349,6 +361,7 @@ window.DB.research.push(
     window: "Rolling: teams post new tasks through the year",
     deadlineMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
     url: "https://engage.cochrane.org/",
+    checked: "2026-12",
     why: "Review teams post the help they need: screening studies, extracting data, translating, checking drafts. There is a section for beginners and one called Join an author team, and mental health is one of the topics. For a student with no guide at their own college, it is the shortest honest route onto a real systematic review.",
     reqs: [
       "None to browse; each task lists the skills it wants",
@@ -375,6 +388,7 @@ window.DB.research.push(
     window: "The next meeting is 4–7 December 2027. The last call ran from 2 June to 4 August 2026, so expect similar dates in 2027",
     deadlineMonths: [6, 7, 8],
     url: "https://www.hematology.org/Meetings/Annual-Meeting/Abstracts/Call-for-Abstracts",
+    checked: "2026-12",
     why: "December in America with a prize set aside for medical students. India carries one of the world's largest burdens of thalassaemia and sickle cell disease, so a careful series from one Indian clinic has something to say here.",
     reqs: [
       "The presenting author has to be there in person",
@@ -401,6 +415,7 @@ window.DB.research.push(
     window: "The 50th symposium is 7–10 December 2027. The last call ran from 1 May to 13 July 2026, so expect similar dates in 2027",
     deadlineMonths: [5, 6, 7],
     url: "https://sabcs.org/abstracts/",
+    checked: "2026-12",
     why: "Medical students are named among the people its awards are for, and the subjects go well beyond the laboratory: screening, delays in care, quality of life, cost and case vignettes. Breast cancer is found late in much of India, and a surgical or radiotherapy unit there has the cases to show it.",
     reqs: [
       "Data not published or presented before, and not until the symposium",

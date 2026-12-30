@@ -12,12 +12,12 @@
 window.DB = window.DB || {};
 
 window.DB.meta = {
-  "reviewed": "2026-11",
-  "reviewedLabel": "November 2026",
-  "read": 5,
-  "unchanged": 48,
-  "total": 191,
-  "scope": "In November 2026, 5 of 191 programmes were re-read on their official pages, and 48 more were found unchanged since they were last verified. The other 138 carry the date of their last check. In November, Commonwealth Master's and Open Doors registration closed and Eiffel's 2027 call opened. Cold Spring Harbor's undergraduate programme turned out to need enrolment at a US college, ISTA's PhD salary and Gates Cambridge's allowance were corrected, and Erasmus Mundus no longer caps applications at three.",
-  "note": "In November, Commonwealth Master's and Open Doors registration closed and Eiffel's 2027 call opened. Cold Spring Harbor's undergraduate programme turned out to need enrolment at a US college, ISTA's PhD salary and Gates Cambridge's allowance were corrected, and Erasmus Mundus no longer caps applications at three.",
-  "noteMonth": "2026-11"
+  "reviewed": "2026-12",
+  "reviewedLabel": "December 2026",
+  "read": 26,
+  "unchanged": 36,
+  "total": 206,
+  "scope": "In December 2026, 26 of 206 programmes were re-read on their official pages, and 36 more were found unchanged since they were last verified. The other 144 have not been re-read this month, so confirm their dates on the official page. Swiss Excellence, both Commonwealth schemes and most US PhD rounds have closed. JNCASR, MedEngage, IARC's summer school and Stipendium Hungaricum are open, and 14 calls that take an abstract or a systematic review were added.",
+  "note": "Swiss Excellence, both Commonwealth schemes and most US PhD rounds have closed. JNCASR, MedEngage, IARC's summer school and Stipendium Hungaricum are open, and 14 calls that take an abstract or a systematic review were added.",
+  "noteMonth": "2026-12"
 };

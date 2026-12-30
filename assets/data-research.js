@@ -66,7 +66,7 @@ window.DB.research = [
     deadlineMonths: [12, 1],
     closes: "2027-01-15",
     url: "https://www.jncasr.ac.in/academic/fandeprogrammes/srfp",
-    checked: "2026-10",
+    checked: "2026-12",
     why: "A genuine molecular neuroscience laboratory, open to MBBS years 1–3, with travel paid. For a medical student who wants to find out whether bench science is actually for them, this is a two-month, zero-risk experiment.",
     reqs: [
       "MBBS students in first, second or third year. Medicine is named in the eligibility list",
@@ -157,6 +157,7 @@ window.DB.research = [
     deadlineMonths: [8, 11, 12, 1],
     closes: "2027-01-15",
     url: "https://med-engage.com/",
+    checked: "2026-12",
     why: "Smaller grants, far less competition, and open to all MBBS years including interns, which matters because ICMR STS locks out third and final year. If you missed STS, these are the alternatives that keep your research record moving.",
     reqs: [
       "MBBS in any year, internship, or MD/MS/DNB training at a recognised medical college in India, government or private",

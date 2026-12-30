@@ -206,6 +206,7 @@ window.DB.study.push(
     window: "Vilnius University's fee waivers for 2027 close on 1 April 2027. The Lithuanian state's calls close around mid-April",
     deadlineMonths: [2, 3, 4],
     url: "https://studyin.lt/scholarships/",
+    checked: "2026-12",
     why: "Very low cost of living, English-taught programmes, EU degrees, and almost no competition from Indian applicants. Tartu in Estonia has a genuinely strong bioinformatics and genomics group — Estonia runs one of the world's most advanced national biobanks relative to its size.",
     reqs: [
       "Vilnius waiver: a citizen of a country outside the EU and EEA, applying for a full-time master's taught in English, chosen on entrance score and a short interview",

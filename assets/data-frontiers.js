@@ -400,7 +400,7 @@ window.DB.equity = [
     stages: ["grad", "pg"], funding: "full",
     money: "Full tuition + maintenance + airfare + visa and contingency costs",
     duration: "Masters or PhD abroad",
-    window: "The 2026–27 round closed on 15 July 2026 after an extension, and its results are out. The portal opens the next one around spring",
+    window: "The 2026–27 round closed in July 2026 after extensions, and its results are out. The portal opens the next one around spring",
     deadlineMonths: [3, 4, 5, 6],
     url: "https://overseas.tribal.gov.in/",
     why: "Twenty fully-funded awards a year for Scheduled Tribe students to study abroad, with an income ceiling of ₹6 lakh. The number of applicants is small enough that a well-prepared application has meaningful odds. A completely different competitive landscape from Chevening or Fulbright.",

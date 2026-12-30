@@ -2110,6 +2110,9 @@ button:active, .btn:active, .chip:active, .opt:active { transform: scale(.972); 
 .doc-page h3 { font-size: 1rem; margin: 22px 0 6px; letter-spacing: .01em; }
 .doc-page p, .doc-page li { font-size: 1rem; line-height: 1.62; }
 .doc-page p { margin: 0 0 14px; }
+/* Ooh's line is a <p> on these pages, and the margin above pushed a strip of
+   paper out under the bubble from October to December 2026. */
+.doc-page .ooh-say { margin: 0; }
 .doc-page ul { margin: 0 0 14px; padding-left: 20px; }
 .doc-page li { margin-bottom: 8px; }
 .doc-page code {
